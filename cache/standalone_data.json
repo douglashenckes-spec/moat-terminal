@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "29/11/2026 14:09:55",
+  "audit_timestamp": "29/11/2026 19:16:18",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 211,
@@ -26236,7 +26236,7 @@
       ],
       "details": {
         "ticker": "MTRE3",
-        "audit_timestamp": "28/11/2026 14:11:24",
+        "audit_timestamp": "29/11/2026 19:16:20",
         "audit_source": "Fundamentus (detalhes.php?papel=MTRE3)",
         "empresa": "MITRE REALTY ON NM",
         "setor": "Construção Civil",
@@ -40962,7 +40962,7 @@
       ],
       "details": {
         "ticker": "AZEV3",
-        "audit_timestamp": "28/11/2026 14:11:20",
+        "audit_timestamp": "29/11/2026 19:16:19",
         "audit_source": "Fundamentus (detalhes.php?papel=AZEV3)",
         "empresa": "AZEVEDO & TRAVASSOS ON",
         "setor": "Construção e Engenharia",
@@ -41360,7 +41360,7 @@
       ],
       "details": {
         "ticker": "AZEV4",
-        "audit_timestamp": "28/11/2026 14:11:21",
+        "audit_timestamp": "29/11/2026 19:16:19",
         "audit_source": "Fundamentus (detalhes.php?papel=AZEV4)",
         "empresa": "AZEVEDO & TRAVASSOS PN",
         "setor": "Construção e Engenharia",

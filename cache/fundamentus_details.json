@@ -1682,10 +1682,10 @@
     }
   },
   "AZEV3": {
-    "cached_time": 1795885880.044266,
+    "cached_time": 1795990579.1265728,
     "data": {
       "ticker": "AZEV3",
-      "audit_timestamp": "28/11/2026 14:11:20",
+      "audit_timestamp": "29/11/2026 19:16:19",
       "audit_source": "Fundamentus (detalhes.php?papel=AZEV3)",
       "empresa": "AZEVEDO & TRAVASSOS ON",
       "setor": "Construção e Engenharia",
@@ -1914,10 +1914,10 @@
     }
   },
   "AZEV4": {
-    "cached_time": 1795885881.5573113,
+    "cached_time": 1795990579.902916,
     "data": {
       "ticker": "AZEV4",
-      "audit_timestamp": "28/11/2026 14:11:21",
+      "audit_timestamp": "29/11/2026 19:16:19",
       "audit_source": "Fundamentus (detalhes.php?papel=AZEV4)",
       "empresa": "AZEVEDO & TRAVASSOS PN",
       "setor": "Construção e Engenharia",
@@ -3376,10 +3376,10 @@
     }
   },
   "MTRE3": {
-    "cached_time": 1795885884.1037538,
+    "cached_time": 1795990580.670891,
     "data": {
       "ticker": "MTRE3",
-      "audit_timestamp": "28/11/2026 14:11:24",
+      "audit_timestamp": "29/11/2026 19:16:20",
       "audit_source": "Fundamentus (detalhes.php?papel=MTRE3)",
       "empresa": "MITRE REALTY ON NM",
       "setor": "Construção Civil",
