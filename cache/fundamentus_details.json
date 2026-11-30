@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1796010127.6610746,
+    "cached_time": 1796074844.031028,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "30/11/2026 00:42:07",
+      "audit_timestamp": "30/11/2026 18:40:44",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -2030,10 +2030,10 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1796010128.9947054,
+    "cached_time": 1796074844.5389886,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "30/11/2026 00:42:08",
+      "audit_timestamp": "30/11/2026 18:40:44",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
@@ -2088,10 +2088,10 @@
     }
   },
   "PMAM3": {
-    "cached_time": 1796010124.619612,
+    "cached_time": 1796074843.5282745,
     "data": {
       "ticker": "PMAM3",
-      "audit_timestamp": "30/11/2026 00:42:04",
+      "audit_timestamp": "30/11/2026 18:40:43",
       "audit_source": "Fundamentus (detalhes.php?papel=PMAM3)",
       "empresa": "PARANAPANEMA S.A. ON",
       "setor": "Siderurgia e Metalurgia",
@@ -2146,10 +2146,10 @@
     }
   },
   "GFSA3": {
-    "cached_time": 1796010129.576967,
+    "cached_time": 1796074845.0411563,
     "data": {
       "ticker": "GFSA3",
-      "audit_timestamp": "30/11/2026 00:42:09",
+      "audit_timestamp": "30/11/2026 18:40:45",
       "audit_source": "Fundamentus (detalhes.php?papel=GFSA3)",
       "empresa": "GAFISA ON",
       "setor": "Construção Civil",
@@ -9306,10 +9306,10 @@
     }
   },
   "CAML3": {
-    "cached_time": 1796010220.5755126,
+    "cached_time": 1796074845.594709,
     "data": {
       "ticker": "CAML3",
-      "audit_timestamp": "30/11/2026 00:43:40",
+      "audit_timestamp": "30/11/2026 18:40:45",
       "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
       "empresa": "CAMIL ON NM",
       "setor": "Alimentos Processados",
