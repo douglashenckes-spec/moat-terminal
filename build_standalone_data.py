@@ -44,7 +44,9 @@ from scoring_engine import (
 logger = logging.getLogger(__name__)
 STANDALONE_CACHE_FILE = os.path.join(CACHE_DIR, "standalone_data.json")
 HISTORICAL_FINANCIALS_FILE = os.path.join(CACHE_DIR, "historical_financials.json")
+INV10_HISTORY_FILE = os.path.join(CACHE_DIR, "investidor10_history.json")
 _HISTORICAL_CACHE: Dict[str, Any] = {}
+_INV10_HISTORY_CACHE: Dict[str, Any] = {}
 
 def get_historical_cache() -> Dict[str, Any]:
     global _HISTORICAL_CACHE
@@ -55,6 +57,66 @@ def get_historical_cache() -> Dict[str, Any]:
         except Exception as e:
             logger.warning("Falha ao carregar cache historico contábil: %s", e)
     return _HISTORICAL_CACHE
+
+def get_inv10_history_cache() -> Dict[str, Any]:
+    global _INV10_HISTORY_CACHE
+    if not _INV10_HISTORY_CACHE and os.path.exists(INV10_HISTORY_FILE):
+        try:
+            with open(INV10_HISTORY_FILE, "r", encoding="utf-8") as f:
+                _INV10_HISTORY_CACHE = json.load(f)
+        except Exception as e:
+            logger.warning("Falha ao carregar cache historico Investidor10: %s", e)
+    return _INV10_HISTORY_CACHE
+
+def ensure_inv10_history_for_tickers(tickers: List[str]) -> None:
+    """
+    Auto-busca inteligente: quando um ativo novo entra no universo líquido da B3
+    e ainda não está em cache/investidor10_history.json, busca seu histórico anual
+    (2021-2025) automaticamente no Investidor10 e salva no cache local.
+    Ativos já em cache geram 0 requisições adicionais.
+    """
+    inv10_cache = get_inv10_history_cache()
+    now_ts = time.time()
+    missing = []
+    for t in tickers:
+        entry = inv10_cache.get(t)
+        if not entry:
+            missing.append(t)
+        elif entry.get("_unavailable") and (now_ts - float(entry.get("_checked_at", 0))) > (30 * 86400):
+            missing.append(t)
+
+    if not missing:
+        return
+
+    try:
+        from fetch_investidor10_history import fetch_single_ticker
+    except Exception as e:
+        logger.warning("Auto-busca Investidor10 indisponível (%s).", e)
+        return
+
+    logger.info("[Investidor10] Auto-buscando histórico 5A para %d novo(s) ativo(s): %s", len(missing), missing)
+    changed = False
+    for t in missing:
+        try:
+            _, parsed, status = fetch_single_ticker(t)
+            if parsed:
+                inv10_cache[t] = parsed
+                changed = True
+                logger.info("[Investidor10] Histórico coletado automaticamente para %s.", t)
+            else:
+                inv10_cache[t] = {"_unavailable": True, "_status": status, "_checked_at": now_ts}
+                changed = True
+                logger.info("[Investidor10] %s sem série disponível (%s); marcado em cache por 30d.", t, status)
+        except Exception as e:
+            logger.warning("[Investidor10] Falha na auto-busca de %s: %s", t, e)
+
+    if changed:
+        try:
+            os.makedirs(CACHE_DIR, exist_ok=True)
+            with open(INV10_HISTORY_FILE, "w", encoding="utf-8") as f:
+                json.dump(inv10_cache, f, ensure_ascii=False, indent=2)
+        except Exception as e:
+            logger.warning("Falha ao salvar investidor10_history.json: %s", e)
 
 
 def classify_balance_sheet_recency(date_str: str) -> Tuple[bool, str]:
@@ -159,6 +221,9 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
                 hist_cache = hv
                 break
     hist_cache = hist_cache or {}
+    all_inv10 = get_inv10_history_cache()
+    inv10_hist = all_inv10.get(ticker) or {}
+    has_inv10 = bool(inv10_hist and any(y in inv10_hist for y in ("2022", "2023", "2024", "2025")))
     rec_2025 = hist_cache.get("2025", {}).get("receita")
 
     if has_real_rec:
@@ -224,6 +289,7 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
             dy_val = dy_cur
         else:
             yr_data = hist_cache.get(yr, {})
+            inv10_yr = inv10_hist.get(yr, {}) if isinstance(inv10_hist.get(yr), dict) else {}
             # Receita contábil oficial arquivada (ajustada para BRL se em USD e pro-forma em fusões)
             rec_real = yr_data.get("receita")
             if rec_real is not None and rec_real > 0:
@@ -242,9 +308,12 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
                 cur_margin = (lucro_ltm / rec_ltm) if rec_ltm > 0 else 0.10
                 lucro_val = rev_val * cur_margin
 
-            # ROE / ROIC contábil oficial arquivado (padronizado na mesma base ROIC/ROE de 2026)
-            roe_real = yr_data.get("roe")
-            if roe_real is not None:
+            # ROE / ROIC histórico real (prioriza série auditada do Investidor10; fallback para CVM/escala)
+            inv10_ret = inv10_yr.get("roe") if is_fin_init else inv10_yr.get("roic")
+            roe_real = inv10_yr.get("roe") if inv10_yr.get("roe") is not None else yr_data.get("roe")
+            if inv10_ret is not None:
+                roic_val = float(inv10_ret)
+            elif roe_real is not None:
                 roic_val = float(roe_real) * (roic_to_roe_scale if float(roe_real) > 0 else 1.0)
             else:
                 roic_val = roic_cur
@@ -270,9 +339,12 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
                 denom_pl = ((1.0 + cagr_pl_est) ** step_back)
                 pl_val = (pl_cur / denom_pl) if denom_pl > 0 else pl_cur
 
-            # Dividend Yield contábil oficial (sem copiar dy_cur cegamente quando div_per_share == 0)
+            # Dividend Yield histórico real (prioriza DY anual oficial do Investidor10 calculado sobre a cotação da época)
+            inv10_dy = inv10_yr.get("dy")
             div_per_share = yr_data.get("div_per_share")
-            if div_per_share is not None and float(div_per_share) > 0 and cotacao > 0:
+            if inv10_dy is not None:
+                dy_val = max(0.0, float(inv10_dy))
+            elif div_per_share is not None and float(div_per_share) > 0 and cotacao > 0:
                 dy_val = float(div_per_share / cotacao)
             elif div_per_share is not None and float(div_per_share) == 0.0:
                 # Só preenche lacuna de 0.0 para concessionárias elétricas/saneamento que pagam dividendo todo ano (ex: CPFE3)
@@ -431,7 +503,8 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
         else:
             r_yr = roic_series[idx]
             yr_hist = hist_cache.get(years[idx], {})
-            roe_yr_raw = yr_hist.get("roe")
+            inv10_yr_s = inv10_hist.get(years[idx], {}) if isinstance(inv10_hist.get(years[idx]), dict) else {}
+            roe_yr_raw = inv10_yr_s.get("roe") if inv10_yr_s.get("roe") is not None else yr_hist.get("roe")
             roe_yr = float(roe_yr_raw) if roe_yr_raw is not None else (r_yr / roic_to_roe_scale if roic_to_roe_scale > 0 else r_yr)
             mrg_yr = (lucro_series[idx] / rev_series[idx]) if rev_series[idx] > 0 else 0.0
 
@@ -521,6 +594,22 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
     if mcap_cur <= 0 and pl_mult_cur is not None and pl_mult_cur > 0 and lucro_series[4] > 0:
         mcap_cur = pl_mult_cur * lucro_series[4]
 
+    # Detector de fator de proporção de classe de ações entre Investidor10 e Fundamentus (ex: TFCO4 PN 10:1 -> razão 6.02x com ROE idêntico)
+    inv10_pl_scale = 1.0
+    inv10_atual = inv10_hist.get("Atual") if isinstance(inv10_hist.get("Atual"), dict) else {}
+    inv10_pl_cur = inv10_atual.get("pl")
+    inv10_roe_cur = inv10_atual.get("roe")
+    fund_roe_cur = row_dict.get("roe")
+    if (
+        inv10_pl_cur is not None and pl_mult_cur is not None
+        and float(inv10_pl_cur) > 1.0 and float(pl_mult_cur) > 1.0
+        and inv10_roe_cur is not None and fund_roe_cur is not None
+        and abs(float(inv10_roe_cur) - float(fund_roe_cur)) <= 0.03
+    ):
+        pl_ratio_src = float(inv10_pl_cur) / float(pl_mult_cur)
+        if pl_ratio_src > 1.80 or pl_ratio_src < 0.55:
+            inv10_pl_scale = pl_ratio_src
+
     pe_series: List[Any] = []
     for idx in range(5):
         if idx == 4:
@@ -531,11 +620,18 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
             else:
                 pe_series.append(None)
         else:
+            inv10_yr_pe = inv10_hist.get(years[idx], {}) if isinstance(inv10_hist.get(years[idx]), dict) else {}
+            inv10_pl_val = inv10_yr_pe.get("pl")
+            if inv10_pl_val is not None:
+                pe_yr = max(-99.9, min(150.0, float(inv10_pl_val) / inv10_pl_scale))
+                pe_series.append(round(pe_yr, 2))
+                continue
+
             l_yr = lucro_series[idx]
             if abs(l_yr) < 1e5 or mcap_cur <= 0:
                 pe_series.append(None)
             else:
-                # Escala histórica de Valor de Mercado do ano (combina evolução de Book Value / Receita com ajuste suave de Moat Score)
+                # Fallback: Escala histórica de Valor de Mercado do ano (quando ausente no Investidor10)
                 if pl_series[4] > 0 and pl_series[idx] > 0:
                     bv_scale = max(0.35, min(2.20, pl_series[idx] / pl_series[4]))
                 else:
@@ -579,6 +675,7 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
         "anos_com_lucro": anos_lucro_str,
         "estabilidade_margens": estabilidade,
         "is_all_profitable": lucros_positivos == 5,
+        "history_source": "Investidor10 (2022-2025) + Fundamentus (LTM)" if has_inv10 else "CVM/Fundamentus",
     }
 
 
@@ -588,6 +685,10 @@ def compile_standalone_dataset(force_refresh: bool = False, force_details: bool 
         force_refresh = True
     logger.info("Iniciando compilacao do dataset standalone (force_refresh=%s, force_details=%s)...", force_refresh, force_details)
     df, audit_timestamp = get_cached_universe(force_refresh=force_refresh)
+
+    # Auto-busca de histórico 5A no Investidor10 apenas para novos ativos ainda fora do cache
+    active_tickers = [str(t).strip().upper() for t in df["ticker"].tolist() if str(t).strip()]
+    ensure_inv10_history_for_tickers(active_tickers)
 
     details_cache: Dict[str, Any] = {}
     if os.path.exists(DETAILS_CACHE_FILE):
