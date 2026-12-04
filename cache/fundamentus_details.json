@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1796382930.6575918,
+    "cached_time": 1796405113.1082442,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "04/12/2026 08:15:30",
+      "audit_timestamp": "04/12/2026 14:25:13",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -2030,10 +2030,10 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1796382931.663003,
+    "cached_time": 1796405114.119274,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "04/12/2026 08:15:31",
+      "audit_timestamp": "04/12/2026 14:25:14",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
@@ -2146,10 +2146,10 @@
     }
   },
   "GFSA3": {
-    "cached_time": 1796382931.154016,
+    "cached_time": 1796405113.61028,
     "data": {
       "ticker": "GFSA3",
-      "audit_timestamp": "04/12/2026 08:15:31",
+      "audit_timestamp": "04/12/2026 14:25:13",
       "audit_source": "Fundamentus (detalhes.php?papel=GFSA3)",
       "empresa": "GAFISA ON",
       "setor": "Construção Civil",
@@ -9306,10 +9306,10 @@
     }
   },
   "CAML3": {
-    "cached_time": 1796382932.634641,
+    "cached_time": 1796405114.669436,
     "data": {
       "ticker": "CAML3",
-      "audit_timestamp": "04/12/2026 08:15:32",
+      "audit_timestamp": "04/12/2026 14:25:14",
       "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
       "empresa": "CAMIL ON NM",
       "setor": "Alimentos Processados",
@@ -9352,7 +9352,7 @@
         "EBIT / Ativo": "4,0%",
         "P/Ativ Circ Liq": "-0.84",
         "ROIC": "5,4%",
-        "Div. Yield": "5,7%",
+        "Div. Yield": "4,3%",
         "ROE": "2,4%",
         "EV / EBITDA": "8.14",
         "Liquidez Corr": "1.96",
@@ -12380,10 +12380,10 @@
     }
   },
   "TPIS3": {
-    "cached_time": 1796382930.1580777,
+    "cached_time": 1796405112.5989816,
     "data": {
       "ticker": "TPIS3",
-      "audit_timestamp": "04/12/2026 08:15:30",
+      "audit_timestamp": "04/12/2026 14:25:12",
       "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
       "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
       "setor": "Transporte",

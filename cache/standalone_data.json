@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "04/12/2026 08:15:29",
+  "audit_timestamp": "04/12/2026 14:25:11",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 212,
@@ -16050,11 +16050,11 @@
       "mrg_liq": 0.1091,
       "mrg_bruta": 0.42060000000000003,
       "div_liq_ebitda": -0.15,
-      "div_yield": 0.0754,
+      "div_yield": 0.0666,
       "earnings_yield_pct": 8.64,
       "ey_spread": 2.14,
-      "payout_implicito": 87.0,
-      "payout_tag": "📈 RETENÇÃO / REINVESTIMENTO",
+      "payout_implicito": 77.0,
+      "payout_tag": "💎 SAUDÁVEL E DISCIPLINADO (40%-85%)",
       "is_commodity_peak": false,
       "is_debt_vulnerable": false,
       "capital_intensity": 0.8229508196721311,
@@ -16130,7 +16130,7 @@
           "EBIT / Ativo": "8,6%",
           "P/Ativ Circ Liq": "5.42",
           "ROIC": "12,5%",
-          "Div. Yield": "7,5%",
+          "Div. Yield": "6,7%",
           "ROE": "8,3%",
           "EV / EBITDA": "5.02",
           "Liquidez Corr": "2.91",
@@ -16181,9 +16181,9 @@
           0.0329,
           0.0284,
           0.0798,
-          0.0754
+          0.0666
         ],
-        "dy_medio_5a": 0.0565,
+        "dy_medio_5a": 0.0548,
         "dy_anos_acima_6": 3,
         "pl_historico": [
           5.37,
@@ -31578,10 +31578,10 @@
       "mrg_liq": 0.0067,
       "mrg_bruta": 0.23399999999999999,
       "div_liq_ebitda": 5.76,
-      "div_yield": 0.056900000000000006,
+      "div_yield": 0.042699999999999995,
       "earnings_yield_pct": 4.03,
       "ey_spread": -2.47,
-      "payout_implicito": 141.0,
+      "payout_implicito": 106.0,
       "payout_tag": "⚠️ INSUSTENTÁVEL (>100% dos Lucros)",
       "is_commodity_peak": false,
       "is_debt_vulnerable": true,
@@ -31604,7 +31604,7 @@
         },
         {
           "title": "2. Estrutura de Capital & Riscos Observados",
-          "content": "**Pontos de Atenção & Riscos:** ⚠️ **Vulnerabilidade a Juros (Selic Alta)**: Alavancagem de 5.76x Dív.Líq/EBITDA impõe expressiva carga de despesas financeiras em ambiente monetário restritivo; ⚠️ **Payout Excedente (141%)**: Proventos superam o lucro líquido LTM gerado, sinalizando que a distribuição é financiada por desalavancagem de caixa ou endividamento.",
+          "content": "**Pontos de Atenção & Riscos:** ⚠️ **Vulnerabilidade a Juros (Selic Alta)**: Alavancagem de 5.76x Dív.Líq/EBITDA impõe expressiva carga de despesas financeiras em ambiente monetário restritivo; ⚠️ **Payout Excedente (106%)**: Proventos superam o lucro líquido LTM gerado, sinalizando que a distribuição é financiada por desalavancagem de caixa ou endividamento.",
           "icon": "shield"
         },
         {
@@ -31615,7 +31615,7 @@
       ],
       "details": {
         "ticker": "CAML3",
-        "audit_timestamp": "04/12/2026 08:15:32",
+        "audit_timestamp": "04/12/2026 14:25:14",
         "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
         "empresa": "CAMIL ON NM",
         "setor": "Alimentos Processados",
@@ -31658,7 +31658,7 @@
           "EBIT / Ativo": "4,0%",
           "P/Ativ Circ Liq": "-0.84",
           "ROIC": "5,4%",
-          "Div. Yield": "5,7%",
+          "Div. Yield": "4,3%",
           "ROE": "2,4%",
           "EV / EBITDA": "8.14",
           "Liquidez Corr": "1.96",
@@ -31709,10 +31709,10 @@
           0.0561,
           0.0569,
           0.0569,
-          0.0569
+          0.0427
         ],
-        "dy_medio_5a": 0.0595,
-        "dy_anos_acima_6": 5,
+        "dy_medio_5a": 0.0567,
+        "dy_anos_acima_6": 4,
         "pl_historico": [
           25.26,
           5.15,
@@ -39774,7 +39774,7 @@
       ],
       "details": {
         "ticker": "ONCO3",
-        "audit_timestamp": "04/12/2026 08:15:30",
+        "audit_timestamp": "04/12/2026 14:25:13",
         "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
         "empresa": "ONCOCLINICAS ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -39973,7 +39973,7 @@
       ],
       "details": {
         "ticker": "GFSA3",
-        "audit_timestamp": "04/12/2026 08:15:31",
+        "audit_timestamp": "04/12/2026 14:25:13",
         "audit_source": "Fundamentus (detalhes.php?papel=GFSA3)",
         "empresa": "GAFISA ON",
         "setor": "Construção Civil",
@@ -40371,7 +40371,7 @@
       ],
       "details": {
         "ticker": "TPIS3",
-        "audit_timestamp": "04/12/2026 08:15:30",
+        "audit_timestamp": "04/12/2026 14:25:12",
         "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
         "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
         "setor": "Transporte",
@@ -40570,7 +40570,7 @@
       ],
       "details": {
         "ticker": "BHIA3",
-        "audit_timestamp": "04/12/2026 08:15:31",
+        "audit_timestamp": "04/12/2026 14:25:14",
         "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
         "empresa": "CASAS BAHIA ON",
         "setor": "Comércio",
