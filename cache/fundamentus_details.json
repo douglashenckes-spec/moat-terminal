@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1796442541.4580224,
+    "cached_time": 1796491797.8134763,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "05/12/2026 00:49:01",
+      "audit_timestamp": "05/12/2026 14:29:57",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -2030,10 +2030,10 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1796442542.8538537,
+    "cached_time": 1796491798.9959254,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "05/12/2026 00:49:02",
+      "audit_timestamp": "05/12/2026 14:29:58",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
@@ -2146,10 +2146,10 @@
     }
   },
   "GFSA3": {
-    "cached_time": 1796442542.1648884,
+    "cached_time": 1796491798.3210332,
     "data": {
       "ticker": "GFSA3",
-      "audit_timestamp": "05/12/2026 00:49:02",
+      "audit_timestamp": "05/12/2026 14:29:58",
       "audit_source": "Fundamentus (detalhes.php?papel=GFSA3)",
       "empresa": "GAFISA ON",
       "setor": "Construção Civil",
@@ -9306,10 +9306,10 @@
     }
   },
   "CAML3": {
-    "cached_time": 1796442543.4342785,
+    "cached_time": 1796491799.7240787,
     "data": {
       "ticker": "CAML3",
-      "audit_timestamp": "05/12/2026 00:49:03",
+      "audit_timestamp": "05/12/2026 14:29:59",
       "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
       "empresa": "CAMIL ON NM",
       "setor": "Alimentos Processados",
@@ -12380,10 +12380,10 @@
     }
   },
   "TPIS3": {
-    "cached_time": 1796442540.752513,
+    "cached_time": 1796491797.3086965,
     "data": {
       "ticker": "TPIS3",
-      "audit_timestamp": "05/12/2026 00:49:00",
+      "audit_timestamp": "05/12/2026 14:29:57",
       "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
       "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
       "setor": "Transporte",
