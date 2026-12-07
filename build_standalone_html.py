@@ -6092,6 +6092,17 @@ html_template = f"""<!DOCTYPE html>
         else payoutColor = 'text-indigo-800 font-semibold';
       }}
 
+      const sb = s.score_breakdown || {{}};
+      const basPct = sb.basileia_pct !== undefined && sb.basileia_pct !== null ? Number(sb.basileia_pct) : null;
+      const debtCardTitle = (s.is_financial && basPct !== null) ? 'Índice Basileia' : 'Dív.Líq / EBITDA';
+      const debtCardVal = (s.is_financial && basPct !== null) ? formatNumberBR(basPct, 1, '%') : debtStr;
+      const debtCardColor = (s.is_financial && basPct !== null)
+        ? (basPct >= 15.0 ? 'text-emerald-700 font-bold' : (basPct >= 13.0 ? 'text-amber-800 font-semibold' : 'text-rose-700 font-bold'))
+        : debtColor;
+      const debtCardSub = (s.is_financial && basPct !== null)
+        ? `${{sb.basileia_quarter || 'Bacen'}} | Mín. ${{sb.basileia_min_pct !== null && sb.basileia_min_pct !== undefined ? formatNumberBR(sb.basileia_min_pct, 1, '%') : '-'}}`
+        : (s.is_financial ? 'Regulação Bacen' : 'Solvência Auditada');
+
       document.getElementById('kpiGrid').innerHTML = `
         <div class="glass-card rounded-xl border border-slate-200 p-2.5 text-center">
           <div class="text-[10px] text-slate-700 uppercase font-bold flex items-center justify-center gap-1">
@@ -6119,11 +6130,11 @@ html_template = f"""<!DOCTYPE html>
         </div>
         <div class="glass-card rounded-xl border border-slate-200 p-2.5 text-center">
           <div class="text-[10px] text-slate-700 uppercase font-bold flex items-center justify-center gap-1">
-            <span>Dív.Líq / EBITDA</span>
+            <span>${{debtCardTitle}}</span>
             <span class="info-badge cursor-pointer" data-tooltip="debt">ⓘ</span>
           </div>
-          <div class="text-sm font-bold ${{debtColor}} mt-0.5">${{debtStr}}</div>
-          <div class="text-[9px] text-slate-500 font-sans mt-0.5">${{s.is_financial ? 'Regulação Bacen' : 'Solvência Auditada'}}</div>
+          <div class="text-sm font-bold ${{debtCardColor}} mt-0.5">${{debtCardVal}}</div>
+          <div class="text-[9px] text-slate-500 font-sans mt-0.5">${{debtCardSub}}</div>
         </div>
         <div class="glass-card rounded-xl border border-slate-200 p-2.5 text-center">
           <div class="text-[10px] text-slate-700 uppercase font-bold flex items-center justify-center gap-1">
@@ -6151,7 +6162,46 @@ html_template = f"""<!DOCTYPE html>
         </span>
       `;
 
+      const res10 = sb.resiliencia_10a || {{}};
+      const convStr = (sb.cash_conversion_pct !== null && sb.cash_conversion_pct !== undefined) ? formatNumberBR(sb.cash_conversion_pct, 0, '%') : 'N/D';
+      const fcfYStr = (sb.fcf_yield_pct !== null && sb.fcf_yield_pct !== undefined) ? formatNumberBR(sb.fcf_yield_pct, 1, '%') : 'N/D';
+      const res10Str = (res10.anos_avaliados && res10.anos_avaliados > 0)
+        ? `${{res10.anos_lucro}}/${{res10.anos_avaliados}} anos c/ lucro${{res10.roe_medio_10a_pct !== null && res10.roe_medio_10a_pct !== undefined ? ' (ROE méd. ' + formatNumberBR(res10.roe_medio_10a_pct, 1, '%') + ')' : ''}}`
+        : 'Série 10A indisponível';
+      const ajustesArr = Array.isArray(sb.ajustes_aplicados) ? sb.ajustes_aplicados : [];
+      const ajustesHtml = ajustesArr.length > 0
+        ? ajustesArr.map(a => `<span class="px-2 py-0.5 rounded-md text-[10px] font-medium ${{a.startsWith('+') ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-amber-50 text-amber-900 border border-amber-200'}}">${{a}}</span>`).join('')
+        : '<span class="text-[10px] text-slate-500 italic">Sem travas ou penalidades adicionais — nota composta puramente pelos 3 pilares auditados.</span>';
+
       document.getElementById('balanceSheetDetails').innerHTML = `
+        <!-- Card 0: Auditoria Factual & Transparência do Score -->
+        <div class="col-span-full glass-card rounded-xl p-3.5 border border-slate-200 bg-slate-50/70 flex flex-col gap-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-1.5">
+            <div class="font-bold text-slate-800 text-xs flex items-center gap-1.5">
+              <span>🔎</span> Transparência do Score &amp; Fatos Auditados (Zero Previsões)
+            </div>
+            <div class="text-[10px] font-mono text-slate-600">
+              Rentabilidade (40%): <b class="text-slate-900">${{formatNumberBR(s.pilar_rentabilidade, 1)}}</b> ·
+              Solidez (35%): <b class="text-slate-900">${{formatNumberBR(s.pilar_solidez, 1)}}</b> ·
+              Consistência (25%): <b class="text-slate-900">${{formatNumberBR(s.pilar_consistencia, 1)}}</b>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px] font-mono">
+            <div class="bg-white rounded-lg border border-slate-200/80 px-2.5 py-1.5 flex justify-between items-center">
+              <span class="text-slate-600 font-sans font-medium">${{s.is_financial ? 'Basileia Auditada:' : 'Conversão FCO / LL:'}}</span>
+              <b class="text-slate-900">${{s.is_financial ? (basPct !== null ? formatNumberBR(basPct, 1, '%') : 'N/D') : convStr}}</b>
+            </div>
+            <div class="bg-white rounded-lg border border-slate-200/80 px-2.5 py-1.5 flex justify-between items-center">
+              <span class="text-slate-600 font-sans font-medium">${{s.is_financial ? 'Basileia Mín. Hist.:' : 'FCF Yield (Caixa Livre):'}}</span>
+              <b class="text-slate-900">${{s.is_financial ? (sb.basileia_min_pct !== null && sb.basileia_min_pct !== undefined ? formatNumberBR(sb.basileia_min_pct, 1, '%') : 'N/D') : fcfYStr}}</b>
+            </div>
+            <div class="bg-white rounded-lg border border-slate-200/80 px-2.5 py-1.5 flex justify-between items-center">
+              <span class="text-slate-600 font-sans font-medium">Ciclo 10A (2016–25):</span>
+              <b class="text-slate-900 text-[10px]">${{res10Str}}</b>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-0.5">${{ajustesHtml}}</div>
+        </div>
         <!-- Card 1: Valuation & Mercado -->
         <div class="glass-card rounded-xl p-4 flex flex-col gap-2 border border-slate-200">
           <div class="font-bold text-amber-900 text-xs flex items-center gap-1.5 border-b border-slate-200 pb-1.5">

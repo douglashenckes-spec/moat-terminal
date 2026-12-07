@@ -301,6 +301,54 @@ def extract_historical_metrics(hist_data: Optional[Dict[str, Any]], cur_roe: Opt
     }
 
 
+def extract_10y_cycle_resilience(inv10_data: Optional[Dict[str, Any]]) -> Dict[str, Any]:
+    """
+    Avalia a resiliência factual em ciclo econômico completo de até 10 anos (2016-2025)
+    usando dados auditados do Investidor10 (recessão 2016, Selic 2%, pandemia 2020, Selic 15%).
+    """
+    if not inv10_data or not isinstance(inv10_data, dict):
+        return {
+            "anos_avaliados": 0,
+            "anos_lucro": 0,
+            "prejuizos": 0,
+            "years_with_loss": [],
+            "roe_medio_10a_pct": None,
+            "roe_std_10a_pct": None,
+        }
+    years_10 = ("2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025")
+    roes: List[float] = []
+    loss_years: List[str] = []
+    for yr in years_10:
+        d = inv10_data.get(yr)
+        if not isinstance(d, dict):
+            continue
+        r = d.get("roe")
+        if r is not None:
+            r_f = float(r)
+            roes.append(r_f)
+            if r_f <= 0.0:
+                loss_years.append(yr)
+    if not roes:
+        return {
+            "anos_avaliados": 0,
+            "anos_lucro": 0,
+            "prejuizos": 0,
+            "years_with_loss": [],
+            "roe_medio_10a_pct": None,
+            "roe_std_10a_pct": None,
+        }
+    avg_r = sum(roes) / len(roes)
+    std_r = math.sqrt(sum((x - avg_r) ** 2 for x in roes) / (len(roes) - 1)) if len(roes) >= 2 else None
+    return {
+        "anos_avaliados": len(roes),
+        "anos_lucro": len(roes) - len(loss_years),
+        "prejuizos": len(loss_years),
+        "years_with_loss": loss_years,
+        "roe_medio_10a_pct": round(avg_r * 100.0, 1),
+        "roe_std_10a_pct": round(std_r * 100.0, 1) if std_r is not None else None,
+    }
+
+
 def calculate_financial_institution_quality(row: Dict[str, Any], hist_data: Optional[Dict[str, Any]] = None, sector_name: str = "") -> Dict[str, Any]:
     """
     MÓDULO BANCÁRIO & MOAT TERMINAL: Scoring Especializado para Instituições Financeiras.
@@ -362,6 +410,29 @@ def calculate_financial_institution_quality(row: Dict[str, Any], hist_data: Opti
     elif r_pct < 10.0:
         base_solidez = max(30.0, base_solidez - 12.0)
 
+    # Integração do Índice de Basileia Auditado (Bancos) na Solidez Patrimonial
+    inv10_data = row.get("inv10_data") if isinstance(row.get("inv10_data"), dict) else {}
+    bas_info = inv10_data.get("_basileia") if isinstance(inv10_data.get("_basileia"), dict) else None
+    bas_pct = float(bas_info["latest_pct"]) if (bas_info and bas_info.get("latest_pct") is not None) else None
+    bas_min = float(bas_info["min_hist_pct"]) if (bas_info and bas_info.get("min_hist_pct") is not None) else None
+    ajustes_aplicados: List[str] = []
+
+    if not is_insurance and bas_pct is not None:
+        if bas_pct >= 16.0:
+            base_solidez = min(94.0, base_solidez + 2.5)
+            ajustes_aplicados.append(f"+2,5 pts Solidez: Basileia robusta ({bas_pct:.1f}%)")
+        elif bas_pct >= 14.0:
+            base_solidez = min(93.0, base_solidez + 0.5)
+        elif bas_pct >= 12.0:
+            base_solidez = max(30.0, base_solidez - 4.5)
+            ajustes_aplicados.append(f"-4,5 pts Solidez: Basileia mais justa ({bas_pct:.1f}%)")
+        else:
+            base_solidez = max(25.0, base_solidez - 12.0)
+            ajustes_aplicados.append(f"-12,0 pts Solidez: Basileia pressionada ({bas_pct:.1f}%)")
+        if bas_min is not None and bas_min < 11.0:
+            base_solidez = max(25.0, base_solidez - 2.0)
+            ajustes_aplicados.append(f"-2,0 pts Solidez: Mínima histórica de Basileia < 11% ({bas_min:.1f}%)")
+
     score_pilar_solidez = base_solidez
 
     # Pilar 3: Consistência & Histórico (Peso 25%)
@@ -383,6 +454,20 @@ def calculate_financial_institution_quality(row: Dict[str, Any], hist_data: Opti
         penalidade_vol = min(12.0, (roe_std - 0.07) * 100.0)
         score_pilar_consistencia = max(20.0, score_pilar_consistencia - penalidade_vol)
 
+    # Resiliência de Ciclo Completo 10 Anos (2016-2025)
+    res10 = extract_10y_cycle_resilience(inv10_data)
+    if res10["anos_avaliados"] >= 8 and res10["prejuizos"] == 0 and (res10["roe_medio_10a_pct"] or 0.0) >= 12.0:
+        score_pilar_consistencia = min(94.0, score_pilar_consistencia + 2.5)
+        ajustes_aplicados.append(f"+2,5 pts Consistência: 100% lucrativa em {res10['anos_avaliados']} anos (ROE médio {res10['roe_medio_10a_pct']:.1f}%)")
+    elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] >= 3:
+        score_pilar_consistencia = max(20.0, score_pilar_consistencia - 8.0)
+        ajustes_aplicados.append(f"-8,0 pts Consistência: {res10['prejuizos']} anos de prejuízo no ciclo 10A")
+    elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] == 2:
+        score_pilar_consistencia = max(20.0, score_pilar_consistencia - 4.0)
+        ajustes_aplicados.append("-4,0 pts Consistência: 2 anos de prejuízo no ciclo 10A")
+    elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] == 1:
+        score_pilar_consistencia = max(20.0, score_pilar_consistencia - 1.5)
+
     # Quality Score Final Ponderado
     quality_score = (
         (score_pilar_rentabilidade * 0.40) +
@@ -398,13 +483,29 @@ def calculate_financial_institution_quality(row: Dict[str, Any], hist_data: Opti
     min_roe_pct = min(r_pct, cur_roe_pct)
     if min_roe_pct < 10.0:
         roe_cap = round(50.0 + max(0.0, min_roe_pct) * 1.4, 1)
+        if quality_score > roe_cap:
+            ajustes_aplicados.append(f"Trava CFA: ROE abaixo de 10% (teto {roe_cap:.1f})")
         quality_score = min(quality_score, roe_cap)
     elif min_roe_pct < 15.0:
+        if quality_score > 74.5:
+            ajustes_aplicados.append("Trava CFA: ROE abaixo do Ke bancário de 15% (teto 74,5)")
         quality_score = min(quality_score, 74.5)
 
     # Trava de Escala Bancária (Bancos de pequeno porte / nicho com PL < R$ 4 Bilhões possuem funding mais caro e carteira concentrada)
     if not is_insurance and pl_val < 4_000_000_000:
+        if quality_score > 72.5:
+            ajustes_aplicados.append("Trava Prudencial: Banco de menor porte (PL < R$ 4 bi, teto 72,5)")
         quality_score = min(quality_score, 72.5)
+
+    # Trava de Basileia Pressionada (< 12%) ou Ciclo 10A com >= 3 Prejuízos
+    if not is_insurance and bas_pct is not None and bas_pct < 12.0:
+        if quality_score > 70.0:
+            ajustes_aplicados.append(f"Trava Prudencial: Basileia < 12% ({bas_pct:.1f}%, teto 70,0)")
+        quality_score = min(quality_score, 70.0)
+    if res10["anos_avaliados"] >= 7 and res10["prejuizos"] >= 3:
+        if quality_score > 70.5:
+            ajustes_aplicados.append(f"Trava Ciclo 10A: {res10['prejuizos']} prejuízos em 10 anos (teto 70,5)")
+        quality_score = min(quality_score, 70.5)
 
     if quality_score >= 80.0:
         quality_tier = "Tier 1: Classe Mundial (Wide/Narrow Moat)"
@@ -435,6 +536,14 @@ def calculate_financial_institution_quality(row: Dict[str, Any], hist_data: Opti
             "liq_corr": score_pilar_solidez,
             "cresc_rec5a": s_cresc,
             "mrg_bruta": s_mrg,
+        },
+        "score_breakdown": {
+            "pesos": {"rentabilidade": 40, "solidez": 35, "consistencia": 25},
+            "basileia_pct": bas_pct,
+            "basileia_quarter": bas_info.get("latest_quarter") if bas_info else None,
+            "basileia_min_pct": bas_min,
+            "resiliencia_10a": res10,
+            "ajustes_aplicados": ajustes_aplicados,
         },
     }
 
@@ -572,6 +681,59 @@ def calculate_business_quality(row: Dict[str, Any], sector_name: str = "", hist_
 
     score_pilar_consistencia = (base_cons * 0.40) + (s_cresc * 0.30) + (s_mrg_bruta * 0.30)
 
+    # Auditoria Factual de Caixa (DFC: FCO/LL e FCF) + Resiliência de Ciclo Completo 10 Anos (2016-2025)
+    inv10_data = row.get("inv10_data") if isinstance(row.get("inv10_data"), dict) else {}
+    cf_info = inv10_data.get("_cashflow") if isinstance(inv10_data.get("_cashflow"), dict) else None
+    res10 = extract_10y_cycle_resilience(inv10_data)
+    ajustes_aplicados: List[str] = []
+
+    fco_12m = cf_info.get("fco_12m") if cf_info else None
+    fcf_12m = cf_info.get("fcf_12m") if cf_info else None
+    capex_12m = cf_info.get("capex_12m") if cf_info else None
+    anos_fco_pos = cf_info.get("anos_fco_pos", 0) if cf_info else 0
+    anos_fcf_pos = cf_info.get("anos_fcf_pos", 0) if cf_info else 0
+    total_anos_dfc = cf_info.get("total_anos_dfc", 0) if cf_info else 0
+
+    cash_conversion_pct: Optional[float] = None
+    if fco_12m is not None and lucro_num is not None and lucro_num > 0:
+        cash_conversion_pct = round((float(fco_12m) / float(lucro_num)) * 100.0, 1)
+
+    val_merc = det.get("valor_mercado")
+    fcf_yield_pct: Optional[float] = None
+    if fcf_12m is not None and val_merc is not None and float(val_merc) > 0:
+        fcf_yield_pct = round((float(fcf_12m) / float(val_merc)) * 100.0, 2)
+
+    has_operating_cash_burn = False
+    has_weak_cash_conversion = False
+    if cf_info and fco_12m is not None and lucro_num is not None and lucro_num > 0:
+        if float(fco_12m) < 0 and (fcf_12m is None or float(fcf_12m) < 0):
+            if is_util:
+                score_pilar_consistencia = max(20.0, score_pilar_consistencia - 4.0)
+                ajustes_aplicados.append("-4,0 pts Consistência: FCO negativo em ciclo de Capex regulado")
+            else:
+                has_operating_cash_burn = True
+                score_pilar_consistencia = max(15.0, score_pilar_consistencia - 10.0)
+                ajustes_aplicados.append(f"-10,0 pts Consistência: Lucro contábil com queima de caixa operacional (FCO/LL {cash_conversion_pct:.0f}%)")
+        elif (not is_util) and cash_conversion_pct is not None and cash_conversion_pct < 50.0 and (fcf_12m is not None and float(fcf_12m) < 0):
+            has_weak_cash_conversion = True
+            score_pilar_consistencia = max(20.0, score_pilar_consistencia - 6.0)
+            ajustes_aplicados.append(f"-6,0 pts Consistência: Baixa conversão em caixa (FCO/LL {cash_conversion_pct:.0f}% e FCF negativo)")
+        elif cash_conversion_pct is not None and cash_conversion_pct >= 85.0 and (fcf_12m is not None and float(fcf_12m) > 0) and (total_anos_dfc >= 3 and anos_fco_pos == total_anos_dfc):
+            score_pilar_consistencia = min(94.0, score_pilar_consistencia + 3.0)
+            ajustes_aplicados.append(f"+3,0 pts Consistência: Conversão de caixa auditada forte (FCO/LL {cash_conversion_pct:.0f}%, {anos_fco_pos}/{total_anos_dfc} anos FCO+)")
+
+    if res10["anos_avaliados"] >= 8 and res10["prejuizos"] == 0 and (res10["roe_medio_10a_pct"] or 0.0) >= 12.0:
+        score_pilar_consistencia = min(94.0, score_pilar_consistencia + 2.5)
+        ajustes_aplicados.append(f"+2,5 pts Consistência: 100% lucrativa em {res10['anos_avaliados']} anos (ROE médio {res10['roe_medio_10a_pct']:.1f}%)")
+    elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] >= 3:
+        score_pilar_consistencia = max(20.0, score_pilar_consistencia - 8.0)
+        ajustes_aplicados.append(f"-8,0 pts Consistência: {res10['prejuizos']} anos de prejuízo no ciclo 10A ({', '.join(res10['years_with_loss'][:5])})")
+    elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] == 2:
+        score_pilar_consistencia = max(20.0, score_pilar_consistencia - 4.0)
+        ajustes_aplicados.append(f"-4,0 pts Consistência: 2 anos de prejuízo no ciclo 10A ({', '.join(res10['years_with_loss'])})")
+    elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] == 1:
+        score_pilar_consistencia = max(20.0, score_pilar_consistencia - 1.5)
+
     # Prêmio CFA de Compounder (integrado DENTRO dos pilares; exige ROE >= 14.5% e crescimento positivo de receita, ou Caixa Líquido c/ ROIC >= 18%)
     cresc_raw = row.get("cresc_rec5a")
     cresc_val = float(cresc_raw) if cresc_raw is not None and str(cresc_raw).lower() not in ["none", "nan"] else 0.0
@@ -694,6 +856,26 @@ def calculate_business_quality(row: Dict[str, Any], sector_name: str = "", hist_
             if dle_num >= max_dle_cap or (not is_util and dle_num >= 2.5 and roe_val is not None and roe_val < 0) or (is_util and dle_num >= 4.0 and roe_val is not None and roe_val < 0.10):
                 quality_score = min(45.0 if not is_util else 55.0, quality_score)
 
+        # Travas Factuais de Conversão de Caixa (DFC) e Ciclo Completo 10A
+        if has_operating_cash_burn:
+            cb_cap = 64.5 if (total_anos_dfc >= 3 and anos_fco_pos <= total_anos_dfc / 2.0) else 68.5
+            if quality_score > cb_cap:
+                ajustes_aplicados.append(f"Trava DFC: Queima de caixa operacional com lucro contábil (teto {cb_cap:.1f})")
+            quality_score = min(quality_score, cb_cap)
+        elif has_weak_cash_conversion:
+            if quality_score > 76.5:
+                ajustes_aplicados.append("Trava DFC: Conversão de caixa < 50% com FCF negativo (teto 76,5)")
+            quality_score = min(quality_score, 76.5)
+
+        if res10["anos_avaliados"] >= 7 and res10["prejuizos"] >= 3:
+            if quality_score > 72.5:
+                ajustes_aplicados.append(f"Trava Ciclo 10A: {res10['prejuizos']} anos de prejuízo em 10 anos (teto 72,5)")
+            quality_score = min(quality_score, 72.5)
+        elif res10["anos_avaliados"] >= 7 and res10["prejuizos"] == 2:
+            if quality_score > 78.5:
+                ajustes_aplicados.append("Trava Ciclo 10A: 2 anos de prejuízo em 10 anos (impede Tier 1, teto 78,5)")
+            quality_score = min(quality_score, 78.5)
+
         quality_score = round(max(10.0, min(92.5, quality_score)), 1)
 
         if quality_score >= 80.0:
@@ -726,6 +908,20 @@ def calculate_business_quality(row: Dict[str, Any], sector_name: str = "", hist_
             "liq_corr": s_liq_corr,
             "cresc_rec5a": s_cresc,
             "mrg_bruta": s_mrg_bruta,
+        },
+        "score_breakdown": {
+            "pesos": {"rentabilidade": 40, "solidez": 35, "consistencia": 25},
+            "fco_12m": fco_12m,
+            "fcf_12m": fcf_12m,
+            "capex_12m": capex_12m,
+            "cash_conversion_pct": cash_conversion_pct,
+            "fcf_yield_pct": fcf_yield_pct,
+            "anos_fco_pos": anos_fco_pos,
+            "anos_fcf_pos": anos_fcf_pos,
+            "total_anos_dfc": total_anos_dfc,
+            "dfc_quarter": cf_info.get("latest_quarter") if cf_info else None,
+            "resiliencia_10a": res10,
+            "ajustes_aplicados": ajustes_aplicados,
         },
     }
 

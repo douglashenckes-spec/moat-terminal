@@ -899,6 +899,7 @@ def compile_standalone_dataset(force_refresh: bool = False, force_details: bool 
             pl_run_rate = round(mcap / lucro_run_rate, 2)
         row_dict["pl_run_rate"] = pl_run_rate
         row_dict["details"] = det_entry
+        row_dict["inv10_data"] = get_inv10_history_cache().get(ticker) or {}
         q = calculate_business_quality(row_dict, sector, ticker_hist)
         v = evaluate_entry_valuation(row_dict, sector, quality_score=q.get("quality_score"))
         bullets = generate_cfa_verdict(ticker, empresa, q, v, row_dict)
@@ -1022,6 +1023,7 @@ def compile_standalone_dataset(force_refresh: bool = False, force_details: bool 
             "is_debt_vulnerable": False if is_fin_item else v.get("is_debt_vulnerable", False),
             "capital_intensity": None if is_fin_item else v.get("capital_intensity"),
             "sub_scores": q["sub_scores"],
+            "score_breakdown": q.get("score_breakdown", {}),
             "rationale": v.get("rationale", ""),
             "cfa_bullets": bullets,
             "details": det_entry,
@@ -1046,6 +1048,7 @@ def compile_standalone_dataset(force_refresh: bool = False, force_details: bool 
                     st["pilar_solidez"] = canon["pilar_solidez"]
                     st["pilar_consistencia"] = canon["pilar_consistencia"]
                     st["sub_scores"] = canon["sub_scores"]
+                    st["score_breakdown"] = canon.get("score_breakdown", {})
                     if "historical_5y" in st and "historical_5y" in canon:
                         st["historical_5y"]["score_history"] = list(canon["historical_5y"]["score_history"])
                         st["historical_5y"]["score_delta_5y"] = canon["historical_5y"]["score_delta_5y"]
