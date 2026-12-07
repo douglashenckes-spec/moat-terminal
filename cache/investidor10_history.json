@@ -17230,8 +17230,56 @@
     }
   },
   "AURA33": {
-    "_unavailable": true,
-    "_status": "no_id",
-    "_checked_at": 1796410005.73554
+    "2023": {
+      "pl": -81.03,
+      "pvp": 1.52,
+      "dy": 0.0847,
+      "roe": -0.0188,
+      "roic": -0.01,
+      "mrg_liq": -0.0475,
+      "lpa": -0.08,
+      "vpa": 4.36
+    },
+    "2024": {
+      "pl": -26.78,
+      "pvp": 3.64,
+      "dy": 0.0626,
+      "roe": -0.1126,
+      "roic": -0.0509,
+      "mrg_liq": -0.0509,
+      "ev_ebitda": 5.96,
+      "div_liq_ebitda": 0.6,
+      "lpa": -0.42,
+      "vpa": 3.08
+    },
+    "2025": {
+      "pl": -51.02,
+      "pvp": 15.23,
+      "dy": 0.0297,
+      "roe": -0.3247,
+      "roic": -0.1374,
+      "mrg_liq": -0.0861,
+      "ev_ebitda": 25.14,
+      "div_liq_ebitda": 0.16,
+      "lpa": -0.96,
+      "vpa": 3.21
+    },
+    "Atual": {
+      "pl": 19.57,
+      "pvp": 11.64,
+      "dy": 0.0391,
+      "payout": 0.7789,
+      "roe": 0.7378,
+      "roic": 0.2866,
+      "mrg_liq": 0.2292,
+      "ev_ebitda": 9.46,
+      "div_liq_ebitda": 0.22,
+      "lpa": 3.69,
+      "vpa": 6.21
+    },
+    "_meta": {
+      "ticker_id": 868,
+      "source": "https://investidor10.com.br/api/bdr/historico-indicadores/868/5/"
+    }
   }
 }

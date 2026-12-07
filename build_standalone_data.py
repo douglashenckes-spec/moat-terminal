@@ -506,7 +506,8 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
             inv10_yr_s = inv10_hist.get(years[idx], {}) if isinstance(inv10_hist.get(years[idx]), dict) else {}
             roe_yr_raw = inv10_yr_s.get("roe") if inv10_yr_s.get("roe") is not None else yr_hist.get("roe")
             roe_yr = float(roe_yr_raw) if roe_yr_raw is not None else (r_yr / roic_to_roe_scale if roic_to_roe_scale > 0 else r_yr)
-            mrg_yr = (lucro_series[idx] / rev_series[idx]) if rev_series[idx] > 0 else 0.0
+            mrg_yr_inv = inv10_yr_s.get("mrg_liq")
+            mrg_yr = float(mrg_yr_inv) if mrg_yr_inv is not None else ((lucro_series[idx] / rev_series[idx]) if rev_series[idx] > 0 else 0.0)
 
             if is_fin_init:
                 raw_rent_yr = (0.85 * score_roe(r_yr) + 0.15 * score_mrg_liq(mrg_yr)) if (use_fin_mrg and 0.10 <= mrg_yr <= 0.80) else score_roe(r_yr)
@@ -517,14 +518,22 @@ def generate_5y_history(ticker: str, row_dict: Dict[str, Any], det_entry: Dict[s
             # 1. Pilar Rentabilidade do Ano (ancorado na estrutura real de 2026 + variação auditada do ano)
             pilar_rent_yr = max(0.0, min(94.0 * sector_factor, pilar_rent_2026 + (raw_rent_yr - raw_rent_2026) * 0.80))
 
-            # 2. Pilar Solidez do Ano
+            # 2. Pilar Solidez do Ano (usa Dívida Líquida / EBITDA histórica real do Investidor10 quando disponível)
             if pl_series[idx] < 0:
                 pilar_sol_yr = 0.0
             else:
                 delta_sol = 0.0
                 if pl_series[4] > 0 and pl_series[idx] > 0:
                     pl_ratio = pl_series[idx] / pl_series[4]
-                    delta_sol += max(-6.0, min(6.0, (pl_ratio - 1.0) * 8.0))
+                    delta_sol += max(-5.0, min(5.0, (pl_ratio - 1.0) * 6.0))
+                if not is_fin_init:
+                    dle_yr_raw = inv10_yr_s.get("div_liq_ebitda")
+                    if dle_yr_raw is not None and dle_num is not None:
+                        dle_yr = max(-3.0, min(8.0, float(dle_yr_raw)))
+                        dle_cur_c = max(-3.0, min(8.0, float(dle_num)))
+                        # Se em `yr` a empresa era mais alavancada que hoje (dle_yr > dle_cur_c), a solidez era menor naquele ano
+                        dle_coef = 3.2 if is_util_sec else 5.5
+                        delta_sol += max(-18.0, min(18.0, (dle_cur_c - dle_yr) * dle_coef))
                 if is_fin_init:
                     r_yr_pct = r_yr * 100.0 if abs(r_yr) < 2.0 else r_yr
                     if r_yr_pct < 10.0 and (r_2026 * 100.0) >= 10.0:
@@ -935,6 +944,37 @@ def compile_standalone_dataset(force_refresh: bool = False, force_details: bool 
 
         is_fin_item = q.get("is_financial", False) or (ticker in ["ITSA3", "ITSA4"])
 
+        # Cruzamento de Payout Real (Investidor10) vs Payout Implícito (DY * P/L) para evitar ruído de data ex-dividendo
+        payout_final = (v.get("payout_implicito") * 100.0) if v.get("payout_implicito") is not None else None
+        payout_tag_final = v.get("payout_tag", "N/D")
+        inv10_t = get_inv10_history_cache().get(ticker) or {}
+        inv10_cur_p = (inv10_t.get("Atual") or {}) if isinstance(inv10_t.get("Atual"), dict) else {}
+        inv10_pay_raw = inv10_cur_p.get("payout")
+        inv10_pl_chk = inv10_cur_p.get("pl")
+        fund_pl_chk = row_dict.get("pl")
+        has_class_offset = (
+            inv10_pl_chk is not None and fund_pl_chk is not None
+            and float(inv10_pl_chk) > 1.0 and float(fund_pl_chk) > 1.0
+            and (float(inv10_pl_chk) / float(fund_pl_chk) > 1.80 or float(inv10_pl_chk) / float(fund_pl_chk) < 0.55)
+        )
+        if (
+            not has_class_offset
+            and payout_final is not None
+            and float(row_dict.get("pl") or 0) > 0
+            and inv10_pay_raw is not None
+            and 0.0 <= float(inv10_pay_raw) <= 2.50
+        ):
+            inv10_pay_pct = round(float(inv10_pay_raw) * 100.0, 1)
+            if abs(payout_final - inv10_pay_pct) > 20.0:
+                # Quando há divergência > 20 p.p. (ex: variação brusca de preço perto de data-com), usa o payout contábil auditado
+                payout_final = inv10_pay_pct
+                if payout_final > 105.0:
+                    payout_tag_final = "⚠️ INSUSTENTÁVEL (>100% dos Lucros)"
+                elif 40.0 <= payout_final <= 85.0:
+                    payout_tag_final = "💎 SAUDÁVEL E DISCIPLINADO (40%-85%)"
+                else:
+                    payout_tag_final = "📈 RETENÇÃO / REINVESTIMENTO"
+
         stock_item = {
             "ticker": ticker,
             "empresa": empresa,
@@ -976,8 +1016,8 @@ def compile_standalone_dataset(force_refresh: bool = False, force_details: bool 
             "div_yield": row_dict.get("div_yield"),
             "earnings_yield_pct": v.get("earnings_yield_pct"),
             "ey_spread": v.get("ey_spread"),
-            "payout_implicito": (v.get("payout_implicito") * 100.0) if v.get("payout_implicito") is not None else None,
-            "payout_tag": v.get("payout_tag", "N/D"),
+            "payout_implicito": payout_final,
+            "payout_tag": payout_tag_final,
             "is_commodity_peak": v.get("is_commodity_peak", False),
             "is_debt_vulnerable": False if is_fin_item else v.get("is_debt_vulnerable", False),
             "capital_intensity": None if is_fin_item else v.get("capital_intensity"),

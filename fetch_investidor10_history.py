@@ -38,12 +38,15 @@ INDICATOR_MAP = {
     "P/L": ("pl", False),
     "P/VP": ("pvp", False),
     "Dividend Yield": ("dy", True),
+    "Dividend Yield (DY)": ("dy", True),
     "Payout": ("payout", True),
     "ROE": ("roe", True),
     "ROIC": ("roic", True),
     "Margem Líquida": ("mrg_liq", True),
     "EV/Ebitda": ("ev_ebitda", False),
+    "EV/EBITDA": ("ev_ebitda", False),
     "Dívida Líquida / Ebitda": ("div_liq_ebitda", False),
+    "Dívida Líquida / EBITDA": ("div_liq_ebitda", False),
     "LPA": ("lpa", False),
     "VPA": ("vpa", False),
 }
@@ -78,41 +81,62 @@ def parse_inv10_payload(raw_json: Dict[str, Any]) -> Dict[str, Dict[str, Optiona
 
 
 def fetch_single_ticker(ticker: str) -> tuple[str, Optional[Dict[str, Any]], str]:
-    url = f"https://investidor10.com.br/acoes/{ticker.lower()}/"
+    t_low = ticker.lower()
+    is_bdr = bool(re.search(r"(32|33|34|35|39)$", t_low))
+    routes = (
+        [
+            (f"https://investidor10.com.br/bdrs/{t_low}/", r"/api/bdr/historico-indicadores/(\d+)/", "https://investidor10.com.br/api/bdr/historico-indicadores/{tid}/5/"),
+            (f"https://investidor10.com.br/acoes/{t_low}/", r"/api/historico-indicadores/(\d+)/", "https://investidor10.com.br/api/historico-indicadores/{tid}/5/?v=2"),
+        ]
+        if is_bdr
+        else [
+            (f"https://investidor10.com.br/acoes/{t_low}/", r"/api/historico-indicadores/(\d+)/", "https://investidor10.com.br/api/historico-indicadores/{tid}/5/?v=2"),
+            (f"https://investidor10.com.br/bdrs/{t_low}/", r"/api/bdr/historico-indicadores/(\d+)/", "https://investidor10.com.br/api/bdr/historico-indicadores/{tid}/5/"),
+        ]
+    )
+
     session = requests.Session()
     session.headers.update(HEADERS)
+    last_status = "failed"
 
-    for attempt in range(2):
-        try:
-            r = session.get(url, timeout=15)
-            if r.status_code == 404:
-                return ticker, None, "404"
-            if r.status_code != 200:
-                time.sleep(0.8)
-                continue
-            m = re.search(r"/api/historico-indicadores/(\d+)/", r.text)
-            if not m:
-                return ticker, None, "no_id"
-            tid = m.group(1)
-            api_url = f"https://investidor10.com.br/api/historico-indicadores/{tid}/5/?v=2"
-            r2 = session.get(api_url, headers={"Referer": url}, timeout=15)
-            if r2.status_code != 200:
-                time.sleep(0.8)
-                continue
-            raw_json = r2.json()
-            if not isinstance(raw_json, dict) or not raw_json:
-                return ticker, None, "empty_json"
-            parsed = parse_inv10_payload(raw_json)
-            if not parsed:
-                return ticker, None, "no_years"
-            parsed["_meta"] = {"ticker_id": int(tid), "source": api_url}
-            return ticker, parsed, "ok"
-        except Exception as e:
-            if attempt == 0:
-                time.sleep(1.0)
-            else:
-                return ticker, None, f"err:{e}"
-    return ticker, None, "failed"
+    for url, id_regex, api_tpl in routes:
+        for attempt in range(2):
+            try:
+                r = session.get(url, timeout=15)
+                if r.status_code == 404:
+                    last_status = "404"
+                    break
+                if r.status_code != 200:
+                    last_status = f"http_{r.status_code}"
+                    time.sleep(0.8)
+                    continue
+                m = re.search(id_regex, r.text)
+                if not m:
+                    last_status = "no_id"
+                    break
+                tid = m.group(1)
+                api_url = api_tpl.format(tid=tid)
+                r2 = session.get(api_url, headers={"Referer": url}, timeout=15)
+                if r2.status_code != 200:
+                    last_status = f"api_{r2.status_code}"
+                    time.sleep(0.8)
+                    continue
+                raw_json = r2.json()
+                if not isinstance(raw_json, dict) or not raw_json:
+                    last_status = "empty_json"
+                    break
+                parsed = parse_inv10_payload(raw_json)
+                if not parsed:
+                    last_status = "no_years"
+                    break
+                parsed["_meta"] = {"ticker_id": int(tid), "source": api_url}
+                return ticker, parsed, "ok"
+            except Exception as e:
+                if attempt == 0:
+                    time.sleep(1.0)
+                else:
+                    last_status = f"err:{e}"
+    return ticker, None, last_status
 
 
 def main() -> None:
