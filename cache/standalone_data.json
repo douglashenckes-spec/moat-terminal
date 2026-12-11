@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "11/12/2026 04:48:42",
+  "audit_timestamp": "11/12/2026 08:46:27",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 207,
@@ -35572,7 +35572,7 @@
       ],
       "details": {
         "ticker": "CAML3",
-        "audit_timestamp": "10/12/2026 23:01:37",
+        "audit_timestamp": "11/12/2026 08:46:30",
         "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
         "empresa": "CAMIL ON NM",
         "setor": "Alimentos Processados",
@@ -44537,7 +44537,7 @@
       ],
       "details": {
         "ticker": "ONCO3",
-        "audit_timestamp": "10/12/2026 23:00:18",
+        "audit_timestamp": "11/12/2026 08:46:29",
         "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
         "empresa": "ONCOCLINICAS ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -44773,7 +44773,7 @@
       ],
       "details": {
         "ticker": "GFSA3",
-        "audit_timestamp": "10/12/2026 23:00:18",
+        "audit_timestamp": "11/12/2026 08:46:29",
         "audit_source": "Fundamentus (detalhes.php?papel=GFSA3)",
         "empresa": "GAFISA ON",
         "setor": "Construção Civil",
@@ -45006,7 +45006,7 @@
       ],
       "details": {
         "ticker": "TPIS3",
-        "audit_timestamp": "10/12/2026 23:00:12",
+        "audit_timestamp": "11/12/2026 08:46:28",
         "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
         "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
         "setor": "Transporte",
@@ -45703,7 +45703,7 @@
       ],
       "details": {
         "ticker": "BHIA3",
-        "audit_timestamp": "10/12/2026 23:00:19",
+        "audit_timestamp": "11/12/2026 08:46:30",
         "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
         "empresa": "CASAS BAHIA ON",
         "setor": "Comércio",
