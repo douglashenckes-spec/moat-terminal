@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "13/12/2026 03:06:18",
+  "audit_timestamp": "13/12/2026 06:46:28",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 207,
@@ -111,7 +111,7 @@
       ],
       "details": {
         "ticker": "WEGE3",
-        "audit_timestamp": "12/12/2026 04:52:55",
+        "audit_timestamp": "13/12/2026 06:48:24",
         "audit_source": "Fundamentus (detalhes.php?papel=WEGE3)",
         "empresa": "WEG SA ON N1",
         "setor": "Máquinas e Equipamentos",
@@ -332,7 +332,7 @@
       ],
       "details": {
         "ticker": "BBSE3",
-        "audit_timestamp": "12/12/2026 04:52:22",
+        "audit_timestamp": "13/12/2026 06:47:37",
         "audit_source": "Fundamentus (detalhes.php?papel=BBSE3)",
         "empresa": "BBSEGURIDADE ON NM",
         "setor": "Previdência e Seguros",
@@ -554,7 +554,7 @@
       ],
       "details": {
         "ticker": "BPAC11",
-        "audit_timestamp": "12/12/2026 04:52:35",
+        "audit_timestamp": "13/12/2026 06:47:56",
         "audit_source": "Fundamentus (detalhes.php?papel=BPAC11)",
         "empresa": "BTGP BANCO UNT",
         "setor": "Intermediários Financeiros",
@@ -779,7 +779,7 @@
       ],
       "details": {
         "ticker": "CXSE3",
-        "audit_timestamp": "12/12/2026 04:52:37",
+        "audit_timestamp": "13/12/2026 06:47:59",
         "audit_source": "Fundamentus (detalhes.php?papel=CXSE3)",
         "empresa": "CAIXA SEGURI ON NM",
         "setor": "Previdência e Seguros",
@@ -1000,7 +1000,7 @@
       ],
       "details": {
         "ticker": "PSSA3",
-        "audit_timestamp": "12/12/2026 04:52:19",
+        "audit_timestamp": "13/12/2026 06:47:34",
         "audit_source": "Fundamentus (detalhes.php?papel=PSSA3)",
         "empresa": "PORTO SEGURO SA ON",
         "setor": "Previdência e Seguros",
@@ -1221,7 +1221,7 @@
       ],
       "details": {
         "ticker": "B3SA3",
-        "audit_timestamp": "12/12/2026 04:52:40",
+        "audit_timestamp": "13/12/2026 06:48:03",
         "audit_source": "Fundamentus (detalhes.php?papel=B3SA3)",
         "empresa": "B3 ON",
         "setor": "Serviços Financeiros Diversos",
@@ -1449,7 +1449,7 @@
       ],
       "details": {
         "ticker": "ABEV3",
-        "audit_timestamp": "12/12/2026 04:52:44",
+        "audit_timestamp": "13/12/2026 06:48:09",
         "audit_source": "Fundamentus (detalhes.php?papel=ABEV3)",
         "empresa": "AMBEV S/A ON",
         "setor": "Bebidas",
@@ -1674,7 +1674,7 @@
       ],
       "details": {
         "ticker": "TOTS3",
-        "audit_timestamp": "12/12/2026 04:52:39",
+        "audit_timestamp": "13/12/2026 06:48:01",
         "audit_source": "Fundamentus (detalhes.php?papel=TOTS3)",
         "empresa": "TOTVS ON NM",
         "setor": "Programas e Serviços",
@@ -1895,7 +1895,7 @@
       ],
       "details": {
         "ticker": "ITUB4",
-        "audit_timestamp": "12/12/2026 04:52:32",
+        "audit_timestamp": "13/12/2026 06:47:52",
         "audit_source": "Fundamentus (detalhes.php?papel=ITUB4)",
         "empresa": "ITAUUNIBANCO PN N1",
         "setor": "Intermediários Financeiros",
@@ -2122,7 +2122,7 @@
       ],
       "details": {
         "ticker": "ITUB3",
-        "audit_timestamp": "12/12/2026 04:52:34",
+        "audit_timestamp": "13/12/2026 06:47:54",
         "audit_source": "Fundamentus (detalhes.php?papel=ITUB3)",
         "empresa": "ITAUUNIBANCO ON N1",
         "setor": "Intermediários Financeiros",
@@ -2353,7 +2353,7 @@
       ],
       "details": {
         "ticker": "TFCO4",
-        "audit_timestamp": "12/12/2026 04:52:31",
+        "audit_timestamp": "13/12/2026 06:47:50",
         "audit_source": "Fundamentus (detalhes.php?papel=TFCO4)",
         "empresa": "TRACK FIELD PN",
         "setor": "Tecidos, Vestuário e Calçados",
@@ -2578,7 +2578,7 @@
       ],
       "details": {
         "ticker": "INTB3",
-        "audit_timestamp": "12/12/2026 04:52:27",
+        "audit_timestamp": "13/12/2026 06:47:45",
         "audit_source": "Fundamentus (detalhes.php?papel=INTB3)",
         "empresa": "INTELBRAS ON NM",
         "setor": "Computadores e Equipamentos",
@@ -2805,7 +2805,7 @@
       ],
       "details": {
         "ticker": "MULT3",
-        "audit_timestamp": "12/12/2026 04:52:32",
+        "audit_timestamp": "13/12/2026 06:47:52",
         "audit_source": "Fundamentus (detalhes.php?papel=MULT3)",
         "empresa": "Multiplan ON N2",
         "setor": "Exploração de Imóveis",
@@ -3032,7 +3032,7 @@
       ],
       "details": {
         "ticker": "CPFE3",
-        "audit_timestamp": "12/12/2026 04:52:27",
+        "audit_timestamp": "13/12/2026 06:47:44",
         "audit_source": "Fundamentus (detalhes.php?papel=CPFE3)",
         "empresa": "CPFL ENERGIA S.A. ON",
         "setor": "Energia Elétrica",
@@ -3253,7 +3253,7 @@
       ],
       "details": {
         "ticker": "ITSA4",
-        "audit_timestamp": "12/12/2026 04:52:23",
+        "audit_timestamp": "13/12/2026 06:47:39",
         "audit_source": "Fundamentus (detalhes.php?papel=ITSA4)",
         "empresa": "ITAÚSA PN N1",
         "setor": "Intermediários Financeiros",
@@ -3474,7 +3474,7 @@
       ],
       "details": {
         "ticker": "ITSA3",
-        "audit_timestamp": "12/12/2026 04:52:24",
+        "audit_timestamp": "13/12/2026 06:47:41",
         "audit_source": "Fundamentus (detalhes.php?papel=ITSA3)",
         "empresa": "ITAÚSA ON N1",
         "setor": "Intermediários Financeiros",
@@ -3701,7 +3701,7 @@
       ],
       "details": {
         "ticker": "VULC3",
-        "audit_timestamp": "12/12/2026 04:52:08",
+        "audit_timestamp": "13/12/2026 06:47:18",
         "audit_source": "Fundamentus (detalhes.php?papel=VULC3)",
         "empresa": "VULCABRAS S/A. ON",
         "setor": "Tecidos, Vestuário e Calçados",
@@ -3926,7 +3926,7 @@
       ],
       "details": {
         "ticker": "VIVA3",
-        "audit_timestamp": "12/12/2026 04:52:14",
+        "audit_timestamp": "13/12/2026 06:47:26",
         "audit_source": "Fundamentus (detalhes.php?papel=VIVA3)",
         "empresa": "VIVARA S.A. ON NM",
         "setor": "Tecidos, Vestuário e Calçados",
@@ -4151,7 +4151,7 @@
       ],
       "details": {
         "ticker": "RDOR3",
-        "audit_timestamp": "12/12/2026 04:52:46",
+        "audit_timestamp": "13/12/2026 06:48:12",
         "audit_source": "Fundamentus (detalhes.php?papel=RDOR3)",
         "empresa": "REDE D OR ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -4378,7 +4378,7 @@
       ],
       "details": {
         "ticker": "SBSP3",
-        "audit_timestamp": "12/12/2026 04:52:40",
+        "audit_timestamp": "13/12/2026 06:48:03",
         "audit_source": "Fundamentus (detalhes.php?papel=SBSP3)",
         "empresa": "SABESP ON NM",
         "setor": "Água e Saneamento",
@@ -4605,7 +4605,7 @@
       ],
       "details": {
         "ticker": "LREN3",
-        "audit_timestamp": "12/12/2026 04:52:11",
+        "audit_timestamp": "13/12/2026 06:47:22",
         "audit_source": "Fundamentus (detalhes.php?papel=LREN3)",
         "empresa": "RENNER ON",
         "setor": "Comércio",
@@ -4832,7 +4832,7 @@
       ],
       "details": {
         "ticker": "RADL3",
-        "audit_timestamp": "12/12/2026 04:52:50",
+        "audit_timestamp": "13/12/2026 06:48:17",
         "audit_source": "Fundamentus (detalhes.php?papel=RADL3)",
         "empresa": "RAIADROGASIL ON",
         "setor": "Comércio e Distribuição",
@@ -5057,7 +5057,7 @@
       ],
       "details": {
         "ticker": "CURY3",
-        "audit_timestamp": "12/12/2026 04:52:15",
+        "audit_timestamp": "13/12/2026 06:47:28",
         "audit_source": "Fundamentus (detalhes.php?papel=CURY3)",
         "empresa": "CURY S/A ON NM",
         "setor": "Construção Civil",
@@ -5284,7 +5284,7 @@
       ],
       "details": {
         "ticker": "EGIE3",
-        "audit_timestamp": "12/12/2026 04:52:31",
+        "audit_timestamp": "13/12/2026 06:47:50",
         "audit_source": "Fundamentus (detalhes.php?papel=EGIE3)",
         "empresa": "ENGIE BRASIL ON",
         "setor": "Energia Elétrica",
@@ -5511,7 +5511,7 @@
       ],
       "details": {
         "ticker": "TGMA3",
-        "audit_timestamp": "12/12/2026 04:52:19",
+        "audit_timestamp": "13/12/2026 06:47:33",
         "audit_source": "Fundamentus (detalhes.php?papel=TGMA3)",
         "empresa": "Tegma ON NM",
         "setor": "Transporte",
@@ -5738,7 +5738,7 @@
       ],
       "details": {
         "ticker": "CMIG4",
-        "audit_timestamp": "12/12/2026 04:52:08",
+        "audit_timestamp": "13/12/2026 06:47:19",
         "audit_source": "Fundamentus (detalhes.php?papel=CMIG4)",
         "empresa": "CEMIG PN N1",
         "setor": "Energia Elétrica",
@@ -5965,7 +5965,7 @@
       ],
       "details": {
         "ticker": "CMIG3",
-        "audit_timestamp": "12/12/2026 04:52:29",
+        "audit_timestamp": "13/12/2026 06:47:47",
         "audit_source": "Fundamentus (detalhes.php?papel=CMIG3)",
         "empresa": "CEMIG ON N1",
         "setor": "Energia Elétrica",
@@ -6192,7 +6192,7 @@
       ],
       "details": {
         "ticker": "VLID3",
-        "audit_timestamp": "12/12/2026 04:52:06",
+        "audit_timestamp": "13/12/2026 06:47:16",
         "audit_source": "Fundamentus (detalhes.php?papel=VLID3)",
         "empresa": "VALID ON NM",
         "setor": "Serviços Diversos",
@@ -6417,7 +6417,7 @@
       ],
       "details": {
         "ticker": "PLPL3",
-        "audit_timestamp": "12/12/2026 04:51:52",
+        "audit_timestamp": "13/12/2026 06:46:56",
         "audit_source": "Fundamentus (detalhes.php?papel=PLPL3)",
         "empresa": "PLANOEPLANO ON NM",
         "setor": "Construção Civil",
@@ -6642,7 +6642,7 @@
       ],
       "details": {
         "ticker": "CSMG3",
-        "audit_timestamp": "12/12/2026 04:52:47",
+        "audit_timestamp": "13/12/2026 06:48:13",
         "audit_source": "Fundamentus (detalhes.php?papel=CSMG3)",
         "empresa": "COPASA MG ON",
         "setor": "Água e Saneamento",
@@ -6863,7 +6863,7 @@
       ],
       "details": {
         "ticker": "WIZC3",
-        "audit_timestamp": "12/12/2026 04:52:04",
+        "audit_timestamp": "13/12/2026 06:47:13",
         "audit_source": "Fundamentus (detalhes.php?papel=WIZC3)",
         "empresa": "WIZ CO ON",
         "setor": "Previdência e Seguros",
@@ -7088,7 +7088,7 @@
       ],
       "details": {
         "ticker": "FIQE3",
-        "audit_timestamp": "12/12/2026 04:52:38",
+        "audit_timestamp": "13/12/2026 06:48:00",
         "audit_source": "Fundamentus (detalhes.php?papel=FIQE3)",
         "empresa": "UNIFIQUE ON NM",
         "setor": "Telecomunicações",
@@ -7313,7 +7313,7 @@
       ],
       "details": {
         "ticker": "TIMS3",
-        "audit_timestamp": "12/12/2026 04:51:34",
+        "audit_timestamp": "13/12/2026 06:46:30",
         "audit_source": "Fundamentus (detalhes.php?papel=TIMS3)",
         "empresa": "TIM ON NM",
         "setor": "Telecomunicações",
@@ -7534,7 +7534,7 @@
       ],
       "details": {
         "ticker": "BRSR6",
-        "audit_timestamp": "12/12/2026 04:51:55",
+        "audit_timestamp": "13/12/2026 06:47:00",
         "audit_source": "Fundamentus (detalhes.php?papel=BRSR6)",
         "empresa": "BANRISUL S/A PNB",
         "setor": "Intermediários Financeiros",
@@ -7763,7 +7763,7 @@
       ],
       "details": {
         "ticker": "BBDC3",
-        "audit_timestamp": "12/12/2026 04:52:06",
+        "audit_timestamp": "13/12/2026 06:47:15",
         "audit_source": "Fundamentus (detalhes.php?papel=BBDC3)",
         "empresa": "BANCO BRADESCO S.A. ON N1",
         "setor": "Intermediários Financeiros",
@@ -7992,7 +7992,7 @@
       ],
       "details": {
         "ticker": "ABCB4",
-        "audit_timestamp": "12/12/2026 04:52:10",
+        "audit_timestamp": "13/12/2026 06:47:21",
         "audit_source": "Fundamentus (detalhes.php?papel=ABCB4)",
         "empresa": "ABC Brasil PN N2",
         "setor": "Intermediários Financeiros",
@@ -8221,7 +8221,7 @@
       ],
       "details": {
         "ticker": "BBDC4",
-        "audit_timestamp": "12/12/2026 04:52:11",
+        "audit_timestamp": "13/12/2026 06:47:22",
         "audit_source": "Fundamentus (detalhes.php?papel=BBDC4)",
         "empresa": "BANCO BRADESCO S.A. PN N1",
         "setor": "Intermediários Financeiros",
@@ -8449,7 +8449,7 @@
       ],
       "details": {
         "ticker": "SANB4",
-        "audit_timestamp": "12/12/2026 04:52:17",
+        "audit_timestamp": "13/12/2026 06:47:31",
         "audit_source": "Fundamentus (detalhes.php?papel=SANB4)",
         "empresa": "SANTANDER PN",
         "setor": "Intermediários Financeiros",
@@ -8677,7 +8677,7 @@
       ],
       "details": {
         "ticker": "SANB11",
-        "audit_timestamp": "12/12/2026 04:52:19",
+        "audit_timestamp": "13/12/2026 06:47:33",
         "audit_source": "Fundamentus (detalhes.php?papel=SANB11)",
         "empresa": "SANTANDER UNT",
         "setor": "Intermediários Financeiros",
@@ -8905,7 +8905,7 @@
       ],
       "details": {
         "ticker": "SANB3",
-        "audit_timestamp": "12/12/2026 04:52:20",
+        "audit_timestamp": "13/12/2026 06:47:35",
         "audit_source": "Fundamentus (detalhes.php?papel=SANB3)",
         "empresa": "SANTANDER ON",
         "setor": "Intermediários Financeiros",
@@ -9138,7 +9138,7 @@
       ],
       "details": {
         "ticker": "LEVE3",
-        "audit_timestamp": "12/12/2026 04:52:13",
+        "audit_timestamp": "13/12/2026 06:47:25",
         "audit_source": "Fundamentus (detalhes.php?papel=LEVE3)",
         "empresa": "MAHLE METAL LEVE ON",
         "setor": "Automóveis e Motocicletas",
@@ -9365,7 +9365,7 @@
       ],
       "details": {
         "ticker": "PRIO3",
-        "audit_timestamp": "12/12/2026 04:52:24",
+        "audit_timestamp": "13/12/2026 06:47:41",
         "audit_source": "Fundamentus (detalhes.php?papel=PRIO3)",
         "empresa": "PETRORIO ON NM",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -9594,7 +9594,7 @@
       ],
       "details": {
         "ticker": "AURA33",
-        "audit_timestamp": "12/12/2026 04:52:41",
+        "audit_timestamp": "13/12/2026 06:48:04",
         "audit_source": "Fundamentus (detalhes.php?papel=AURA33)",
         "empresa": "AURA 360 DR3",
         "setor": "Mineração",
@@ -9821,7 +9821,7 @@
       ],
       "details": {
         "ticker": "CLSC4",
-        "audit_timestamp": "12/12/2026 04:52:14",
+        "audit_timestamp": "13/12/2026 06:47:26",
         "audit_source": "Fundamentus (detalhes.php?papel=CLSC4)",
         "empresa": "CELESC PN N2",
         "setor": "Energia Elétrica",
@@ -10044,7 +10044,7 @@
       ],
       "details": {
         "ticker": "BMEB4",
-        "audit_timestamp": "12/12/2026 04:52:22",
+        "audit_timestamp": "13/12/2026 06:47:38",
         "audit_source": "Fundamentus (detalhes.php?papel=BMEB4)",
         "empresa": "BANCO MERCANTIL DO BRASIL S/A PN",
         "setor": "Intermediários Financeiros",
@@ -10284,7 +10284,7 @@
       ],
       "details": {
         "ticker": "MILS3",
-        "audit_timestamp": "12/12/2026 04:52:22",
+        "audit_timestamp": "13/12/2026 06:47:38",
         "audit_source": "Fundamentus (detalhes.php?papel=MILS3)",
         "empresa": "MILLS ON NM",
         "setor": "Diversos",
@@ -10511,7 +10511,7 @@
       ],
       "details": {
         "ticker": "POMO3",
-        "audit_timestamp": "12/12/2026 04:51:53",
+        "audit_timestamp": "13/12/2026 06:46:58",
         "audit_source": "Fundamentus (detalhes.php?papel=POMO3)",
         "empresa": "MARCOPOLO ON",
         "setor": "Material de Transporte",
@@ -10738,7 +10738,7 @@
       ],
       "details": {
         "ticker": "POMO4",
-        "audit_timestamp": "12/12/2026 04:51:56",
+        "audit_timestamp": "13/12/2026 06:47:01",
         "audit_source": "Fundamentus (detalhes.php?papel=POMO4)",
         "empresa": "MARCOPOLO PN N2",
         "setor": "Material de Transporte",
@@ -10965,7 +10965,7 @@
       ],
       "details": {
         "ticker": "TAEE3",
-        "audit_timestamp": "12/12/2026 04:52:25",
+        "audit_timestamp": "13/12/2026 06:47:42",
         "audit_source": "Fundamentus (detalhes.php?papel=TAEE3)",
         "empresa": "TAESA N2",
         "setor": "Energia Elétrica",
@@ -11192,7 +11192,7 @@
       ],
       "details": {
         "ticker": "TAEE11",
-        "audit_timestamp": "12/12/2026 04:52:25",
+        "audit_timestamp": "13/12/2026 06:47:42",
         "audit_source": "Fundamentus (detalhes.php?papel=TAEE11)",
         "empresa": "TAESA UNT",
         "setor": "Energia Elétrica",
@@ -11419,7 +11419,7 @@
       ],
       "details": {
         "ticker": "TAEE4",
-        "audit_timestamp": "12/12/2026 04:52:26",
+        "audit_timestamp": "13/12/2026 06:47:43",
         "audit_source": "Fundamentus (detalhes.php?papel=TAEE4)",
         "empresa": "TAESA PN N2",
         "setor": "Energia Elétrica",
@@ -11646,7 +11646,7 @@
       ],
       "details": {
         "ticker": "FRAS3",
-        "audit_timestamp": "12/12/2026 04:52:48",
+        "audit_timestamp": "13/12/2026 06:48:15",
         "audit_source": "Fundamentus (detalhes.php?papel=FRAS3)",
         "empresa": "FRAS-LE S.A. ON",
         "setor": "Material de Transporte",
@@ -11877,7 +11877,7 @@
       ],
       "details": {
         "ticker": "PINE4",
-        "audit_timestamp": "12/12/2026 04:51:56",
+        "audit_timestamp": "13/12/2026 06:47:02",
         "audit_source": "Fundamentus (detalhes.php?papel=PINE4)",
         "empresa": "Pine PN",
         "setor": "Intermediários Financeiros",
@@ -12111,7 +12111,7 @@
       ],
       "details": {
         "ticker": "ISAE4",
-        "audit_timestamp": "12/12/2026 04:52:12",
+        "audit_timestamp": "13/12/2026 06:47:24",
         "audit_source": "Fundamentus (detalhes.php?papel=ISAE4)",
         "empresa": "ISA ENERGIA PN",
         "setor": "Energia Elétrica",
@@ -12336,7 +12336,7 @@
       ],
       "details": {
         "ticker": "CPLE3",
-        "audit_timestamp": "12/12/2026 04:52:39",
+        "audit_timestamp": "13/12/2026 06:48:02",
         "audit_source": "Fundamentus (detalhes.php?papel=CPLE3)",
         "empresa": "COPEL ON",
         "setor": "Energia Elétrica",
@@ -12563,7 +12563,7 @@
       ],
       "details": {
         "ticker": "ENGI11",
-        "audit_timestamp": "12/12/2026 04:52:41",
+        "audit_timestamp": "13/12/2026 06:48:05",
         "audit_source": "Fundamentus (detalhes.php?papel=ENGI11)",
         "empresa": "ENERGISA UNT N2",
         "setor": "Energia Elétrica",
@@ -12792,7 +12792,7 @@
       ],
       "details": {
         "ticker": "CEAB3",
-        "audit_timestamp": "12/12/2026 04:51:54",
+        "audit_timestamp": "13/12/2026 06:46:59",
         "audit_source": "Fundamentus (detalhes.php?papel=CEAB3)",
         "empresa": "CEA MODAS ON NM",
         "setor": "Comércio",
@@ -13019,7 +13019,7 @@
       ],
       "details": {
         "ticker": "VIVT3",
-        "audit_timestamp": "12/12/2026 04:52:45",
+        "audit_timestamp": "13/12/2026 06:48:10",
         "audit_source": "Fundamentus (detalhes.php?papel=VIVT3)",
         "empresa": "TELEF BRASIL ON",
         "setor": "Telecomunicações",
@@ -13240,7 +13240,7 @@
       ],
       "details": {
         "ticker": "BMGB4",
-        "audit_timestamp": "12/12/2026 04:52:02",
+        "audit_timestamp": "13/12/2026 06:47:09",
         "audit_source": "Fundamentus (detalhes.php?papel=BMGB4)",
         "empresa": "BANCO BMG PN N1",
         "setor": "Intermediários Financeiros",
@@ -13474,7 +13474,7 @@
       ],
       "details": {
         "ticker": "UGPA3",
-        "audit_timestamp": "12/12/2026 04:52:13",
+        "audit_timestamp": "13/12/2026 06:47:25",
         "audit_source": "Fundamentus (detalhes.php?papel=UGPA3)",
         "empresa": "ULTRAPAR PARTICIPAÇÕES SA ON",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -13701,7 +13701,7 @@
       ],
       "details": {
         "ticker": "ALPA4",
-        "audit_timestamp": "12/12/2026 04:52:35",
+        "audit_timestamp": "13/12/2026 06:47:55",
         "audit_source": "Fundamentus (detalhes.php?papel=ALPA4)",
         "empresa": "ALPARGATAS PN N1",
         "setor": "Tecidos, Vestuário e Calçados",
@@ -13929,7 +13929,7 @@
       ],
       "details": {
         "ticker": "SAPR4",
-        "audit_timestamp": "12/12/2026 04:52:48",
+        "audit_timestamp": "13/12/2026 06:48:14",
         "audit_source": "Fundamentus (detalhes.php?papel=SAPR4)",
         "empresa": "SANEPAR PN",
         "setor": "Água e Saneamento",
@@ -14157,7 +14157,7 @@
       ],
       "details": {
         "ticker": "SAPR11",
-        "audit_timestamp": "12/12/2026 04:52:49",
+        "audit_timestamp": "13/12/2026 06:48:16",
         "audit_source": "Fundamentus (detalhes.php?papel=SAPR11)",
         "empresa": "SANEPAR UNT N2",
         "setor": "Água e Saneamento",
@@ -14385,7 +14385,7 @@
       ],
       "details": {
         "ticker": "SAPR3",
-        "audit_timestamp": "12/12/2026 04:52:51",
+        "audit_timestamp": "13/12/2026 06:48:19",
         "audit_source": "Fundamentus (detalhes.php?papel=SAPR3)",
         "empresa": "SANEPAR ON",
         "setor": "Água e Saneamento",
@@ -14616,7 +14616,7 @@
       ],
       "details": {
         "ticker": "PETR4",
-        "audit_timestamp": "12/12/2026 04:51:55",
+        "audit_timestamp": "13/12/2026 06:47:01",
         "audit_source": "Fundamentus (detalhes.php?papel=PETR4)",
         "empresa": "PETROBRAS PN",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -14847,7 +14847,7 @@
       ],
       "details": {
         "ticker": "PETR3",
-        "audit_timestamp": "12/12/2026 04:51:57",
+        "audit_timestamp": "13/12/2026 06:47:04",
         "audit_source": "Fundamentus (detalhes.php?papel=PETR3)",
         "empresa": "PETROBRAS ON",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -15074,7 +15074,7 @@
       ],
       "details": {
         "ticker": "VBBR3",
-        "audit_timestamp": "12/12/2026 04:52:06",
+        "audit_timestamp": "13/12/2026 06:47:15",
         "audit_source": "Fundamentus (detalhes.php?papel=VBBR3)",
         "empresa": "VIBRA ON",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -15295,7 +15295,7 @@
       ],
       "details": {
         "ticker": "BRBI11",
-        "audit_timestamp": "12/12/2026 04:52:15",
+        "audit_timestamp": "13/12/2026 06:47:28",
         "audit_source": "Fundamentus (detalhes.php?papel=BRBI11)",
         "empresa": "BR PARTNERS UNT N2",
         "setor": "Intermediários Financeiros",
@@ -15524,7 +15524,7 @@
       ],
       "details": {
         "ticker": "VALE3",
-        "audit_timestamp": "12/12/2026 04:53:00",
+        "audit_timestamp": "13/12/2026 06:48:32",
         "audit_source": "Fundamentus (detalhes.php?papel=VALE3)",
         "empresa": "VALE ON NM",
         "setor": "Mineração",
@@ -15753,7 +15753,7 @@
       ],
       "details": {
         "ticker": "RENT4",
-        "audit_timestamp": "12/12/2026 04:52:18",
+        "audit_timestamp": "13/12/2026 06:47:32",
         "audit_source": "Fundamentus (detalhes.php?papel=RENT4)",
         "empresa": "LOCALIZA PN NM",
         "setor": "Diversos",
@@ -15982,7 +15982,7 @@
       ],
       "details": {
         "ticker": "RENT3",
-        "audit_timestamp": "12/12/2026 04:52:20",
+        "audit_timestamp": "13/12/2026 06:47:35",
         "audit_source": "Fundamentus (detalhes.php?papel=RENT3)",
         "empresa": "LOCALIZA ON",
         "setor": "Diversos",
@@ -16207,7 +16207,7 @@
       ],
       "details": {
         "ticker": "VTRU3",
-        "audit_timestamp": "12/12/2026 04:51:51",
+        "audit_timestamp": "13/12/2026 06:46:55",
         "audit_source": "Fundamentus (detalhes.php?papel=VTRU3)",
         "empresa": "VITRUEDUCA ON NM",
         "setor": "Diversos",
@@ -16437,7 +16437,7 @@
       ],
       "details": {
         "ticker": "JHSF3",
-        "audit_timestamp": "12/12/2026 04:51:53",
+        "audit_timestamp": "13/12/2026 06:46:57",
         "audit_source": "Fundamentus (detalhes.php?papel=JHSF3)",
         "empresa": "JHSF Part ON NM",
         "setor": "Construção Civil",
@@ -16668,7 +16668,7 @@
       ],
       "details": {
         "ticker": "SEER3",
-        "audit_timestamp": "12/12/2026 04:52:03",
+        "audit_timestamp": "13/12/2026 06:47:11",
         "audit_source": "Fundamentus (detalhes.php?papel=SEER3)",
         "empresa": "SER EDUCA ON NM",
         "setor": "Diversos",
@@ -16893,7 +16893,7 @@
       ],
       "details": {
         "ticker": "CMIN3",
-        "audit_timestamp": "12/12/2026 04:52:50",
+        "audit_timestamp": "13/12/2026 06:48:17",
         "audit_source": "Fundamentus (detalhes.php?papel=CMIN3)",
         "empresa": "CSNMINERACAO ON N2",
         "setor": "Mineração",
@@ -17120,7 +17120,7 @@
       ],
       "details": {
         "ticker": "PGMN3",
-        "audit_timestamp": "12/12/2026 04:52:05",
+        "audit_timestamp": "13/12/2026 06:47:14",
         "audit_source": "Fundamentus (detalhes.php?papel=PGMN3)",
         "empresa": "PAGUE MENOS ON NM",
         "setor": "Comércio e Distribuição",
@@ -17347,7 +17347,7 @@
       ],
       "details": {
         "ticker": "VAMO3",
-        "audit_timestamp": "12/12/2026 04:52:26",
+        "audit_timestamp": "13/12/2026 06:47:43",
         "audit_source": "Fundamentus (detalhes.php?papel=VAMO3)",
         "empresa": "VAMOS ON NM",
         "setor": "Diversos",
@@ -17577,7 +17577,7 @@
       ],
       "details": {
         "ticker": "KEPL3",
-        "audit_timestamp": "12/12/2026 04:52:42",
+        "audit_timestamp": "13/12/2026 06:48:06",
         "audit_source": "Fundamentus (detalhes.php?papel=KEPL3)",
         "empresa": "KEPLER WEBER SA ON",
         "setor": "Máquinas e Equipamentos",
@@ -17804,7 +17804,7 @@
       ],
       "details": {
         "ticker": "BLAU3",
-        "audit_timestamp": "12/12/2026 04:52:37",
+        "audit_timestamp": "13/12/2026 06:47:59",
         "audit_source": "Fundamentus (detalhes.php?papel=BLAU3)",
         "empresa": "BLAU ON NM",
         "setor": "Comércio e Distribuição",
@@ -18031,7 +18031,7 @@
       ],
       "details": {
         "ticker": "MATD3",
-        "audit_timestamp": "12/12/2026 04:52:33",
+        "audit_timestamp": "13/12/2026 06:47:53",
         "audit_source": "Fundamentus (detalhes.php?papel=MATD3)",
         "empresa": "MATER DEI ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -18262,7 +18262,7 @@
       ],
       "details": {
         "ticker": "RANI3",
-        "audit_timestamp": "12/12/2026 04:52:36",
+        "audit_timestamp": "13/12/2026 06:47:57",
         "audit_source": "Fundamentus (detalhes.php?papel=RANI3)",
         "empresa": "IRANI ON",
         "setor": "Madeira e Papel",
@@ -18493,7 +18493,7 @@
       ],
       "details": {
         "ticker": "TEND3",
-        "audit_timestamp": "12/12/2026 04:51:54",
+        "audit_timestamp": "13/12/2026 06:47:00",
         "audit_source": "Fundamentus (detalhes.php?papel=TEND3)",
         "empresa": "Tenda ON NM",
         "setor": "Construção Civil",
@@ -18718,7 +18718,7 @@
       ],
       "details": {
         "ticker": "GGPS3",
-        "audit_timestamp": "12/12/2026 04:52:27",
+        "audit_timestamp": "13/12/2026 06:47:45",
         "audit_source": "Fundamentus (detalhes.php?papel=GGPS3)",
         "empresa": "GPS ON NM",
         "setor": "Serviços Diversos",
@@ -18943,7 +18943,7 @@
       ],
       "details": {
         "ticker": "ASAI3",
-        "audit_timestamp": "12/12/2026 04:52:35",
+        "audit_timestamp": "13/12/2026 06:47:56",
         "audit_source": "Fundamentus (detalhes.php?papel=ASAI3)",
         "empresa": "ASSAI ON NM",
         "setor": "Comércio e Distribuição",
@@ -19171,7 +19171,7 @@
       ],
       "details": {
         "ticker": "FLRY3",
-        "audit_timestamp": "12/12/2026 04:52:44",
+        "audit_timestamp": "13/12/2026 06:48:08",
         "audit_source": "Fundamentus (detalhes.php?papel=FLRY3)",
         "empresa": "FLEURY ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -19398,7 +19398,7 @@
       ],
       "details": {
         "ticker": "SLCE3",
-        "audit_timestamp": "12/12/2026 04:52:43",
+        "audit_timestamp": "13/12/2026 06:48:07",
         "audit_source": "Fundamentus (detalhes.php?papel=SLCE3)",
         "empresa": "SLC Agricola ON NM",
         "setor": "Agropecuária",
@@ -19629,7 +19629,7 @@
       ],
       "details": {
         "ticker": "GGBR4",
-        "audit_timestamp": "12/12/2026 04:52:47",
+        "audit_timestamp": "13/12/2026 06:48:12",
         "audit_source": "Fundamentus (detalhes.php?papel=GGBR4)",
         "empresa": "GERDAU S.A. PN N1",
         "setor": "Siderurgia e Metalurgia",
@@ -19862,7 +19862,7 @@
       ],
       "details": {
         "ticker": "EMBJ3",
-        "audit_timestamp": "12/12/2026 04:52:59",
+        "audit_timestamp": "13/12/2026 06:48:30",
         "audit_source": "Fundamentus (detalhes.php?papel=EMBJ3)",
         "empresa": "EMBRAER ON NM",
         "setor": "Material de Transporte",
@@ -20089,7 +20089,7 @@
       ],
       "details": {
         "ticker": "RECV3",
-        "audit_timestamp": "12/12/2026 04:51:59",
+        "audit_timestamp": "13/12/2026 06:47:07",
         "audit_source": "Fundamentus (detalhes.php?papel=RECV3)",
         "empresa": "PETRORECONCA ON NM",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -20312,7 +20312,7 @@
       ],
       "details": {
         "ticker": "BBAS3",
-        "audit_timestamp": "12/12/2026 04:52:17",
+        "audit_timestamp": "13/12/2026 06:47:30",
         "audit_source": "Fundamentus (detalhes.php?papel=BBAS3)",
         "empresa": "BANCO DO BRASIL S.A. ON",
         "setor": "Intermediários Financeiros",
@@ -20543,7 +20543,7 @@
       ],
       "details": {
         "ticker": "PNVL3",
-        "audit_timestamp": "12/12/2026 04:52:37",
+        "audit_timestamp": "13/12/2026 06:47:58",
         "audit_source": "Fundamentus (detalhes.php?papel=PNVL3)",
         "empresa": "PANVEL FARMÁCIAS ON",
         "setor": "Comércio e Distribuição",
@@ -20774,7 +20774,7 @@
       ],
       "details": {
         "ticker": "RAIL3",
-        "audit_timestamp": "12/12/2026 04:52:52",
+        "audit_timestamp": "13/12/2026 06:48:20",
         "audit_source": "Fundamentus (detalhes.php?papel=RAIL3)",
         "empresa": "RUMO S.A. ON NM",
         "setor": "Transporte",
@@ -21001,7 +21001,7 @@
       ],
       "details": {
         "ticker": "HYPE3",
-        "audit_timestamp": "12/12/2026 04:52:30",
+        "audit_timestamp": "13/12/2026 06:47:49",
         "audit_source": "Fundamentus (detalhes.php?papel=HYPE3)",
         "empresa": "HYPERA ON",
         "setor": "Comércio e Distribuição",
@@ -21231,7 +21231,7 @@
       ],
       "details": {
         "ticker": "GOAU4",
-        "audit_timestamp": "12/12/2026 04:52:43",
+        "audit_timestamp": "13/12/2026 06:48:07",
         "audit_source": "Fundamentus (detalhes.php?papel=GOAU4)",
         "empresa": "METALÚRGICA GERDAU PN N1",
         "setor": "Siderurgia e Metalurgia",
@@ -21458,7 +21458,7 @@
       ],
       "details": {
         "ticker": "DEXP3",
-        "audit_timestamp": "12/12/2026 04:52:03",
+        "audit_timestamp": "13/12/2026 06:47:12",
         "audit_source": "Fundamentus (detalhes.php?papel=DEXP3)",
         "empresa": "DEXXOS PAR ON",
         "setor": "Químicos",
@@ -21683,7 +21683,7 @@
       ],
       "details": {
         "ticker": "EUCA4",
-        "audit_timestamp": "12/12/2026 04:51:58",
+        "audit_timestamp": "13/12/2026 06:47:04",
         "audit_source": "Fundamentus (detalhes.php?papel=EUCA4)",
         "empresa": "EUCATEX PN",
         "setor": "Madeira e Papel",
@@ -21910,7 +21910,7 @@
       ],
       "details": {
         "ticker": "ALUP11",
-        "audit_timestamp": "12/12/2026 04:52:34",
+        "audit_timestamp": "13/12/2026 06:47:55",
         "audit_source": "Fundamentus (detalhes.php?papel=ALUP11)",
         "empresa": "ALUPAR UNT N2",
         "setor": "Energia Elétrica",
@@ -22135,7 +22135,7 @@
       ],
       "details": {
         "ticker": "SAUD3",
-        "audit_timestamp": "12/12/2026 04:52:51",
+        "audit_timestamp": "13/12/2026 06:48:18",
         "audit_source": "Fundamentus (detalhes.php?papel=SAUD3)",
         "empresa": "BRADSAUDE ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -22366,7 +22366,7 @@
       ],
       "details": {
         "ticker": "DIRR3",
-        "audit_timestamp": "12/12/2026 04:52:07",
+        "audit_timestamp": "13/12/2026 06:47:17",
         "audit_source": "Fundamentus (detalhes.php?papel=DIRR3)",
         "empresa": "Direcional Engenharia ON NM",
         "setor": "Construção Civil",
@@ -22597,7 +22597,7 @@
       ],
       "details": {
         "ticker": "PFRM3",
-        "audit_timestamp": "12/12/2026 04:52:14",
+        "audit_timestamp": "13/12/2026 06:47:27",
         "audit_source": "Fundamentus (detalhes.php?papel=PFRM3)",
         "empresa": "PROFARMA ON NM",
         "setor": "Comércio e Distribuição",
@@ -22825,7 +22825,7 @@
       ],
       "details": {
         "ticker": "MLAS3",
-        "audit_timestamp": "12/12/2026 04:52:03",
+        "audit_timestamp": "13/12/2026 06:47:11",
         "audit_source": "Fundamentus (detalhes.php?papel=MLAS3)",
         "empresa": "MULTILASER ON NM",
         "setor": "Computadores e Equipamentos",
@@ -23052,7 +23052,7 @@
       ],
       "details": {
         "ticker": "BMOB3",
-        "audit_timestamp": "12/12/2026 04:52:42",
+        "audit_timestamp": "13/12/2026 06:48:05",
         "audit_source": "Fundamentus (detalhes.php?papel=BMOB3)",
         "empresa": "BEMOBI TECH ON NM",
         "setor": "Programas e Serviços",
@@ -23277,7 +23277,7 @@
       ],
       "details": {
         "ticker": "GMAT3",
-        "audit_timestamp": "12/12/2026 04:52:29",
+        "audit_timestamp": "13/12/2026 06:47:48",
         "audit_source": "Fundamentus (detalhes.php?papel=GMAT3)",
         "empresa": "GRUPO MATEUS ON NM",
         "setor": "Comércio e Distribuição",
@@ -23502,7 +23502,7 @@
       ],
       "details": {
         "ticker": "PASS3",
-        "audit_timestamp": "12/12/2026 04:52:36",
+        "audit_timestamp": "13/12/2026 06:47:57",
         "audit_source": "Fundamentus (detalhes.php?papel=PASS3)",
         "empresa": "COMPASS ON NM",
         "setor": "Gás",
@@ -23730,7 +23730,7 @@
       ],
       "details": {
         "ticker": "SMFT3",
-        "audit_timestamp": "12/12/2026 04:52:45",
+        "audit_timestamp": "13/12/2026 06:48:09",
         "audit_source": "Fundamentus (detalhes.php?papel=SMFT3)",
         "empresa": "SMART FIT ON NM",
         "setor": "Viagens e Lazer",
@@ -23957,7 +23957,7 @@
       ],
       "details": {
         "ticker": "SBFG3",
-        "audit_timestamp": "12/12/2026 04:51:52",
+        "audit_timestamp": "13/12/2026 06:46:56",
         "audit_source": "Fundamentus (detalhes.php?papel=SBFG3)",
         "empresa": "GRUPO SBF ON",
         "setor": "Comércio",
@@ -24182,7 +24182,7 @@
       ],
       "details": {
         "ticker": "ARML3",
-        "audit_timestamp": "12/12/2026 04:52:53",
+        "audit_timestamp": "13/12/2026 06:48:20",
         "audit_source": "Fundamentus (detalhes.php?papel=ARML3)",
         "empresa": "ARMAC ON NM",
         "setor": "Diversos",
@@ -24407,7 +24407,7 @@
       ],
       "details": {
         "ticker": "ALLD3",
-        "audit_timestamp": "12/12/2026 04:52:04",
+        "audit_timestamp": "13/12/2026 06:47:12",
         "audit_source": "Fundamentus (detalhes.php?papel=ALLD3)",
         "empresa": "ALLIED ON NM",
         "setor": "Comércio",
@@ -24637,7 +24637,7 @@
       ],
       "details": {
         "ticker": "CYRE4",
-        "audit_timestamp": "12/12/2026 04:51:58",
+        "audit_timestamp": "13/12/2026 06:47:05",
         "audit_source": "Fundamentus (detalhes.php?papel=CYRE4)",
         "empresa": "CYRELA BRAZIL REALTY PN",
         "setor": "Construção Civil",
@@ -24867,7 +24867,7 @@
       ],
       "details": {
         "ticker": "CYRE3",
-        "audit_timestamp": "12/12/2026 04:52:00",
+        "audit_timestamp": "13/12/2026 06:47:07",
         "audit_source": "Fundamentus (detalhes.php?papel=CYRE3)",
         "empresa": "CYRELA BRAZIL REALTY PN",
         "setor": "Construção Civil",
@@ -25100,7 +25100,7 @@
       ],
       "details": {
         "ticker": "MDNE3",
-        "audit_timestamp": "12/12/2026 04:51:53",
+        "audit_timestamp": "13/12/2026 06:46:58",
         "audit_source": "Fundamentus (detalhes.php?papel=MDNE3)",
         "empresa": "MOURA DUBEUX ON NM",
         "setor": "Construção Civil",
@@ -25325,7 +25325,7 @@
       ],
       "details": {
         "ticker": "IGTI11",
-        "audit_timestamp": "12/12/2026 04:52:18",
+        "audit_timestamp": "13/12/2026 06:47:32",
         "audit_source": "Fundamentus (detalhes.php?papel=IGTI11)",
         "empresa": "IGUATEMI S.A UNT N1",
         "setor": "Exploração de Imóveis",
@@ -25550,7 +25550,7 @@
       ],
       "details": {
         "ticker": "DESK3",
-        "audit_timestamp": "12/12/2026 04:52:55",
+        "audit_timestamp": "13/12/2026 06:48:24",
         "audit_source": "Fundamentus (detalhes.php?papel=DESK3)",
         "empresa": "DESKTOPSIGMA ON NM",
         "setor": "Telecomunicações",
@@ -25777,7 +25777,7 @@
       ],
       "details": {
         "ticker": "SMTO3",
-        "audit_timestamp": "12/12/2026 04:52:21",
+        "audit_timestamp": "13/12/2026 06:47:36",
         "audit_source": "Fundamentus (detalhes.php?papel=SMTO3)",
         "empresa": "SAO MARTINHO ON NM",
         "setor": "Alimentos Processados",
@@ -26004,7 +26004,7 @@
       ],
       "details": {
         "ticker": "UNIP6",
-        "audit_timestamp": "12/12/2026 04:52:56",
+        "audit_timestamp": "13/12/2026 06:48:26",
         "audit_source": "Fundamentus (detalhes.php?papel=UNIP6)",
         "empresa": "UNIPAR PARTICIPAÇÕES S.A. PNB",
         "setor": "Químicos",
@@ -26229,7 +26229,7 @@
       ],
       "details": {
         "ticker": "ALOS3",
-        "audit_timestamp": "12/12/2026 04:52:38",
+        "audit_timestamp": "13/12/2026 06:48:00",
         "audit_source": "Fundamentus (detalhes.php?papel=ALOS3)",
         "empresa": "ALLOS ON",
         "setor": "Exploração de Imóveis",
@@ -26456,7 +26456,7 @@
       ],
       "details": {
         "ticker": "AUAU3",
-        "audit_timestamp": "12/12/2026 04:52:46",
+        "audit_timestamp": "13/12/2026 06:48:11",
         "audit_source": "Fundamentus (detalhes.php?papel=AUAU3)",
         "empresa": "PETZCOBASI ON NM",
         "setor": "Comércio",
@@ -26683,7 +26683,7 @@
       ],
       "details": {
         "ticker": "EQTL3",
-        "audit_timestamp": "12/12/2026 04:52:57",
+        "audit_timestamp": "13/12/2026 06:48:26",
         "audit_source": "Fundamentus (detalhes.php?papel=EQTL3)",
         "empresa": "EQUATORIAL ENERGIA S.A. ON NM",
         "setor": "Energia Elétrica",
@@ -26908,7 +26908,7 @@
       ],
       "details": {
         "ticker": "LAVV3",
-        "audit_timestamp": "12/12/2026 04:52:02",
+        "audit_timestamp": "13/12/2026 06:47:10",
         "audit_source": "Fundamentus (detalhes.php?papel=LAVV3)",
         "empresa": "LAVVI ON NM",
         "setor": "Construção Civil",
@@ -27133,7 +27133,7 @@
       ],
       "details": {
         "ticker": "TTEN3",
-        "audit_timestamp": "12/12/2026 04:52:32",
+        "audit_timestamp": "13/12/2026 06:47:51",
         "audit_source": "Fundamentus (detalhes.php?papel=TTEN3)",
         "empresa": "3TENTOS ON NM",
         "setor": "Agropecuária",
@@ -27366,7 +27366,7 @@
       ],
       "details": {
         "ticker": "ANIM3",
-        "audit_timestamp": "12/12/2026 04:52:07",
+        "audit_timestamp": "13/12/2026 06:47:17",
         "audit_source": "Fundamentus (detalhes.php?papel=ANIM3)",
         "empresa": "ANIMA ON NM",
         "setor": "Diversos",
@@ -27598,7 +27598,7 @@
       ],
       "details": {
         "ticker": "PRNR3",
-        "audit_timestamp": "12/12/2026 04:52:40",
+        "audit_timestamp": "13/12/2026 06:48:02",
         "audit_source": "Fundamentus (detalhes.php?papel=PRNR3)",
         "empresa": "PRINER ON NM",
         "setor": "Serviços Diversos",
@@ -27825,7 +27825,7 @@
       ],
       "details": {
         "ticker": "GRND3",
-        "audit_timestamp": "12/12/2026 04:52:09",
+        "audit_timestamp": "13/12/2026 06:47:19",
         "audit_source": "Fundamentus (detalhes.php?papel=GRND3)",
         "empresa": "GRENDENE SA ON",
         "setor": "Tecidos, Vestuário e Calçados",
@@ -28050,7 +28050,7 @@
       ],
       "details": {
         "ticker": "BRST3",
-        "audit_timestamp": "12/12/2026 04:52:45",
+        "audit_timestamp": "13/12/2026 06:48:10",
         "audit_source": "Fundamentus (detalhes.php?papel=BRST3)",
         "empresa": "BRISANET ON NM",
         "setor": "Telecomunicações",
@@ -28277,7 +28277,7 @@
       ],
       "details": {
         "ticker": "CSED3",
-        "audit_timestamp": "12/12/2026 04:52:49",
+        "audit_timestamp": "13/12/2026 06:48:15",
         "audit_source": "Fundamentus (detalhes.php?papel=CSED3)",
         "empresa": "CRUZEIRO EDU ON NM",
         "setor": "Diversos",
@@ -28502,7 +28502,7 @@
       ],
       "details": {
         "ticker": "MDIA3",
-        "audit_timestamp": "12/12/2026 04:52:30",
+        "audit_timestamp": "13/12/2026 06:47:49",
         "audit_source": "Fundamentus (detalhes.php?papel=MDIA3)",
         "empresa": "M.DIASBRANCO ON NM",
         "setor": "Alimentos Processados",
@@ -28729,7 +28729,7 @@
       ],
       "details": {
         "ticker": "YDUQ3",
-        "audit_timestamp": "12/12/2026 04:52:52",
+        "audit_timestamp": "13/12/2026 06:48:19",
         "audit_source": "Fundamentus (detalhes.php?papel=YDUQ3)",
         "empresa": "YDUQS PART ON",
         "setor": "Diversos",
@@ -28954,7 +28954,7 @@
       ],
       "details": {
         "ticker": "TRIS3",
-        "audit_timestamp": "12/12/2026 04:52:11",
+        "audit_timestamp": "13/12/2026 06:47:23",
         "audit_source": "Fundamentus (detalhes.php?papel=TRIS3)",
         "empresa": "Trisul ON NM",
         "setor": "Construção Civil",
@@ -29186,7 +29186,7 @@
       ],
       "details": {
         "ticker": "COGN3",
-        "audit_timestamp": "12/12/2026 04:52:21",
+        "audit_timestamp": "13/12/2026 06:47:36",
         "audit_source": "Fundamentus (detalhes.php?papel=COGN3)",
         "empresa": "COGNA ON",
         "setor": "Diversos",
@@ -29413,7 +29413,7 @@
       ],
       "details": {
         "ticker": "MTRE3",
-        "audit_timestamp": "12/12/2026 04:52:01",
+        "audit_timestamp": "13/12/2026 06:47:09",
         "audit_source": "Fundamentus (detalhes.php?papel=MTRE3)",
         "empresa": "MITRE REALTY ON NM",
         "setor": "Construção Civil",
@@ -29645,7 +29645,7 @@
       ],
       "details": {
         "ticker": "SYNE3",
-        "audit_timestamp": "12/12/2026 04:52:28",
+        "audit_timestamp": "13/12/2026 06:47:46",
         "audit_source": "Fundamentus (detalhes.php?papel=SYNE3)",
         "empresa": "SYN PROP TEC ON NM",
         "setor": "Exploração de Imóveis",
@@ -29876,7 +29876,7 @@
       ],
       "details": {
         "ticker": "LWSA3",
-        "audit_timestamp": "12/12/2026 04:52:42",
+        "audit_timestamp": "13/12/2026 06:48:06",
         "audit_source": "Fundamentus (detalhes.php?papel=LWSA3)",
         "empresa": "LOCAWEB ON NM",
         "setor": "Programas e Serviços",
@@ -30106,7 +30106,7 @@
       ],
       "details": {
         "ticker": "RIAA3",
-        "audit_timestamp": "12/12/2026 04:51:51",
+        "audit_timestamp": "13/12/2026 06:46:54",
         "audit_source": "Fundamentus (detalhes.php?papel=RIAA3)",
         "empresa": "RIACHUELO ON NM",
         "setor": "Comércio",
@@ -30336,7 +30336,7 @@
       ],
       "details": {
         "ticker": "USIM3",
-        "audit_timestamp": "12/12/2026 04:51:56",
+        "audit_timestamp": "13/12/2026 06:47:02",
         "audit_source": "Fundamentus (detalhes.php?papel=USIM3)",
         "empresa": "USIMINAS ON N1",
         "setor": "Siderurgia e Metalurgia",
@@ -30566,7 +30566,7 @@
       ],
       "details": {
         "ticker": "USIM5",
-        "audit_timestamp": "12/12/2026 04:51:57",
+        "audit_timestamp": "13/12/2026 06:47:03",
         "audit_source": "Fundamentus (detalhes.php?papel=USIM5)",
         "empresa": "USIMINAS PNA N1",
         "setor": "Siderurgia e Metalurgia",
@@ -30793,7 +30793,7 @@
       ],
       "details": {
         "ticker": "AZZA3",
-        "audit_timestamp": "12/12/2026 04:52:28",
+        "audit_timestamp": "13/12/2026 06:47:46",
         "audit_source": "Fundamentus (detalhes.php?papel=AZZA3)",
         "empresa": "AZZAS 2154 ON",
         "setor": "Comércio",
@@ -31020,7 +31020,7 @@
       ],
       "details": {
         "ticker": "SHUL4",
-        "audit_timestamp": "12/12/2026 04:52:09",
+        "audit_timestamp": "13/12/2026 06:47:20",
         "audit_source": "Fundamentus (detalhes.php?papel=SHUL4)",
         "empresa": "SCHULZ PN",
         "setor": "Máquinas e Equipamentos",
@@ -31248,7 +31248,7 @@
       ],
       "details": {
         "ticker": "CBAV3",
-        "audit_timestamp": "12/12/2026 04:52:16",
+        "audit_timestamp": "13/12/2026 06:47:29",
         "audit_source": "Fundamentus (detalhes.php?papel=CBAV3)",
         "empresa": "CBA ON NM",
         "setor": "Mineração",
@@ -31475,7 +31475,7 @@
       ],
       "details": {
         "ticker": "FESA4",
-        "audit_timestamp": "12/12/2026 04:52:33",
+        "audit_timestamp": "13/12/2026 06:47:53",
         "audit_source": "Fundamentus (detalhes.php?papel=FESA4)",
         "empresa": "FERBASA PN",
         "setor": "Siderurgia e Metalurgia",
@@ -31700,7 +31700,7 @@
       ],
       "details": {
         "ticker": "VITT3",
-        "audit_timestamp": "12/12/2026 04:52:12",
+        "audit_timestamp": "13/12/2026 06:47:24",
         "audit_source": "Fundamentus (detalhes.php?papel=VITT3)",
         "empresa": "VITTIA ON NM",
         "setor": "Químicos",
@@ -31930,7 +31930,7 @@
       ],
       "details": {
         "ticker": "POSI3",
-        "audit_timestamp": "12/12/2026 04:52:53",
+        "audit_timestamp": "13/12/2026 06:48:21",
         "audit_source": "Fundamentus (detalhes.php?papel=POSI3)",
         "empresa": "POSITIVO TEC ON NM",
         "setor": "Computadores e Equipamentos",
@@ -32157,7 +32157,7 @@
       ],
       "details": {
         "ticker": "AXIA3",
-        "audit_timestamp": "12/12/2026 04:52:16",
+        "audit_timestamp": "13/12/2026 06:47:29",
         "audit_source": "Fundamentus (detalhes.php?papel=AXIA3)",
         "empresa": "AXIA ENERGIA ON N1",
         "setor": "Energia Elétrica",
@@ -32384,7 +32384,7 @@
       ],
       "details": {
         "ticker": "AXIA7",
-        "audit_timestamp": "12/12/2026 04:52:17",
+        "audit_timestamp": "13/12/2026 06:47:31",
         "audit_source": "Fundamentus (detalhes.php?papel=AXIA7)",
         "empresa": "AXIA ENERGIA PNC N1",
         "setor": "Energia Elétrica",
@@ -32611,7 +32611,7 @@
       ],
       "details": {
         "ticker": "ENEV3",
-        "audit_timestamp": "12/12/2026 04:53:00",
+        "audit_timestamp": "13/12/2026 06:48:31",
         "audit_source": "Fundamentus (detalhes.php?papel=ENEV3)",
         "empresa": "ENEVA ON",
         "setor": "Energia Elétrica",
@@ -32843,7 +32843,7 @@
       ],
       "details": {
         "ticker": "NATU3",
-        "audit_timestamp": "12/12/2026 04:51:39",
+        "audit_timestamp": "13/12/2026 06:46:39",
         "audit_source": "Fundamentus (detalhes.php?papel=NATU3)",
         "empresa": "NATURA COSMETICOS SA ON",
         "setor": "Produtos de Uso Pessoal e de Limpeza",
@@ -33070,7 +33070,7 @@
       ],
       "details": {
         "ticker": "BRAP3",
-        "audit_timestamp": "12/12/2026 04:52:48",
+        "audit_timestamp": "13/12/2026 06:48:13",
         "audit_source": "Fundamentus (detalhes.php?papel=BRAP3)",
         "empresa": "BRADESPAR S/A ON N1",
         "setor": "Mineração",
@@ -33297,7 +33297,7 @@
       ],
       "details": {
         "ticker": "BRAP4",
-        "audit_timestamp": "12/12/2026 04:52:50",
+        "audit_timestamp": "13/12/2026 06:48:16",
         "audit_source": "Fundamentus (detalhes.php?papel=BRAP4)",
         "empresa": "BRADESPAR S/A PN N1",
         "setor": "Mineração",
@@ -33522,7 +33522,7 @@
       ],
       "details": {
         "ticker": "EZTC3",
-        "audit_timestamp": "12/12/2026 04:52:10",
+        "audit_timestamp": "13/12/2026 06:47:21",
         "audit_source": "Fundamentus (detalhes.php?papel=EZTC3)",
         "empresa": "EZTec ON NM",
         "setor": "Construção Civil",
@@ -33749,7 +33749,7 @@
       ],
       "details": {
         "ticker": "MOVI3",
-        "audit_timestamp": "12/12/2026 04:52:00",
+        "audit_timestamp": "13/12/2026 06:47:08",
         "audit_source": "Fundamentus (detalhes.php?papel=MOVI3)",
         "empresa": "MOVIDA ON NM",
         "setor": "Diversos",
@@ -33979,7 +33979,7 @@
       ],
       "details": {
         "ticker": "LIGT3",
-        "audit_timestamp": "12/12/2026 04:51:50",
+        "audit_timestamp": "13/12/2026 06:46:54",
         "audit_source": "Fundamentus (detalhes.php?papel=LIGT3)",
         "empresa": "LIGHT SA ON",
         "setor": "Energia Elétrica",
@@ -34204,7 +34204,7 @@
       ],
       "details": {
         "ticker": "LOGG3",
-        "audit_timestamp": "12/12/2026 04:51:59",
+        "audit_timestamp": "13/12/2026 06:47:06",
         "audit_source": "Fundamentus (detalhes.php?papel=LOGG3)",
         "empresa": "LOG COM PROP ON NM",
         "setor": "Exploração de Imóveis",
@@ -34429,7 +34429,7 @@
       ],
       "details": {
         "ticker": "MELK3",
-        "audit_timestamp": "12/12/2026 04:52:01",
+        "audit_timestamp": "13/12/2026 06:47:08",
         "audit_source": "Fundamentus (detalhes.php?papel=MELK3)",
         "empresa": "MELNICK ON NM",
         "setor": "Construção Civil",
@@ -34656,7 +34656,7 @@
       ],
       "details": {
         "ticker": "MOTV3",
-        "audit_timestamp": "12/12/2026 04:52:05",
+        "audit_timestamp": "13/12/2026 06:47:14",
         "audit_source": "Fundamentus (detalhes.php?papel=MOTV3)",
         "empresa": "MOTIVA SA ON",
         "setor": "Transporte",
@@ -34887,7 +34887,7 @@
       ],
       "details": {
         "ticker": "SUZB3",
-        "audit_timestamp": "12/12/2026 04:52:23",
+        "audit_timestamp": "13/12/2026 06:47:39",
         "audit_source": "Fundamentus (detalhes.php?papel=SUZB3)",
         "empresa": "Suzano Papel ON",
         "setor": "Madeira e Papel",
@@ -35114,7 +35114,7 @@
       ],
       "details": {
         "ticker": "HBRE3",
-        "audit_timestamp": "12/12/2026 04:52:24",
+        "audit_timestamp": "13/12/2026 06:47:40",
         "audit_source": "Fundamentus (detalhes.php?papel=HBRE3)",
         "empresa": "HBR REALTY ON NM",
         "setor": "Exploração de Imóveis",
@@ -35345,7 +35345,7 @@
       ],
       "details": {
         "ticker": "ECOR3",
-        "audit_timestamp": "12/12/2026 04:52:29",
+        "audit_timestamp": "13/12/2026 06:47:48",
         "audit_source": "Fundamentus (detalhes.php?papel=ECOR3)",
         "empresa": "ECORODOVIAS ON NM",
         "setor": "Transporte",
@@ -35572,7 +35572,7 @@
       ],
       "details": {
         "ticker": "CAML3",
-        "audit_timestamp": "12/12/2026 21:32:25",
+        "audit_timestamp": "13/12/2026 06:48:22",
         "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
         "empresa": "CAMIL ON NM",
         "setor": "Alimentos Processados",
@@ -35801,7 +35801,7 @@
       ],
       "details": {
         "ticker": "KLBN11",
-        "audit_timestamp": "12/12/2026 04:52:57",
+        "audit_timestamp": "13/12/2026 06:48:27",
         "audit_source": "Fundamentus (detalhes.php?papel=KLBN11)",
         "empresa": "KLABIN UNT N2",
         "setor": "Madeira e Papel",
@@ -36030,7 +36030,7 @@
       ],
       "details": {
         "ticker": "KLBN4",
-        "audit_timestamp": "12/12/2026 04:52:58",
+        "audit_timestamp": "13/12/2026 06:48:28",
         "audit_source": "Fundamentus (detalhes.php?papel=KLBN4)",
         "empresa": "KLABIN PN N2",
         "setor": "Madeira e Papel",
@@ -36259,7 +36259,7 @@
       ],
       "details": {
         "ticker": "KLBN3",
-        "audit_timestamp": "12/12/2026 04:52:59",
+        "audit_timestamp": "13/12/2026 06:48:29",
         "audit_source": "Fundamentus (detalhes.php?papel=KLBN3)",
         "empresa": "KLABIN ON N2",
         "setor": "Madeira e Papel",
@@ -36484,7 +36484,7 @@
       ],
       "details": {
         "ticker": "MBRF3",
-        "audit_timestamp": "12/12/2026 04:53:00",
+        "audit_timestamp": "13/12/2026 06:48:30",
         "audit_source": "Fundamentus (detalhes.php?papel=MBRF3)",
         "empresa": "MARFRIG ON NM",
         "setor": "Alimentos Processados",
@@ -36712,7 +36712,7 @@
       ],
       "details": {
         "ticker": "ORVR3",
-        "audit_timestamp": "12/12/2026 04:53:01",
+        "audit_timestamp": "13/12/2026 06:48:32",
         "audit_source": "Fundamentus (detalhes.php?papel=ORVR3)",
         "empresa": "ORIZON ON NM",
         "setor": "Água e Saneamento",
@@ -36939,7 +36939,7 @@
       ],
       "details": {
         "ticker": "MYPK3",
-        "audit_timestamp": "12/12/2026 04:52:58",
+        "audit_timestamp": "13/12/2026 06:48:29",
         "audit_source": "Fundamentus (detalhes.php?papel=MYPK3)",
         "empresa": "IOCHPE-MAXION ON",
         "setor": "Automóveis e Motocicletas",
@@ -37164,7 +37164,7 @@
       ],
       "details": {
         "ticker": "DXCO3",
-        "audit_timestamp": "12/12/2026 04:51:37",
+        "audit_timestamp": "13/12/2026 06:46:35",
         "audit_source": "Fundamentus (detalhes.php?papel=DXCO3)",
         "empresa": "DEXCO ON",
         "setor": "Madeira e Papel",
@@ -37389,7 +37389,7 @@
       ],
       "details": {
         "ticker": "SOJA3",
-        "audit_timestamp": "12/12/2026 04:52:58",
+        "audit_timestamp": "13/12/2026 06:48:27",
         "audit_source": "Fundamentus (detalhes.php?papel=SOJA3)",
         "empresa": "BOA SAFRA ON NM",
         "setor": "Agropecuária",
@@ -37624,7 +37624,7 @@
       ],
       "details": {
         "ticker": "CASH3",
-        "audit_timestamp": "12/12/2026 04:51:34",
+        "audit_timestamp": "13/12/2026 06:46:31",
         "audit_source": "Fundamentus (detalhes.php?papel=CASH3)",
         "empresa": "MELIUZ ON NM",
         "setor": "Programas e Serviços",
@@ -37851,7 +37851,7 @@
       ],
       "details": {
         "ticker": "QUAL3",
-        "audit_timestamp": "12/12/2026 04:51:38",
+        "audit_timestamp": "13/12/2026 06:46:37",
         "audit_source": "Fundamentus (detalhes.php?papel=QUAL3)",
         "empresa": "QUALICORP ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -38078,7 +38078,7 @@
       ],
       "details": {
         "ticker": "JALL3",
-        "audit_timestamp": "12/12/2026 04:51:36",
+        "audit_timestamp": "13/12/2026 06:46:33",
         "audit_source": "Fundamentus (detalhes.php?papel=JALL3)",
         "empresa": "JALLESMACHAD ON NM",
         "setor": "Alimentos Processados",
@@ -38305,7 +38305,7 @@
       ],
       "details": {
         "ticker": "ROMI3",
-        "audit_timestamp": "12/12/2026 04:52:08",
+        "audit_timestamp": "13/12/2026 06:47:18",
         "audit_source": "Fundamentus (detalhes.php?papel=ROMI3)",
         "empresa": "ROMI ON",
         "setor": "Máquinas e Equipamentos",
@@ -38535,7 +38535,7 @@
       ],
       "details": {
         "ticker": "EVEN3",
-        "audit_timestamp": "12/12/2026 04:51:59",
+        "audit_timestamp": "13/12/2026 06:47:05",
         "audit_source": "Fundamentus (detalhes.php?papel=EVEN3)",
         "empresa": "Even ON NM",
         "setor": "Construção Civil",
@@ -38767,7 +38767,7 @@
       ],
       "details": {
         "ticker": "HBOR3",
-        "audit_timestamp": "12/12/2026 04:52:55",
+        "audit_timestamp": "13/12/2026 06:48:23",
         "audit_source": "Fundamentus (detalhes.php?papel=HBOR3)",
         "empresa": "Helbor ON",
         "setor": "Construção Civil",
@@ -38993,7 +38993,7 @@
       ],
       "details": {
         "ticker": "IRBR3",
-        "audit_timestamp": "12/12/2026 04:51:35",
+        "audit_timestamp": "13/12/2026 06:46:32",
         "audit_source": "Fundamentus (detalhes.php?papel=IRBR3)",
         "empresa": "IRBBRASIL RE ON NM",
         "setor": "Previdência e Seguros",
@@ -39225,7 +39225,7 @@
       ],
       "details": {
         "ticker": "TASA4",
-        "audit_timestamp": "12/12/2026 04:51:35",
+        "audit_timestamp": "13/12/2026 06:46:31",
         "audit_source": "Fundamentus (detalhes.php?papel=TASA4)",
         "empresa": "TAURUS ARMAS PN",
         "setor": "Máquinas e Equipamentos",
@@ -39457,7 +39457,7 @@
       ],
       "details": {
         "ticker": "BRAV3",
-        "audit_timestamp": "12/12/2026 04:51:36",
+        "audit_timestamp": "13/12/2026 06:46:34",
         "audit_source": "Fundamentus (detalhes.php?papel=BRAV3)",
         "empresa": "BRAVA ON",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -39685,7 +39685,7 @@
       ],
       "details": {
         "ticker": "SIMH3",
-        "audit_timestamp": "12/12/2026 04:52:56",
+        "audit_timestamp": "13/12/2026 06:48:25",
         "audit_source": "Fundamentus (detalhes.php?papel=SIMH3)",
         "empresa": "SIMPAR ON NM",
         "setor": "Holdings Diversificadas",
@@ -39917,7 +39917,7 @@
       ],
       "details": {
         "ticker": "HAPV3",
-        "audit_timestamp": "12/12/2026 04:51:37",
+        "audit_timestamp": "13/12/2026 06:46:36",
         "audit_source": "Fundamentus (detalhes.php?papel=HAPV3)",
         "empresa": "HAPVIDA ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -40147,7 +40147,7 @@
       ],
       "details": {
         "ticker": "MGLU3",
-        "audit_timestamp": "12/12/2026 04:51:33",
+        "audit_timestamp": "13/12/2026 06:46:29",
         "audit_source": "Fundamentus (detalhes.php?papel=MGLU3)",
         "empresa": "MAGAZ LUIZA ON NM",
         "setor": "Comércio",
@@ -40381,7 +40381,7 @@
       ],
       "details": {
         "ticker": "HBSA3",
-        "audit_timestamp": "12/12/2026 04:51:37",
+        "audit_timestamp": "13/12/2026 06:46:34",
         "audit_source": "Fundamentus (detalhes.php?papel=HBSA3)",
         "empresa": "HIDROVIAS ON NM",
         "setor": "Transporte",
@@ -40611,7 +40611,7 @@
       ],
       "details": {
         "ticker": "RAPT4",
-        "audit_timestamp": "12/12/2026 04:51:41",
+        "audit_timestamp": "13/12/2026 06:46:41",
         "audit_source": "Fundamentus (detalhes.php?papel=RAPT4)",
         "empresa": "RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES PN N1",
         "setor": "Material de Transporte",
@@ -40841,7 +40841,7 @@
       ],
       "details": {
         "ticker": "OPCT3",
-        "audit_timestamp": "12/12/2026 04:52:54",
+        "audit_timestamp": "13/12/2026 06:48:22",
         "audit_source": "Fundamentus (detalhes.php?papel=OPCT3)",
         "empresa": "OCEANPACT ON NM",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -41071,7 +41071,7 @@
       ],
       "details": {
         "ticker": "JSLG3",
-        "audit_timestamp": "12/12/2026 04:51:39",
+        "audit_timestamp": "13/12/2026 06:46:38",
         "audit_source": "Fundamentus (detalhes.php?papel=JSLG3)",
         "empresa": "JULIO SIMOES ON NM",
         "setor": "Transporte",
@@ -41301,7 +41301,7 @@
       ],
       "details": {
         "ticker": "AGRO3",
-        "audit_timestamp": "12/12/2026 04:52:54",
+        "audit_timestamp": "13/12/2026 06:48:23",
         "audit_source": "Fundamentus (detalhes.php?papel=AGRO3)",
         "empresa": "BRASILAGRO ON NM",
         "setor": "Agropecuária",
@@ -41529,7 +41529,7 @@
       ],
       "details": {
         "ticker": "AURE3",
-        "audit_timestamp": "12/12/2026 04:51:38",
+        "audit_timestamp": "13/12/2026 06:46:36",
         "audit_source": "Fundamentus (detalhes.php?papel=AURE3)",
         "empresa": "AUREN ON NM",
         "setor": "Energia Elétrica",
@@ -41756,7 +41756,7 @@
       ],
       "details": {
         "ticker": "VVEO3",
-        "audit_timestamp": "12/12/2026 04:51:42",
+        "audit_timestamp": "13/12/2026 06:46:43",
         "audit_source": "Fundamentus (detalhes.php?papel=VVEO3)",
         "empresa": "VIVEO ON NM",
         "setor": "Comércio e Distribuição",
@@ -41990,7 +41990,7 @@
       ],
       "details": {
         "ticker": "DASA3",
-        "audit_timestamp": "12/12/2026 04:51:40",
+        "audit_timestamp": "13/12/2026 06:46:40",
         "audit_source": "Fundamentus (detalhes.php?papel=DASA3)",
         "empresa": "DIAGNOSTICOS DA AMERICA SA ON",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -42226,7 +42226,7 @@
       ],
       "details": {
         "ticker": "AZUL3",
-        "audit_timestamp": "12/12/2026 04:51:51",
+        "audit_timestamp": "13/12/2026 06:46:55",
         "audit_source": "Fundamentus (detalhes.php?papel=AZUL3)",
         "empresa": "AZUL ON N2",
         "setor": "Transporte",
@@ -42458,7 +42458,7 @@
       ],
       "details": {
         "ticker": "MRVE3",
-        "audit_timestamp": "12/12/2026 04:51:40",
+        "audit_timestamp": "13/12/2026 06:46:40",
         "audit_source": "Fundamentus (detalhes.php?papel=MRVE3)",
         "empresa": "MRV ON NM",
         "setor": "Construção Civil",
@@ -42689,7 +42689,7 @@
       ],
       "details": {
         "ticker": "TUPY3",
-        "audit_timestamp": "12/12/2026 04:51:41",
+        "audit_timestamp": "13/12/2026 06:46:41",
         "audit_source": "Fundamentus (detalhes.php?papel=TUPY3)",
         "empresa": "TUPY ON",
         "setor": "Material de Transporte",
@@ -42921,7 +42921,7 @@
       ],
       "details": {
         "ticker": "BEEF3",
-        "audit_timestamp": "12/12/2026 04:51:39",
+        "audit_timestamp": "13/12/2026 06:46:38",
         "audit_source": "Fundamentus (detalhes.php?papel=BEEF3)",
         "empresa": "Minerva ON NM",
         "setor": "Alimentos Processados",
@@ -43146,7 +43146,7 @@
       ],
       "details": {
         "ticker": "OBTC3",
-        "audit_timestamp": "12/12/2026 04:51:42",
+        "audit_timestamp": "13/12/2026 06:46:43",
         "audit_source": "Fundamentus (detalhes.php?papel=OBTC3)",
         "empresa": "ORANJEBTC ON",
         "setor": "Diversos",
@@ -43380,7 +43380,7 @@
       ],
       "details": {
         "ticker": "CVCB3",
-        "audit_timestamp": "12/12/2026 04:51:43",
+        "audit_timestamp": "13/12/2026 06:46:45",
         "audit_source": "Fundamentus (detalhes.php?papel=CVCB3)",
         "empresa": "CVC BRASIL ON NM",
         "setor": "Viagens e Lazer",
@@ -43610,7 +43610,7 @@
       ],
       "details": {
         "ticker": "CSAN3",
-        "audit_timestamp": "12/12/2026 04:51:44",
+        "audit_timestamp": "13/12/2026 06:46:45",
         "audit_source": "Fundamentus (detalhes.php?papel=CSAN3)",
         "empresa": "COSAN SA INDUSTRIA E COMERCIO ON",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -43842,7 +43842,7 @@
       ],
       "details": {
         "ticker": "CSNA3",
-        "audit_timestamp": "12/12/2026 04:51:45",
+        "audit_timestamp": "13/12/2026 06:46:47",
         "audit_source": "Fundamentus (detalhes.php?papel=CSNA3)",
         "empresa": "CSN ON",
         "setor": "Siderurgia e Metalurgia",
@@ -44072,7 +44072,7 @@
       ],
       "details": {
         "ticker": "LJQQ3",
-        "audit_timestamp": "12/12/2026 04:51:45",
+        "audit_timestamp": "13/12/2026 06:46:47",
         "audit_source": "Fundamentus (detalhes.php?papel=LJQQ3)",
         "empresa": "QUERO-QUERO ON NM",
         "setor": "Comércio",
@@ -44308,7 +44308,7 @@
       ],
       "details": {
         "ticker": "AMER3",
-        "audit_timestamp": "12/12/2026 04:51:46",
+        "audit_timestamp": "13/12/2026 06:46:48",
         "audit_source": "Fundamentus (detalhes.php?papel=AMER3)",
         "empresa": "AMERICANAS ON",
         "setor": "Comércio",
@@ -44537,7 +44537,7 @@
       ],
       "details": {
         "ticker": "ONCO3",
-        "audit_timestamp": "12/12/2026 21:32:23",
+        "audit_timestamp": "13/12/2026 06:46:51",
         "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
         "empresa": "ONCOCLINICAS ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -44773,7 +44773,7 @@
       ],
       "details": {
         "ticker": "GFSA3",
-        "audit_timestamp": "12/12/2026 21:32:24",
+        "audit_timestamp": "13/12/2026 06:46:52",
         "audit_source": "Fundamentus (detalhes.php?papel=GFSA3)",
         "empresa": "GAFISA ON",
         "setor": "Construção Civil",
@@ -45006,7 +45006,7 @@
       ],
       "details": {
         "ticker": "TPIS3",
-        "audit_timestamp": "12/12/2026 21:32:23",
+        "audit_timestamp": "13/12/2026 06:46:46",
         "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
         "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
         "setor": "Transporte",
@@ -45239,7 +45239,7 @@
       ],
       "details": {
         "ticker": "PCAR3",
-        "audit_timestamp": "12/12/2026 04:51:46",
+        "audit_timestamp": "13/12/2026 06:46:48",
         "audit_source": "Fundamentus (detalhes.php?papel=PCAR3)",
         "empresa": "PÃO DE AÇÚCAR ON",
         "setor": "Comércio e Distribuição",
@@ -45467,7 +45467,7 @@
       ],
       "details": {
         "ticker": "RAIZ4",
-        "audit_timestamp": "12/12/2026 04:51:48",
+        "audit_timestamp": "13/12/2026 06:46:51",
         "audit_source": "Fundamentus (detalhes.php?papel=RAIZ4)",
         "empresa": "RAIZEN PN N2",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -45703,7 +45703,7 @@
       ],
       "details": {
         "ticker": "BHIA3",
-        "audit_timestamp": "12/12/2026 21:32:24",
+        "audit_timestamp": "13/12/2026 06:46:52",
         "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
         "empresa": "CASAS BAHIA ON",
         "setor": "Comércio",
@@ -45934,7 +45934,7 @@
       ],
       "details": {
         "ticker": "PTBL3",
-        "audit_timestamp": "12/12/2026 04:51:47",
+        "audit_timestamp": "13/12/2026 06:46:49",
         "audit_source": "Fundamentus (detalhes.php?papel=PTBL3)",
         "empresa": "PORTOBELLO S/A ON",
         "setor": "Construção e Engenharia",
@@ -46171,7 +46171,7 @@
       ],
       "details": {
         "ticker": "AZEV3",
-        "audit_timestamp": "12/12/2026 04:51:42",
+        "audit_timestamp": "13/12/2026 06:46:42",
         "audit_source": "Fundamentus (detalhes.php?papel=AZEV3)",
         "empresa": "AZEVEDO & TRAVASSOS ON",
         "setor": "Construção e Engenharia",
@@ -46408,7 +46408,7 @@
       ],
       "details": {
         "ticker": "AZEV4",
-        "audit_timestamp": "12/12/2026 04:51:47",
+        "audit_timestamp": "13/12/2026 06:46:49",
         "audit_source": "Fundamentus (detalhes.php?papel=AZEV4)",
         "empresa": "AZEVEDO & TRAVASSOS PN",
         "setor": "Construção e Engenharia",
@@ -46646,7 +46646,7 @@
       ],
       "details": {
         "ticker": "PMAM3",
-        "audit_timestamp": "12/12/2026 04:51:50",
+        "audit_timestamp": "13/12/2026 06:46:53",
         "audit_source": "Fundamentus (detalhes.php?papel=PMAM3)",
         "empresa": "PARANAPANEMA S.A. ON",
         "setor": "Siderurgia e Metalurgia",
@@ -46881,7 +46881,7 @@
       ],
       "details": {
         "ticker": "BRKM5",
-        "audit_timestamp": "12/12/2026 04:51:48",
+        "audit_timestamp": "13/12/2026 06:46:50",
         "audit_source": "Fundamentus (detalhes.php?papel=BRKM5)",
         "empresa": "BRASKEM PNA N1",
         "setor": "Químicos",
@@ -47116,7 +47116,7 @@
       ],
       "details": {
         "ticker": "ENJU3",
-        "audit_timestamp": "12/12/2026 04:51:43",
+        "audit_timestamp": "13/12/2026 06:46:44",
         "audit_source": "Fundamentus (detalhes.php?papel=ENJU3)",
         "empresa": "ENJOEI ON NM",
         "setor": "Programas e Serviços",
