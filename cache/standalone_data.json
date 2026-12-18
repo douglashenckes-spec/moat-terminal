@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "17/12/2026 22:44:40",
+  "audit_timestamp": "18/12/2026 12:19:45",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 204,
@@ -35572,7 +35572,7 @@
       ],
       "details": {
         "ticker": "CAML3",
-        "audit_timestamp": "17/12/2026 22:44:42",
+        "audit_timestamp": "18/12/2026 12:19:47",
         "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
         "empresa": "CAMIL ON NM",
         "setor": "Alimentos Processados",
@@ -44537,7 +44537,7 @@
       ],
       "details": {
         "ticker": "ONCO3",
-        "audit_timestamp": "17/12/2026 22:44:41",
+        "audit_timestamp": "18/12/2026 12:19:46",
         "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
         "empresa": "ONCOCLINICAS ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -45467,7 +45467,7 @@
       ],
       "details": {
         "ticker": "BHIA3",
-        "audit_timestamp": "17/12/2026 22:44:42",
+        "audit_timestamp": "18/12/2026 12:19:46",
         "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
         "empresa": "CASAS BAHIA ON",
         "setor": "Comércio",
