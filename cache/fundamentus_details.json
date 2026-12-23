@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1797994481.1081855,
+    "cached_time": 1798041561.1049216,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "22/12/2026 23:54:41",
+      "audit_timestamp": "23/12/2026 12:59:21",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -2030,20 +2030,20 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1797910225.3294966,
+    "cached_time": 1798041561.692155,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "22/12/2026 00:30:25",
+      "audit_timestamp": "23/12/2026 12:59:21",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
       "subsetor": "Eletrodomésticos",
       "tipo": "ON",
-      "data_ult_cot": "21/12/2026",
+      "data_ult_cot": "22/12/2026",
       "min_52sem": 0.34,
       "max_52sem": 3.39,
-      "valor_mercado": 598118000.0,
-      "valor_firma": 7169120000.0,
+      "valor_mercado": 608256000.0,
+      "valor_firma": 7179260000.0,
       "nro_acoes": 1013760000.0,
       "ult_balanco": "30/09/2026",
       "ativo_total": 20754000000.0,
@@ -2062,11 +2062,11 @@
       "vpa": -12.57,
       "raw_indicators": {
         "Indicadores fundamentalistas": "Indicadores fundamentalistas",
-        "P/L": "-0.03",
+        "P/L": "-0.04",
         "LPA": "-16.95",
         "P/VP": "-0.05",
         "VPA": "-12.57",
-        "P/EBIT": "-3.42",
+        "P/EBIT": "-3.48",
         "Marg. Bruta": "28,2%",
         "PSR": "0.02",
         "Marg. EBIT": "-0,6%",
@@ -2078,9 +2078,9 @@
         "ROIC": "-1,6%",
         "Div. Yield": "0,0%",
         "ROE": "134,9%",
-        "EV / EBITDA": "8.23",
+        "EV / EBITDA": "8.24",
         "Liquidez Corr": "0.38",
-        "EV / EBIT": "-40.97",
+        "EV / EBIT": "-41.02",
         "Dív Líq / Patrim": "-0.52",
         "Cres. Rec (5a)": "-2,6%",
         "Giro Ativos": "1.31"
@@ -9306,10 +9306,10 @@
     }
   },
   "CAML3": {
-    "cached_time": 1797994544.1737463,
+    "cached_time": 1798041562.4974003,
     "data": {
       "ticker": "CAML3",
-      "audit_timestamp": "22/12/2026 23:55:44",
+      "audit_timestamp": "23/12/2026 12:59:22",
       "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
       "empresa": "CAMIL ON NM",
       "setor": "Alimentos Processados",
