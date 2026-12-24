@@ -2030,16 +2030,16 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1798041561.692155,
+    "cached_time": 1798145560.7104528,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "23/12/2026 12:59:21",
+      "audit_timestamp": "24/12/2026 17:52:40",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
       "subsetor": "Eletrodomésticos",
       "tipo": "ON",
-      "data_ult_cot": "22/12/2026",
+      "data_ult_cot": "23/12/2026",
       "min_52sem": 0.34,
       "max_52sem": 3.39,
       "valor_mercado": 608256000.0,
