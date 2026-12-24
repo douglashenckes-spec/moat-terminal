@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "23/12/2026 23:55:05",
+  "audit_timestamp": "24/12/2026 12:55:19",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 203,
@@ -35572,7 +35572,7 @@
       ],
       "details": {
         "ticker": "CAML3",
-        "audit_timestamp": "23/12/2026 23:57:06",
+        "audit_timestamp": "24/12/2026 12:55:20",
         "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
         "empresa": "CAMIL ON NM",
         "setor": "Alimentos Processados",
@@ -44310,7 +44310,7 @@
       ],
       "details": {
         "ticker": "ONCO3",
-        "audit_timestamp": "23/12/2026 23:55:26",
+        "audit_timestamp": "24/12/2026 12:55:20",
         "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
         "empresa": "ONCOCLINICAS ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
