@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "25/12/2026 12:58:20",
+  "audit_timestamp": "25/12/2026 17:53:10",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 203,
@@ -45714,7 +45714,7 @@
       ],
       "details": {
         "ticker": "BHIA3",
-        "audit_timestamp": "24/12/2026 17:52:40",
+        "audit_timestamp": "25/12/2026 17:53:11",
         "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
         "empresa": "CASAS BAHIA ON",
         "setor": "Comércio",
