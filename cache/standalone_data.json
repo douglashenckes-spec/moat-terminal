@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "24/12/2026 17:52:39",
+  "audit_timestamp": "24/12/2026 23:45:28",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 203,
@@ -35572,7 +35572,7 @@
       ],
       "details": {
         "ticker": "CAML3",
-        "audit_timestamp": "24/12/2026 12:55:20",
+        "audit_timestamp": "24/12/2026 23:45:30",
         "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
         "empresa": "CAMIL ON NM",
         "setor": "Alimentos Processados",
@@ -35693,235 +35693,6 @@
         "cagr_patrimonio_pct": 3.0,
         "anos_com_lucro": "5 de 5 anos",
         "estabilidade_margens": "Alta Estabilidade 💎",
-        "is_all_profitable": true,
-        "history_source": "Investidor10 (2022-2025) + Fundamentus (LTM)"
-      }
-    },
-    {
-      "ticker": "KLBN3",
-      "empresa": "KLABIN ON N2",
-      "is_ibov": false,
-      "ibov_weight": null,
-      "setor": "Madeira e Papel",
-      "subsetor": "Papel e Celulose",
-      "cotacao": 2.81,
-      "liq_2m": 4323330.0,
-      "is_liquid_1m": true,
-      "ult_balanco": "30/09/2026",
-      "is_latest_balanco": true,
-      "tri_balanco": "3T26 (Vigente)",
-      "lucro_run_rate": 1572488000.0,
-      "pl_run_rate": 11.15,
-      "run_rate_div_pct": 229.9,
-      "is_distorted": true,
-      "distortion_tag": "EXPANSAO_ONE_OFF",
-      "distortion_label": "⚠️ One-Off / Sazonal (+230%)",
-      "quality_score": 45.0,
-      "quality_tier": "Tier 4: Fragilidade Operacional / Risco de Capital",
-      "quality_tag": "RISCO_ESTRUTURAL",
-      "pilar_rentabilidade": 58.3,
-      "pilar_solidez": 22.1,
-      "pilar_consistencia": 62.8,
-      "is_financial": false,
-      "entry_status": "🔴 MÚLTIPLOS EXIGENTES",
-      "entry_tag": "ESTICADA",
-      "entry_color": "#EF4444",
-      "pl": 36.79,
-      "ev_ebitda": 6.12,
-      "ev_ebit": 18.48,
-      "pvp": 1.77,
-      "roic": 0.0457,
-      "roe": 0.0482,
-      "mrg_liq": 0.0217,
-      "mrg_bruta": 0.2644,
-      "div_liq_ebitda": 3.63,
-      "div_yield": 0.0,
-      "earnings_yield_pct": 2.72,
-      "ey_spread": -3.78,
-      "payout_implicito": 0.0,
-      "payout_tag": "📈 RETENÇÃO / REINVESTIMENTO",
-      "is_commodity_peak": false,
-      "is_debt_vulnerable": true,
-      "capital_intensity": 0.33116883116883117,
-      "sub_scores": {
-        "roic": 69.4822839965532,
-        "roe": 76.70891084906134,
-        "mrg_liq": 46.497765963839186,
-        "div_liq_ebitda": 30.05,
-        "liq_corr": 86.88,
-        "cresc_rec5a": 52.29,
-        "mrg_bruta": 65.96003155000948
-      },
-      "score_breakdown": {
-        "pesos": {
-          "rentabilidade": 40,
-          "solidez": 35,
-          "consistencia": 25
-        },
-        "fco_12m": 5018763000.0,
-        "fcf_12m": 2929303000.0,
-        "capex_12m": 34188000.0,
-        "cash_conversion_pct": 1052.9,
-        "fcf_yield_pct": 16.69,
-        "anos_fco_pos": 6,
-        "anos_fcf_pos": 5,
-        "total_anos_dfc": 6,
-        "dfc_quarter": "3T2026",
-        "resiliencia_10a": {
-          "anos_avaliados": 10,
-          "anos_lucro": 9,
-          "prejuizos": 1,
-          "years_with_loss": [
-            "2020"
-          ],
-          "roe_medio_10a_pct": 15.7,
-          "roe_std_10a_pct": 33.4
-        },
-        "ajustes_aplicados": [
-          "+3,0 pts Consistência: Conversão de caixa auditada forte (FCO/LL 1053%, 6/6 anos FCO+)"
-        ]
-      },
-      "rationale": "Spread vs NTN-B comprimido em -3.8%. Alavancagem de 3.6x EBITDA impõe exigência de 25% a mais de desconto. Earnings Yield de 2.7% reflete cotação negociando com prêmio em múltiplos frente aos pares e à taxa real soberana.",
-      "cfa_bullets": [
-        {
-          "title": "1. Fundamentos & Eficiência Operacional",
-          "content": "**Fundamentos & Fosso Competitivo:** KLABIN ON N2 apresenta empresa com liquidez auditada e operação estabelecida no mercado doméstico. Quality Score consolidado em **45,0/100** (Tier 4: Fragilidade Operacional / Risco de Capital).",
-          "icon": "diamond"
-        },
-        {
-          "title": "2. Estrutura de Capital & Riscos Observados",
-          "content": "**Pontos de Atenção & Riscos:** ⚠️ **Vulnerabilidade a Juros (Selic Alta)**: Alavancagem de 3.63x Dív.Líq/EBITDA impõe expressiva carga de despesas financeiras em ambiente monetário restritivo; ⚠️ **Intensidade de Capital Elevada (Munger Acid Test)**: Apenas 33% do EBITDA se converte em EBIT, demonstrando pesado arrasto de Capex de manutenção e depreciação.",
-          "icon": "shield"
-        },
-        {
-          "title": "3. Análise Quantitativa de Múltiplos & NTN-B",
-          "content": "**Comportamento de Múltiplos & NTN-B:** 🔴 MÚLTIPLOS EXIGENTES. Earnings Yield auditado em **2.7% a.a.** (Spread vs. NTN-B real de 6,5%: **-3.8%**). Spread vs NTN-B comprimido em -3.8%. Alavancagem de 3.6x EBITDA impõe exigência de 25% a mais de desconto. Earnings Yield de 2.7% reflete cotação negociando com prêmio em múltiplos frente aos pares e à taxa real soberana.",
-          "icon": "scale"
-        }
-      ],
-      "details": {
-        "ticker": "KLBN3",
-        "audit_timestamp": "23/12/2026 23:57:12",
-        "audit_source": "Fundamentus (detalhes.php?papel=KLBN3)",
-        "empresa": "KLABIN ON N2",
-        "setor": "Madeira e Papel",
-        "subsetor": "Papel e Celulose",
-        "tipo": "ON N2",
-        "data_ult_cot": "23/12/2026",
-        "min_52sem": 2.76,
-        "max_52sem": 4.21,
-        "valor_mercado": 17538600000.0,
-        "valor_firma": 43056200000.0,
-        "nro_acoes": 6241480000.0,
-        "ult_balanco": "30/09/2026",
-        "ativo_total": 64453100000.0,
-        "disponibilidades": 9475810000.0,
-        "ativo_circulante": 17332100000.0,
-        "divida_bruta": 34993400000.0,
-        "divida_liquida": 25517600000.0,
-        "patrimonio_liquido": 9882850000.0,
-        "receita_liq_12m": 20828000000.0,
-        "ebit_12m": 2330170000.0,
-        "lucro_liq_12m": 476665000.0,
-        "receita_liq_3m": 5566000000.0,
-        "ebit_3m": 918681000.0,
-        "lucro_liq_3m": 393122000.0,
-        "lpa": 0.08,
-        "vpa": 1.58,
-        "raw_indicators": {
-          "Indicadores fundamentalistas": "Indicadores fundamentalistas",
-          "P/L": "36.79",
-          "LPA": "0.08",
-          "P/VP": "1.77",
-          "VPA": "1.58",
-          "P/EBIT": "7.53",
-          "Marg. Bruta": "26,4%",
-          "PSR": "0.84",
-          "Marg. EBIT": "11,2%",
-          "P/Ativos": "0.27",
-          "Marg. Líquida": "2,2%",
-          "P/Cap. Giro": "2.18",
-          "EBIT / Ativo": "3,6%",
-          "P/Ativ Circ Liq": "-0.57",
-          "ROIC": "4,6%",
-          "Div. Yield": "0,0%",
-          "ROE": "4,8%",
-          "EV / EBITDA": "6.12",
-          "Liquidez Corr": "1.87",
-          "EV / EBIT": "18.48",
-          "Dív Líq / Patrim": "2.58",
-          "Cres. Rec (5a)": "2,4%",
-          "Giro Ativos": "0.32"
-        }
-      },
-      "historical_5y": {
-        "years": [
-          "2022",
-          "2023",
-          "2024",
-          "2025",
-          "2026 (LTM)"
-        ],
-        "receita": [
-          20032699000.0,
-          18023749000.0,
-          19645264000.0,
-          20697507000.0,
-          20828000000.0
-        ],
-        "lucro_liquido": [
-          4461250000.0,
-          2694538000.0,
-          1831011000.0,
-          1403135000.0,
-          476665000.0
-        ],
-        "patrimonio_liquido": [
-          9089751426.24,
-          11584428202.92,
-          6650966218.67,
-          11577021452.15,
-          9882850000.0
-        ],
-        "roic_roe": [
-          0.1288,
-          0.0765,
-          0.0922,
-          0.0755,
-          0.0457
-        ],
-        "div_yield": [
-          0.0749,
-          0.0613,
-          0.0552,
-          0.0891,
-          0.0
-        ],
-        "dy_medio_5a": 0.0561,
-        "dy_anos_acima_6": 4,
-        "pl_historico": [
-          4.83,
-          9.22,
-          16.77,
-          14.68,
-          36.79
-        ],
-        "pl_medio_5a": 16.46,
-        "score_history": [
-          58.1,
-          53.5,
-          50.7,
-          51.3,
-          45.0
-        ],
-        "score_delta_5y": -13.1,
-        "score_trend_tag": "DETERIORACAO",
-        "score_trend_label": "🔴 Fosso em Erosão (-13.1 pts)",
-        "cagr_receita_pct": 1.0,
-        "cagr_lucro_pct": -42.8,
-        "cagr_patrimonio_pct": 2.1,
-        "anos_com_lucro": "5 de 5 anos",
-        "estabilidade_margens": "Cíclica / Sensível ao Ciclo ⚠️",
         "is_all_profitable": true,
         "history_source": "Investidor10 (2022-2025) + Fundamentus (LTM)"
       }
@@ -36136,6 +35907,235 @@
           36.79
         ],
         "pl_medio_5a": 16.15,
+        "score_history": [
+          58.1,
+          53.5,
+          50.7,
+          51.3,
+          45.0
+        ],
+        "score_delta_5y": -13.1,
+        "score_trend_tag": "DETERIORACAO",
+        "score_trend_label": "🔴 Fosso em Erosão (-13.1 pts)",
+        "cagr_receita_pct": 1.0,
+        "cagr_lucro_pct": -42.8,
+        "cagr_patrimonio_pct": 2.1,
+        "anos_com_lucro": "5 de 5 anos",
+        "estabilidade_margens": "Cíclica / Sensível ao Ciclo ⚠️",
+        "is_all_profitable": true,
+        "history_source": "Investidor10 (2022-2025) + Fundamentus (LTM)"
+      }
+    },
+    {
+      "ticker": "KLBN3",
+      "empresa": "KLABIN ON N2",
+      "is_ibov": false,
+      "ibov_weight": null,
+      "setor": "Madeira e Papel",
+      "subsetor": "Papel e Celulose",
+      "cotacao": 2.81,
+      "liq_2m": 4323330.0,
+      "is_liquid_1m": true,
+      "ult_balanco": "30/09/2026",
+      "is_latest_balanco": true,
+      "tri_balanco": "3T26 (Vigente)",
+      "lucro_run_rate": 1572488000.0,
+      "pl_run_rate": 11.15,
+      "run_rate_div_pct": 229.9,
+      "is_distorted": true,
+      "distortion_tag": "EXPANSAO_ONE_OFF",
+      "distortion_label": "⚠️ One-Off / Sazonal (+230%)",
+      "quality_score": 45.0,
+      "quality_tier": "Tier 4: Fragilidade Operacional / Risco de Capital",
+      "quality_tag": "RISCO_ESTRUTURAL",
+      "pilar_rentabilidade": 58.3,
+      "pilar_solidez": 22.1,
+      "pilar_consistencia": 62.8,
+      "is_financial": false,
+      "entry_status": "🔴 MÚLTIPLOS EXIGENTES",
+      "entry_tag": "ESTICADA",
+      "entry_color": "#EF4444",
+      "pl": 36.79,
+      "ev_ebitda": 6.12,
+      "ev_ebit": 18.48,
+      "pvp": 1.77,
+      "roic": 0.0457,
+      "roe": 0.0482,
+      "mrg_liq": 0.0217,
+      "mrg_bruta": 0.2644,
+      "div_liq_ebitda": 3.63,
+      "div_yield": 0.0,
+      "earnings_yield_pct": 2.72,
+      "ey_spread": -3.78,
+      "payout_implicito": 0.0,
+      "payout_tag": "📈 RETENÇÃO / REINVESTIMENTO",
+      "is_commodity_peak": false,
+      "is_debt_vulnerable": true,
+      "capital_intensity": 0.33116883116883117,
+      "sub_scores": {
+        "roic": 69.4822839965532,
+        "roe": 76.70891084906134,
+        "mrg_liq": 46.497765963839186,
+        "div_liq_ebitda": 30.05,
+        "liq_corr": 86.88,
+        "cresc_rec5a": 52.29,
+        "mrg_bruta": 65.96003155000948
+      },
+      "score_breakdown": {
+        "pesos": {
+          "rentabilidade": 40,
+          "solidez": 35,
+          "consistencia": 25
+        },
+        "fco_12m": 5018763000.0,
+        "fcf_12m": 2929303000.0,
+        "capex_12m": 34188000.0,
+        "cash_conversion_pct": 1052.9,
+        "fcf_yield_pct": 16.69,
+        "anos_fco_pos": 6,
+        "anos_fcf_pos": 5,
+        "total_anos_dfc": 6,
+        "dfc_quarter": "3T2026",
+        "resiliencia_10a": {
+          "anos_avaliados": 10,
+          "anos_lucro": 9,
+          "prejuizos": 1,
+          "years_with_loss": [
+            "2020"
+          ],
+          "roe_medio_10a_pct": 15.7,
+          "roe_std_10a_pct": 33.4
+        },
+        "ajustes_aplicados": [
+          "+3,0 pts Consistência: Conversão de caixa auditada forte (FCO/LL 1053%, 6/6 anos FCO+)"
+        ]
+      },
+      "rationale": "Spread vs NTN-B comprimido em -3.8%. Alavancagem de 3.6x EBITDA impõe exigência de 25% a mais de desconto. Earnings Yield de 2.7% reflete cotação negociando com prêmio em múltiplos frente aos pares e à taxa real soberana.",
+      "cfa_bullets": [
+        {
+          "title": "1. Fundamentos & Eficiência Operacional",
+          "content": "**Fundamentos & Fosso Competitivo:** KLABIN ON N2 apresenta empresa com liquidez auditada e operação estabelecida no mercado doméstico. Quality Score consolidado em **45,0/100** (Tier 4: Fragilidade Operacional / Risco de Capital).",
+          "icon": "diamond"
+        },
+        {
+          "title": "2. Estrutura de Capital & Riscos Observados",
+          "content": "**Pontos de Atenção & Riscos:** ⚠️ **Vulnerabilidade a Juros (Selic Alta)**: Alavancagem de 3.63x Dív.Líq/EBITDA impõe expressiva carga de despesas financeiras em ambiente monetário restritivo; ⚠️ **Intensidade de Capital Elevada (Munger Acid Test)**: Apenas 33% do EBITDA se converte em EBIT, demonstrando pesado arrasto de Capex de manutenção e depreciação.",
+          "icon": "shield"
+        },
+        {
+          "title": "3. Análise Quantitativa de Múltiplos & NTN-B",
+          "content": "**Comportamento de Múltiplos & NTN-B:** 🔴 MÚLTIPLOS EXIGENTES. Earnings Yield auditado em **2.7% a.a.** (Spread vs. NTN-B real de 6,5%: **-3.8%**). Spread vs NTN-B comprimido em -3.8%. Alavancagem de 3.6x EBITDA impõe exigência de 25% a mais de desconto. Earnings Yield de 2.7% reflete cotação negociando com prêmio em múltiplos frente aos pares e à taxa real soberana.",
+          "icon": "scale"
+        }
+      ],
+      "details": {
+        "ticker": "KLBN3",
+        "audit_timestamp": "23/12/2026 23:57:12",
+        "audit_source": "Fundamentus (detalhes.php?papel=KLBN3)",
+        "empresa": "KLABIN ON N2",
+        "setor": "Madeira e Papel",
+        "subsetor": "Papel e Celulose",
+        "tipo": "ON N2",
+        "data_ult_cot": "23/12/2026",
+        "min_52sem": 2.76,
+        "max_52sem": 4.21,
+        "valor_mercado": 17538600000.0,
+        "valor_firma": 43056200000.0,
+        "nro_acoes": 6241480000.0,
+        "ult_balanco": "30/09/2026",
+        "ativo_total": 64453100000.0,
+        "disponibilidades": 9475810000.0,
+        "ativo_circulante": 17332100000.0,
+        "divida_bruta": 34993400000.0,
+        "divida_liquida": 25517600000.0,
+        "patrimonio_liquido": 9882850000.0,
+        "receita_liq_12m": 20828000000.0,
+        "ebit_12m": 2330170000.0,
+        "lucro_liq_12m": 476665000.0,
+        "receita_liq_3m": 5566000000.0,
+        "ebit_3m": 918681000.0,
+        "lucro_liq_3m": 393122000.0,
+        "lpa": 0.08,
+        "vpa": 1.58,
+        "raw_indicators": {
+          "Indicadores fundamentalistas": "Indicadores fundamentalistas",
+          "P/L": "36.79",
+          "LPA": "0.08",
+          "P/VP": "1.77",
+          "VPA": "1.58",
+          "P/EBIT": "7.53",
+          "Marg. Bruta": "26,4%",
+          "PSR": "0.84",
+          "Marg. EBIT": "11,2%",
+          "P/Ativos": "0.27",
+          "Marg. Líquida": "2,2%",
+          "P/Cap. Giro": "2.18",
+          "EBIT / Ativo": "3,6%",
+          "P/Ativ Circ Liq": "-0.57",
+          "ROIC": "4,6%",
+          "Div. Yield": "0,0%",
+          "ROE": "4,8%",
+          "EV / EBITDA": "6.12",
+          "Liquidez Corr": "1.87",
+          "EV / EBIT": "18.48",
+          "Dív Líq / Patrim": "2.58",
+          "Cres. Rec (5a)": "2,4%",
+          "Giro Ativos": "0.32"
+        }
+      },
+      "historical_5y": {
+        "years": [
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "2026 (LTM)"
+        ],
+        "receita": [
+          20032699000.0,
+          18023749000.0,
+          19645264000.0,
+          20697507000.0,
+          20828000000.0
+        ],
+        "lucro_liquido": [
+          4461250000.0,
+          2694538000.0,
+          1831011000.0,
+          1403135000.0,
+          476665000.0
+        ],
+        "patrimonio_liquido": [
+          9089751426.24,
+          11584428202.92,
+          6650966218.67,
+          11577021452.15,
+          9882850000.0
+        ],
+        "roic_roe": [
+          0.1288,
+          0.0765,
+          0.0922,
+          0.0755,
+          0.0457
+        ],
+        "div_yield": [
+          0.0749,
+          0.0613,
+          0.0552,
+          0.0891,
+          0.0
+        ],
+        "dy_medio_5a": 0.0561,
+        "dy_anos_acima_6": 4,
+        "pl_historico": [
+          4.83,
+          9.22,
+          16.77,
+          14.68,
+          36.79
+        ],
+        "pl_medio_5a": 16.46,
         "score_history": [
           58.1,
           53.5,
@@ -44310,7 +44310,7 @@
       ],
       "details": {
         "ticker": "ONCO3",
-        "audit_timestamp": "24/12/2026 12:55:20",
+        "audit_timestamp": "24/12/2026 23:45:29",
         "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
         "empresa": "ONCOCLINICAS ON NM",
         "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
