@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1798214320.799222,
+    "cached_time": 1798252671.0315416,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "25/12/2026 12:58:40",
+      "audit_timestamp": "25/12/2026 23:37:51",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -9306,10 +9306,10 @@
     }
   },
   "CAML3": {
-    "cached_time": 1798214410.1531818,
+    "cached_time": 1798252671.837533,
     "data": {
       "ticker": "CAML3",
-      "audit_timestamp": "25/12/2026 13:00:10",
+      "audit_timestamp": "25/12/2026 23:37:51",
       "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
       "empresa": "CAMIL ON NM",
       "setor": "Alimentos Processados",
