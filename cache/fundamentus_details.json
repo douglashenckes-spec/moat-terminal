@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1798298161.2978408,
+    "cached_time": 1798336442.5332887,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "26/12/2026 12:16:01",
+      "audit_timestamp": "26/12/2026 22:54:02",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -2030,10 +2030,10 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1798231991.4147732,
+    "cached_time": 1798336443.1279342,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "25/12/2026 17:53:11",
+      "audit_timestamp": "26/12/2026 22:54:03",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
@@ -9306,10 +9306,10 @@
     }
   },
   "CAML3": {
-    "cached_time": 1798298162.154021,
+    "cached_time": 1798336443.7807603,
     "data": {
       "ticker": "CAML3",
-      "audit_timestamp": "26/12/2026 12:16:02",
+      "audit_timestamp": "26/12/2026 22:54:03",
       "audit_source": "Fundamentus (detalhes.php?papel=CAML3)",
       "empresa": "CAMIL ON NM",
       "setor": "Alimentos Processados",
