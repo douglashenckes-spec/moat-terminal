@@ -116,10 +116,10 @@
     }
   },
   "DXCO3": {
-    "cached_time": 1798686192.084706,
+    "cached_time": 1798773211.9752789,
     "data": {
       "ticker": "DXCO3",
-      "audit_timestamp": "31/12/2026 00:03:12",
+      "audit_timestamp": "01/01/2027 00:13:31",
       "audit_source": "Fundamentus (detalhes.php?papel=DXCO3)",
       "empresa": "DEXCO ON",
       "setor": "Madeira e Papel",
@@ -232,10 +232,10 @@
     }
   },
   "IRBR3": {
-    "cached_time": 1798686190.1365912,
+    "cached_time": 1798773210.0472887,
     "data": {
       "ticker": "IRBR3",
-      "audit_timestamp": "31/12/2026 00:03:10",
+      "audit_timestamp": "01/01/2027 00:13:30",
       "audit_source": "Fundamentus (detalhes.php?papel=IRBR3)",
       "empresa": "IRBBRASIL RE ON NM",
       "setor": "Previdência e Seguros",
@@ -290,10 +290,10 @@
     }
   },
   "HBSA3": {
-    "cached_time": 1798686190.8947868,
+    "cached_time": 1798773211.1837597,
     "data": {
       "ticker": "HBSA3",
-      "audit_timestamp": "31/12/2026 00:03:10",
+      "audit_timestamp": "01/01/2027 00:13:31",
       "audit_source": "Fundamentus (detalhes.php?papel=HBSA3)",
       "empresa": "HIDROVIAS ON NM",
       "setor": "Transporte",
@@ -348,10 +348,10 @@
     }
   },
   "JSLG3": {
-    "cached_time": 1798686192.3538997,
+    "cached_time": 1798773212.2276282,
     "data": {
       "ticker": "JSLG3",
-      "audit_timestamp": "31/12/2026 00:03:12",
+      "audit_timestamp": "01/01/2027 00:13:32",
       "audit_source": "Fundamentus (detalhes.php?papel=JSLG3)",
       "empresa": "JULIO SIMOES ON NM",
       "setor": "Transporte",
@@ -406,10 +406,10 @@
     }
   },
   "HAPV3": {
-    "cached_time": 1798686192.6264205,
+    "cached_time": 1798773212.4951913,
     "data": {
       "ticker": "HAPV3",
-      "audit_timestamp": "31/12/2026 00:03:12",
+      "audit_timestamp": "01/01/2027 00:13:32",
       "audit_source": "Fundamentus (detalhes.php?papel=HAPV3)",
       "empresa": "HAPVIDA ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -522,10 +522,10 @@
     }
   },
   "JALL3": {
-    "cached_time": 1798686190.385673,
+    "cached_time": 1798773210.2982585,
     "data": {
       "ticker": "JALL3",
-      "audit_timestamp": "31/12/2026 00:03:10",
+      "audit_timestamp": "01/01/2027 00:13:30",
       "audit_source": "Fundamentus (detalhes.php?papel=JALL3)",
       "empresa": "JALLESMACHAD ON NM",
       "setor": "Alimentos Processados",
@@ -580,10 +580,10 @@
     }
   },
   "AURE3": {
-    "cached_time": 1798686191.1574874,
+    "cached_time": 1798773211.4457037,
     "data": {
       "ticker": "AURE3",
-      "audit_timestamp": "31/12/2026 00:03:11",
+      "audit_timestamp": "01/01/2027 00:13:31",
       "audit_source": "Fundamentus (detalhes.php?papel=AURE3)",
       "empresa": "AUREN ON NM",
       "setor": "Energia Elétrica",
@@ -754,10 +754,10 @@
     }
   },
   "RAPT4": {
-    "cached_time": 1798686195.0532823,
+    "cached_time": 1798773214.1195424,
     "data": {
       "ticker": "RAPT4",
-      "audit_timestamp": "31/12/2026 00:03:15",
+      "audit_timestamp": "01/01/2027 00:13:34",
       "audit_source": "Fundamentus (detalhes.php?papel=RAPT4)",
       "empresa": "RANDON S.A. IMPLEMENTOS E PARTICIPAÇÕES PN N1",
       "setor": "Material de Transporte",
@@ -812,10 +812,10 @@
     }
   },
   "MRVE3": {
-    "cached_time": 1798686193.8516438,
+    "cached_time": 1798773213.2752712,
     "data": {
       "ticker": "MRVE3",
-      "audit_timestamp": "31/12/2026 00:03:13",
+      "audit_timestamp": "01/01/2027 00:13:33",
       "audit_source": "Fundamentus (detalhes.php?papel=MRVE3)",
       "empresa": "MRV ON NM",
       "setor": "Construção Civil",
@@ -870,10 +870,10 @@
     }
   },
   "DASA3": {
-    "cached_time": 1798686194.5402186,
+    "cached_time": 1798773213.5309336,
     "data": {
       "ticker": "DASA3",
-      "audit_timestamp": "31/12/2026 00:03:14",
+      "audit_timestamp": "01/01/2027 00:13:33",
       "audit_source": "Fundamentus (detalhes.php?papel=DASA3)",
       "empresa": "DIAGNOSTICOS DA AMERICA SA ON",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -928,10 +928,10 @@
     }
   },
   "CASH3": {
-    "cached_time": 1798686189.6102061,
+    "cached_time": 1798773209.5333447,
     "data": {
       "ticker": "CASH3",
-      "audit_timestamp": "31/12/2026 00:03:09",
+      "audit_timestamp": "01/01/2027 00:13:29",
       "audit_source": "Fundamentus (detalhes.php?papel=CASH3)",
       "empresa": "MELIUZ ON NM",
       "setor": "Programas e Serviços",
@@ -1102,10 +1102,10 @@
     }
   },
   "NATU3": {
-    "cached_time": 1798686193.5417178,
+    "cached_time": 1798773213.016463,
     "data": {
       "ticker": "NATU3",
-      "audit_timestamp": "31/12/2026 00:03:13",
+      "audit_timestamp": "01/01/2027 00:13:33",
       "audit_source": "Fundamentus (detalhes.php?papel=NATU3)",
       "empresa": "NATURA COSMETICOS SA ON",
       "setor": "Produtos de Uso Pessoal e de Limpeza",
@@ -1334,10 +1334,10 @@
     }
   },
   "TUPY3": {
-    "cached_time": 1798686194.7992508,
+    "cached_time": 1798773213.7819,
     "data": {
       "ticker": "TUPY3",
-      "audit_timestamp": "31/12/2026 00:03:14",
+      "audit_timestamp": "01/01/2027 00:13:33",
       "audit_source": "Fundamentus (detalhes.php?papel=TUPY3)",
       "empresa": "TUPY ON",
       "setor": "Material de Transporte",
@@ -1856,10 +1856,10 @@
     }
   },
   "ONCO3": {
-    "cached_time": 1798735514.282255,
+    "cached_time": 1798773214.3758829,
     "data": {
       "ticker": "ONCO3",
-      "audit_timestamp": "31/12/2026 13:45:14",
+      "audit_timestamp": "01/01/2027 00:13:34",
       "audit_source": "Fundamentus (detalhes.php?papel=ONCO3)",
       "empresa": "ONCOCLINICAS ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -2436,20 +2436,20 @@
     }
   },
   "JHSF3": {
-    "cached_time": 1798653286.630839,
+    "cached_time": 1798773215.2629347,
     "data": {
       "ticker": "JHSF3",
-      "audit_timestamp": "30/12/2026 14:54:46",
+      "audit_timestamp": "01/01/2027 00:13:35",
       "audit_source": "Fundamentus (detalhes.php?papel=JHSF3)",
       "empresa": "JHSF Part ON NM",
       "setor": "Construção Civil",
       "subsetor": "Incorporações",
       "tipo": "ON NM",
-      "data_ult_cot": "29/12/2026",
+      "data_ult_cot": "30/12/2026",
       "min_52sem": 7.24,
       "max_52sem": 14.39,
-      "valor_mercado": 6618760000.0,
-      "valor_firma": 9194250000.0,
+      "valor_mercado": 6659780000.0,
+      "valor_firma": 9235270000.0,
       "nro_acoes": 683756000.0,
       "ult_balanco": "30/09/2026",
       "ativo_total": 19614000000.0,
@@ -2468,25 +2468,25 @@
       "vpa": 11.41,
       "raw_indicators": {
         "Indicadores fundamentalistas": "Indicadores fundamentalistas",
-        "P/L": "3.12",
+        "P/L": "3.14",
         "LPA": "3.10",
         "P/VP": "0.85",
         "VPA": "11.41",
-        "P/EBIT": "3.09",
+        "P/EBIT": "3.11",
         "Marg. Bruta": "63,5%",
-        "PSR": "1.51",
+        "PSR": "1.52",
         "Marg. EBIT": "48,8%",
         "P/Ativos": "0.34",
         "Marg. Líquida": "49,8%",
-        "P/Cap. Giro": "1.74",
+        "P/Cap. Giro": "1.75",
         "EBIT / Ativo": "10,9%",
-        "P/Ativ Circ Liq": "-1.72",
+        "P/Ativ Circ Liq": "-1.74",
         "ROIC": "13,6%",
         "Div. Yield": "8,5%",
         "ROE": "27,2%",
-        "EV / EBITDA": "4.16",
+        "EV / EBITDA": "4.18",
         "Liquidez Corr": "2.04",
-        "EV / EBIT": "4.29",
+        "EV / EBIT": "4.31",
         "Dív Líq / Patrim": "0.33",
         "Cres. Rec (5a)": "20,4%",
         "Giro Ativos": "0.22"
@@ -2964,20 +2964,20 @@
     }
   },
   "PLPL3": {
-    "cached_time": 1798666846.584425,
+    "cached_time": 1798773214.6326876,
     "data": {
       "ticker": "PLPL3",
-      "audit_timestamp": "30/12/2026 18:40:46",
+      "audit_timestamp": "01/01/2027 00:13:34",
       "audit_source": "Fundamentus (detalhes.php?papel=PLPL3)",
       "empresa": "PLANOEPLANO ON NM",
       "setor": "Construção Civil",
       "subsetor": "Incorporações",
       "tipo": "ON NM",
-      "data_ult_cot": "29/12/2026",
+      "data_ult_cot": "30/12/2026",
       "min_52sem": 4.08,
       "max_52sem": 16.13,
-      "valor_mercado": 886969000.0,
-      "valor_firma": 1265260000.0,
+      "valor_mercado": 878813000.0,
+      "valor_firma": 1257100000.0,
       "nro_acoes": 203901000.0,
       "ult_balanco": "30/09/2026",
       "ativo_total": 4290070000.0,
@@ -2996,25 +2996,25 @@
       "vpa": 5.75,
       "raw_indicators": {
         "Indicadores fundamentalistas": "Indicadores fundamentalistas",
-        "P/L": "3.15",
+        "P/L": "3.12",
         "LPA": "1.38",
-        "P/VP": "0.76",
+        "P/VP": "0.75",
         "VPA": "5.75",
-        "P/EBIT": "1.13",
+        "P/EBIT": "1.12",
         "Marg. Bruta": "28,0%",
-        "PSR": "0.25",
+        "PSR": "0.24",
         "Marg. EBIT": "21,8%",
-        "P/Ativos": "0.21",
+        "P/Ativos": "0.20",
         "Marg. Líquida": "9,0%",
         "P/Cap. Giro": "0.35",
         "EBIT / Ativo": "18,3%",
-        "P/Ativ Circ Liq": "1.38",
+        "P/Ativ Circ Liq": "1.37",
         "ROIC": "22,9%",
         "Div. Yield": "0,0%",
         "ROE": "24,0%",
-        "EV / EBITDA": "1.56",
+        "EV / EBITDA": "1.55",
         "Liquidez Corr": "3.27",
-        "EV / EBIT": "1.61",
+        "EV / EBIT": "1.60",
         "Dív Líq / Patrim": "0.32",
         "Cres. Rec (5a)": "27,0%",
         "Giro Ativos": "0.84"
@@ -5674,10 +5674,10 @@
     }
   },
   "BEEF3": {
-    "cached_time": 1798686193.2608461,
+    "cached_time": 1798773212.7560794,
     "data": {
       "ticker": "BEEF3",
-      "audit_timestamp": "31/12/2026 00:03:13",
+      "audit_timestamp": "01/01/2027 00:13:32",
       "audit_source": "Fundamentus (detalhes.php?papel=BEEF3)",
       "empresa": "Minerva ON NM",
       "setor": "Alimentos Processados",
@@ -9480,10 +9480,10 @@
     }
   },
   "QUAL3": {
-    "cached_time": 1798686191.4530153,
+    "cached_time": 1798773211.7041516,
     "data": {
       "ticker": "QUAL3",
-      "audit_timestamp": "31/12/2026 00:03:11",
+      "audit_timestamp": "01/01/2027 00:13:31",
       "audit_source": "Fundamentus (detalhes.php?papel=QUAL3)",
       "empresa": "QUALICORP ON NM",
       "setor": "Serv.Méd.Hospit. Análises e Diagnósticos",
@@ -10988,10 +10988,10 @@
     }
   },
   "TASA4": {
-    "cached_time": 1798686189.8695543,
+    "cached_time": 1798773209.7904677,
     "data": {
       "ticker": "TASA4",
-      "audit_timestamp": "31/12/2026 00:03:09",
+      "audit_timestamp": "01/01/2027 00:13:29",
       "audit_source": "Fundamentus (detalhes.php?papel=TASA4)",
       "empresa": "TAURUS ARMAS PN",
       "setor": "Máquinas e Equipamentos",
@@ -11394,10 +11394,10 @@
     }
   },
   "MGLU3": {
-    "cached_time": 1798686188.3815248,
+    "cached_time": 1798773208.3132195,
     "data": {
       "ticker": "MGLU3",
-      "audit_timestamp": "31/12/2026 00:03:08",
+      "audit_timestamp": "01/01/2027 00:13:28",
       "audit_source": "Fundamentus (detalhes.php?papel=MGLU3)",
       "empresa": "MAGAZ LUIZA ON NM",
       "setor": "Comércio",
@@ -11452,10 +11452,10 @@
     }
   },
   "BRAV3": {
-    "cached_time": 1798686190.6386626,
+    "cached_time": 1798773210.9052808,
     "data": {
       "ticker": "BRAV3",
-      "audit_timestamp": "31/12/2026 00:03:10",
+      "audit_timestamp": "01/01/2027 00:13:30",
       "audit_source": "Fundamentus (detalhes.php?papel=BRAV3)",
       "empresa": "BRAVA ON",
       "setor": "Petróleo, Gás e Biocombustíveis",
@@ -11568,10 +11568,10 @@
     }
   },
   "TIMS3": {
-    "cached_time": 1798686188.996494,
+    "cached_time": 1798773208.9272823,
     "data": {
       "ticker": "TIMS3",
-      "audit_timestamp": "31/12/2026 00:03:08",
+      "audit_timestamp": "01/01/2027 00:13:28",
       "audit_source": "Fundamentus (detalhes.php?papel=TIMS3)",
       "empresa": "TIM ON NM",
       "setor": "Telecomunicações",
