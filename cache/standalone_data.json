@@ -1,5 +1,5 @@
 {
-  "audit_timestamp": "01/01/2027 13:55:18",
+  "audit_timestamp": "01/01/2027 18:50:05",
   "ntn_b_benchmark": 6.5,
   "latest_quarter": "3T26",
   "total_stocks": 199,
@@ -16207,7 +16207,7 @@
       ],
       "details": {
         "ticker": "VTRU3",
-        "audit_timestamp": "31/12/2026 18:32:56",
+        "audit_timestamp": "01/01/2027 18:50:10",
         "audit_source": "Fundamentus (detalhes.php?papel=VTRU3)",
         "empresa": "VITRUEDUCA ON NM",
         "setor": "Diversos",
@@ -23732,7 +23732,7 @@
       ],
       "details": {
         "ticker": "SBFG3",
-        "audit_timestamp": "31/12/2026 18:32:56",
+        "audit_timestamp": "01/01/2027 18:50:10",
         "audit_source": "Fundamentus (detalhes.php?papel=SBFG3)",
         "empresa": "GRUPO SBF ON",
         "setor": "Comércio",
@@ -24875,7 +24875,7 @@
       ],
       "details": {
         "ticker": "MDNE3",
-        "audit_timestamp": "31/12/2026 18:32:57",
+        "audit_timestamp": "01/01/2027 18:50:10",
         "audit_source": "Fundamentus (detalhes.php?papel=MDNE3)",
         "empresa": "MOURA DUBEUX ON NM",
         "setor": "Construção Civil",
@@ -29656,7 +29656,7 @@
       ],
       "details": {
         "ticker": "RIAA3",
-        "audit_timestamp": "31/12/2026 18:32:56",
+        "audit_timestamp": "01/01/2027 18:50:09",
         "audit_source": "Fundamentus (detalhes.php?papel=RIAA3)",
         "empresa": "RIACHUELO ON NM",
         "setor": "Comércio",
@@ -33529,7 +33529,7 @@
       ],
       "details": {
         "ticker": "LIGT3",
-        "audit_timestamp": "31/12/2026 18:32:55",
+        "audit_timestamp": "01/01/2027 18:50:09",
         "audit_source": "Fundamentus (detalhes.php?papel=LIGT3)",
         "empresa": "LIGHT SA ON",
         "setor": "Energia Elétrica",
@@ -41317,7 +41317,7 @@
       ],
       "details": {
         "ticker": "AZUL3",
-        "audit_timestamp": "31/12/2026 18:32:56",
+        "audit_timestamp": "01/01/2027 18:50:09",
         "audit_source": "Fundamentus (detalhes.php?papel=AZUL3)",
         "empresa": "AZUL ON N2",
         "setor": "Transporte",
@@ -42237,7 +42237,7 @@
       ],
       "details": {
         "ticker": "OBTC3",
-        "audit_timestamp": "31/12/2026 18:32:52",
+        "audit_timestamp": "01/01/2027 18:50:05",
         "audit_source": "Fundamentus (detalhes.php?papel=OBTC3)",
         "empresa": "ORANJEBTC ON",
         "setor": "Diversos",
@@ -42467,7 +42467,7 @@
       ],
       "details": {
         "ticker": "CSAN3",
-        "audit_timestamp": "31/12/2026 18:32:52",
+        "audit_timestamp": "01/01/2027 18:50:06",
         "audit_source": "Fundamentus (detalhes.php?papel=CSAN3)",
         "empresa": "COSAN SA INDUSTRIA E COMERCIO ON",
         "setor": "Petróleo, Gás e Biocombustíveis",
@@ -42701,7 +42701,7 @@
       ],
       "details": {
         "ticker": "CVCB3",
-        "audit_timestamp": "31/12/2026 18:32:52",
+        "audit_timestamp": "01/01/2027 18:50:06",
         "audit_source": "Fundamentus (detalhes.php?papel=CVCB3)",
         "empresa": "CVC BRASIL ON NM",
         "setor": "Viagens e Lazer",
@@ -42933,7 +42933,7 @@
       ],
       "details": {
         "ticker": "CSNA3",
-        "audit_timestamp": "31/12/2026 18:32:53",
+        "audit_timestamp": "01/01/2027 18:50:06",
         "audit_source": "Fundamentus (detalhes.php?papel=CSNA3)",
         "empresa": "CSN ON",
         "setor": "Siderurgia e Metalurgia",
@@ -43163,7 +43163,7 @@
       ],
       "details": {
         "ticker": "LJQQ3",
-        "audit_timestamp": "31/12/2026 18:32:53",
+        "audit_timestamp": "01/01/2027 18:50:07",
         "audit_source": "Fundamentus (detalhes.php?papel=LJQQ3)",
         "empresa": "QUERO-QUERO ON NM",
         "setor": "Comércio",
@@ -43399,7 +43399,7 @@
       ],
       "details": {
         "ticker": "AMER3",
-        "audit_timestamp": "31/12/2026 18:32:53",
+        "audit_timestamp": "01/01/2027 18:50:08",
         "audit_source": "Fundamentus (detalhes.php?papel=AMER3)",
         "empresa": "AMERICANAS ON",
         "setor": "Comércio",
@@ -43861,7 +43861,7 @@
       ],
       "details": {
         "ticker": "PCAR3",
-        "audit_timestamp": "31/12/2026 18:32:53",
+        "audit_timestamp": "01/01/2027 18:50:07",
         "audit_source": "Fundamentus (detalhes.php?papel=PCAR3)",
         "empresa": "PÃO DE AÇÚCAR ON",
         "setor": "Comércio e Distribuição",
@@ -44094,7 +44094,7 @@
       ],
       "details": {
         "ticker": "TPIS3",
-        "audit_timestamp": "31/12/2026 18:32:54",
+        "audit_timestamp": "01/01/2027 18:50:08",
         "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
         "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
         "setor": "Transporte",
@@ -44331,7 +44331,7 @@
       ],
       "details": {
         "ticker": "AZEV3",
-        "audit_timestamp": "31/12/2026 18:32:51",
+        "audit_timestamp": "01/01/2027 18:50:05",
         "audit_source": "Fundamentus (detalhes.php?papel=AZEV3)",
         "empresa": "AZEVEDO & TRAVASSOS ON",
         "setor": "Construção e Engenharia",
@@ -44568,7 +44568,7 @@
       ],
       "details": {
         "ticker": "AZEV4",
-        "audit_timestamp": "31/12/2026 18:32:54",
+        "audit_timestamp": "01/01/2027 18:50:08",
         "audit_source": "Fundamentus (detalhes.php?papel=AZEV4)",
         "empresa": "AZEVEDO & TRAVASSOS PN",
         "setor": "Construção e Engenharia",
@@ -44804,7 +44804,7 @@
       ],
       "details": {
         "ticker": "BHIA3",
-        "audit_timestamp": "31/12/2026 18:32:55",
+        "audit_timestamp": "01/01/2027 18:50:08",
         "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
         "empresa": "CASAS BAHIA ON",
         "setor": "Comércio",
@@ -45042,7 +45042,7 @@
       ],
       "details": {
         "ticker": "PMAM3",
-        "audit_timestamp": "31/12/2026 18:32:55",
+        "audit_timestamp": "01/01/2027 18:50:09",
         "audit_source": "Fundamentus (detalhes.php?papel=PMAM3)",
         "empresa": "PARANAPANEMA S.A. ON",
         "setor": "Siderurgia e Metalurgia",
@@ -45277,7 +45277,7 @@
       ],
       "details": {
         "ticker": "BRKM5",
-        "audit_timestamp": "31/12/2026 18:32:55",
+        "audit_timestamp": "01/01/2027 18:50:08",
         "audit_source": "Fundamentus (detalhes.php?papel=BRKM5)",
         "empresa": "BRASKEM PNA N1",
         "setor": "Químicos",

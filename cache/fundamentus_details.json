@@ -696,10 +696,10 @@
     }
   },
   "CVCB3": {
-    "cached_time": 1798752772.769721,
+    "cached_time": 1798840206.625634,
     "data": {
       "ticker": "CVCB3",
-      "audit_timestamp": "31/12/2026 18:32:52",
+      "audit_timestamp": "01/01/2027 18:50:06",
       "audit_source": "Fundamentus (detalhes.php?papel=CVCB3)",
       "empresa": "CVC BRASIL ON NM",
       "setor": "Viagens e Lazer",
@@ -1044,10 +1044,10 @@
     }
   },
   "AMER3": {
-    "cached_time": 1798752773.9888983,
+    "cached_time": 1798840208.0936341,
     "data": {
       "ticker": "AMER3",
-      "audit_timestamp": "31/12/2026 18:32:53",
+      "audit_timestamp": "01/01/2027 18:50:08",
       "audit_source": "Fundamentus (detalhes.php?papel=AMER3)",
       "empresa": "AMERICANAS ON",
       "setor": "Comércio",
@@ -1276,10 +1276,10 @@
     }
   },
   "CSNA3": {
-    "cached_time": 1798752773.0339308,
+    "cached_time": 1798840206.8088763,
     "data": {
       "ticker": "CSNA3",
-      "audit_timestamp": "31/12/2026 18:32:53",
+      "audit_timestamp": "01/01/2027 18:50:06",
       "audit_source": "Fundamentus (detalhes.php?papel=CSNA3)",
       "empresa": "CSN ON",
       "setor": "Siderurgia e Metalurgia",
@@ -1392,10 +1392,10 @@
     }
   },
   "CSAN3": {
-    "cached_time": 1798752772.501904,
+    "cached_time": 1798840206.1730938,
     "data": {
       "ticker": "CSAN3",
-      "audit_timestamp": "31/12/2026 18:32:52",
+      "audit_timestamp": "01/01/2027 18:50:06",
       "audit_source": "Fundamentus (detalhes.php?papel=CSAN3)",
       "empresa": "COSAN SA INDUSTRIA E COMERCIO ON",
       "setor": "Petróleo, Gás e Biocombustíveis",
@@ -1450,10 +1450,10 @@
     }
   },
   "OBTC3": {
-    "cached_time": 1798752772.2480006,
+    "cached_time": 1798840205.966903,
     "data": {
       "ticker": "OBTC3",
-      "audit_timestamp": "31/12/2026 18:32:52",
+      "audit_timestamp": "01/01/2027 18:50:05",
       "audit_source": "Fundamentus (detalhes.php?papel=OBTC3)",
       "empresa": "ORANJEBTC ON",
       "setor": "Diversos",
@@ -1566,10 +1566,10 @@
     }
   },
   "LJQQ3": {
-    "cached_time": 1798752773.2879183,
+    "cached_time": 1798840207.2709756,
     "data": {
       "ticker": "LJQQ3",
-      "audit_timestamp": "31/12/2026 18:32:53",
+      "audit_timestamp": "01/01/2027 18:50:07",
       "audit_source": "Fundamentus (detalhes.php?papel=LJQQ3)",
       "empresa": "QUERO-QUERO ON NM",
       "setor": "Comércio",
@@ -1682,10 +1682,10 @@
     }
   },
   "AZEV3": {
-    "cached_time": 1798752771.5856442,
+    "cached_time": 1798840205.7634318,
     "data": {
       "ticker": "AZEV3",
-      "audit_timestamp": "31/12/2026 18:32:51",
+      "audit_timestamp": "01/01/2027 18:50:05",
       "audit_source": "Fundamentus (detalhes.php?papel=AZEV3)",
       "empresa": "AZEVEDO & TRAVASSOS ON",
       "setor": "Construção e Engenharia",
@@ -1740,10 +1740,10 @@
     }
   },
   "PCAR3": {
-    "cached_time": 1798752773.5426936,
+    "cached_time": 1798840207.6964116,
     "data": {
       "ticker": "PCAR3",
-      "audit_timestamp": "31/12/2026 18:32:53",
+      "audit_timestamp": "01/01/2027 18:50:07",
       "audit_source": "Fundamentus (detalhes.php?papel=PCAR3)",
       "empresa": "PÃO DE AÇÚCAR ON",
       "setor": "Comércio e Distribuição",
@@ -1798,10 +1798,10 @@
     }
   },
   "BRKM5": {
-    "cached_time": 1798752775.1228552,
+    "cached_time": 1798840208.6739366,
     "data": {
       "ticker": "BRKM5",
-      "audit_timestamp": "31/12/2026 18:32:55",
+      "audit_timestamp": "01/01/2027 18:50:08",
       "audit_source": "Fundamentus (detalhes.php?papel=BRKM5)",
       "empresa": "BRASKEM PNA N1",
       "setor": "Químicos",
@@ -1914,10 +1914,10 @@
     }
   },
   "AZEV4": {
-    "cached_time": 1798752774.4997737,
+    "cached_time": 1798840208.4752674,
     "data": {
       "ticker": "AZEV4",
-      "audit_timestamp": "31/12/2026 18:32:54",
+      "audit_timestamp": "01/01/2027 18:50:08",
       "audit_source": "Fundamentus (detalhes.php?papel=AZEV4)",
       "empresa": "AZEVEDO & TRAVASSOS PN",
       "setor": "Construção e Engenharia",
@@ -2030,10 +2030,10 @@
     }
   },
   "BHIA3": {
-    "cached_time": 1798752775.377248,
+    "cached_time": 1798840208.862034,
     "data": {
       "ticker": "BHIA3",
-      "audit_timestamp": "31/12/2026 18:32:55",
+      "audit_timestamp": "01/01/2027 18:50:08",
       "audit_source": "Fundamentus (detalhes.php?papel=BHIA3)",
       "empresa": "CASAS BAHIA ON",
       "setor": "Comércio",
@@ -2088,10 +2088,10 @@
     }
   },
   "PMAM3": {
-    "cached_time": 1798752775.628671,
+    "cached_time": 1798840209.2953684,
     "data": {
       "ticker": "PMAM3",
-      "audit_timestamp": "31/12/2026 18:32:55",
+      "audit_timestamp": "01/01/2027 18:50:09",
       "audit_source": "Fundamentus (detalhes.php?papel=PMAM3)",
       "empresa": "PARANAPANEMA S.A. ON",
       "setor": "Siderurgia e Metalurgia",
@@ -2262,10 +2262,10 @@
     }
   },
   "VTRU3": {
-    "cached_time": 1798752776.6337361,
+    "cached_time": 1798840210.0963805,
     "data": {
       "ticker": "VTRU3",
-      "audit_timestamp": "31/12/2026 18:32:56",
+      "audit_timestamp": "01/01/2027 18:50:10",
       "audit_source": "Fundamentus (detalhes.php?papel=VTRU3)",
       "empresa": "VITRUEDUCA ON NM",
       "setor": "Diversos",
@@ -2320,10 +2320,10 @@
     }
   },
   "LIGT3": {
-    "cached_time": 1798752775.8787267,
+    "cached_time": 1798840209.487694,
     "data": {
       "ticker": "LIGT3",
-      "audit_timestamp": "31/12/2026 18:32:55",
+      "audit_timestamp": "01/01/2027 18:50:09",
       "audit_source": "Fundamentus (detalhes.php?papel=LIGT3)",
       "empresa": "LIGHT SA ON",
       "setor": "Energia Elétrica",
@@ -2378,10 +2378,10 @@
     }
   },
   "RIAA3": {
-    "cached_time": 1798752776.1247146,
+    "cached_time": 1798840209.6819038,
     "data": {
       "ticker": "RIAA3",
-      "audit_timestamp": "31/12/2026 18:32:56",
+      "audit_timestamp": "01/01/2027 18:50:09",
       "audit_source": "Fundamentus (detalhes.php?papel=RIAA3)",
       "empresa": "RIACHUELO ON NM",
       "setor": "Comércio",
@@ -2494,10 +2494,10 @@
     }
   },
   "AZUL3": {
-    "cached_time": 1798752776.3851185,
+    "cached_time": 1798840209.8926158,
     "data": {
       "ticker": "AZUL3",
-      "audit_timestamp": "31/12/2026 18:32:56",
+      "audit_timestamp": "01/01/2027 18:50:09",
       "audit_source": "Fundamentus (detalhes.php?papel=AZUL3)",
       "empresa": "AZUL ON N2",
       "setor": "Transporte",
@@ -2848,10 +2848,10 @@
     }
   },
   "MDNE3": {
-    "cached_time": 1798752777.150304,
+    "cached_time": 1798840210.7696192,
     "data": {
       "ticker": "MDNE3",
-      "audit_timestamp": "31/12/2026 18:32:57",
+      "audit_timestamp": "01/01/2027 18:50:10",
       "audit_source": "Fundamentus (detalhes.php?papel=MDNE3)",
       "empresa": "MOURA DUBEUX ON NM",
       "setor": "Construção Civil",
@@ -3022,10 +3022,10 @@
     }
   },
   "SBFG3": {
-    "cached_time": 1798752776.8806047,
+    "cached_time": 1798840210.5585492,
     "data": {
       "ticker": "SBFG3",
-      "audit_timestamp": "31/12/2026 18:32:56",
+      "audit_timestamp": "01/01/2027 18:50:10",
       "audit_source": "Fundamentus (detalhes.php?papel=SBFG3)",
       "empresa": "GRUPO SBF ON",
       "setor": "Comércio",
@@ -12380,10 +12380,10 @@
     }
   },
   "TPIS3": {
-    "cached_time": 1798752774.2435105,
+    "cached_time": 1798840208.2959192,
     "data": {
       "ticker": "TPIS3",
-      "audit_timestamp": "31/12/2026 18:32:54",
+      "audit_timestamp": "01/01/2027 18:50:08",
       "audit_source": "Fundamentus (detalhes.php?papel=TPIS3)",
       "empresa": "TRIUNFO PARTICIPACOES SA ON NM",
       "setor": "Transporte",
